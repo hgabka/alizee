@@ -1,0 +1,4 @@
+hgabka_menu:
+    menus:
+        main: app.menu.main
+        footer: app.menu.footer

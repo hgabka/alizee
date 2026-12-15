@@ -1,0 +1,24 @@
+{% if nodemenu is defined and nodemenu.breadCrumb|length > 1 %}
+    <nav id="breadcrumbs-desktop">
+        <ul>
+            <li><a class="home" href="{{ get_path_by_internal_name('homepage') }}"><img src="{{ asset('build/images/logo/parfum-icon14x14.png') }}" alt=""></a></li>
+            {% for node in nodemenu.breadCrumb %}
+                {% if not loop.first %}
+                    {% if loop.last %}
+                        <li class="last">
+                            <span>{{ node.title }}</span>
+                        </li>
+                    {% else %}
+                        <li>
+                            <a href="{{ get_path_by_node_translation(node.nodeTranslation) }}">
+                                {{ node.title }}
+                            </a>
+                        </li>
+
+                    {% endif %}
+                {% endif %}
+            {% endfor %}
+        </ul>
+    </nav>
+{% endif %}
+

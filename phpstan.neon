@@ -1,0 +1,18 @@
+includes:
+    - vendor/phpstan/phpstan-doctrine/extension.neon
+    - vendor/phpstan/phpstan-doctrine/rules.neon
+
+parameters:
+    level: 5
+    paths:
+        - bin/
+        - config/
+        - public/
+        - src/
+        - tests/
+    excludePaths:
+        # Symfony generates this file (config type aliases), it is not meant to be analysed
+        - config/reference.php
+    doctrine:
+        objectManagerLoader: %currentWorkingDirectory%/tests/phpstan-object-manager.php
+        allowNullablePropertyForRequiredField: true

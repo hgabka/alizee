@@ -1,0 +1,16 @@
+name: Main
+context: main
+config: {viewCss: '/css/admin/cms/content.css', editorCss: '/css/admin/cms/content_edit.css', editor_mode: parfum }
+types:
+    - { name: Audio, class: Hgabka\PagePartBundle\Entity\AudioPagePart }
+    - { name: Gomb, class: Hgabka\PagePartBundle\Entity\ButtonPagePart }
+    - { name: Letöltés, class: Hgabka\PagePartBundle\Entity\DownloadPagePart }
+    - { name: Fejléc, class: Hgabka\PagePartBundle\Entity\HeaderPagePart }
+    - { name: Kép, class: Hgabka\PagePartBundle\Entity\ImagePagePart }
+    - { name: Intro, class: Hgabka\PagePartBundle\Entity\IntroTextPagePart }
+    - { name: 'Vízszintes vonal', class: Hgabka\PagePartBundle\Entity\LinePagePart }
+    - { name: Link, class: Hgabka\PagePartBundle\Entity\LinkPagePart }
+    - { name: 'Nyers Html', class: Hgabka\PagePartBundle\Entity\RawHTMLPagePart }
+    - { name: Szöveg, class: Hgabka\PagePartBundle\Entity\TextPagePart }
+    - { name: 'Lap tetejére', class: Hgabka\PagePartBundle\Entity\ToTopPagePart }
+    - { name: Videó, class: Hgabka\PagePartBundle\Entity\VideoPagePart }

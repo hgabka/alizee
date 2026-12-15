@@ -1,0 +1,12 @@
+{% extends '@SonataAdmin/CRUD/base_list.html.twig' %}
+{% block title %}
+    {{ render_breadcrumbs_for_admin(admin, action) }}
+{% endblock %}
+
+{% block navbar_title %}{{ block('title') }}{% endblock %}
+
+{% block list_filters %}
+    {% if admin.datagrid.filters and (not admin.isChild or admin.datagrid.filters|length > 1) %}
+        {{ parent() }}
+    {% endif %}
+{% endblock %}

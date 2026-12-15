@@ -1,0 +1,4 @@
+{% set nt = get_node_translation_for(page) %}
+<div id="page-{{ nt.slug }}">
+    {{ render_pageparts(page, 'main') }}
+</div>

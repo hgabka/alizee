@@ -1,0 +1,5 @@
+hgabka_utils:
+    backend_user_class: App\Entity\User
+    recaptcha:
+        site_key: 6Ld7xOMiAAAAACNzj8Otd4AU_EwqedIT_Od8fVAW
+        secret: 6Ld7xOMiAAAAAKy0ipX0HZJODmGUpMVV6ZHMybn0

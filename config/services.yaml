@@ -1,0 +1,82 @@
+# This file is the entry point to configure your own services.
+# Files in the packages/ subdirectory configure your dependencies.
+
+# Put parameters here that don't need to change on each machine where the app is deployed
+# https://symfony.com/doc/current/best_practices.html#use-parameters-for-application-configuration
+imports:
+    - { resource: 'admin/admin.yaml' }
+
+parameters:
+    locale: 'hu'
+    requiredlocales: 'hu'
+    defaultlocale: '%locale%'
+    websitetitle: 'SF6 test'
+    router.request_context.host: '%env(resolve:ROUTER_REQUEST_HOST)%'
+    router.request_context.scheme: '%env(resolve:ROUTER_REQUEST_SCHEME)%'
+    router.request_context.base_url: ''
+    asset.request_context.base_path: '%router.request_context.base_url%'
+    asset.request_context.secure: true
+
+    env(APP_WEB_PATH): 'public'
+    env(SHOW_WEB_PROFILER): 'true'
+    robots_meta: '%env(string:ROBOTS_META)%'
+
+    # Top-level admin sidebar group labels in display order (App\EventListener\MenuOrderListener); empty = default order
+    admin_menu_order: []
+
+    liip_imagine.data_root:
+        - '%kernel.project_dir%/%env(APP_WEB_PATH)%'
+        - '%kernel.project_dir%/public'
+
+services:
+    # default configuration for services in *this* file
+    _defaults:
+        autowire: true      # Automatically injects dependencies in your services.
+        autoconfigure: true # Automatically registers your services as commands, event subscribers, etc.
+
+    # makes classes in src/ available to be used as services
+    # this creates a service per class whose id is the fully-qualified class name
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'
+
+    # add more service definitions when explicit configuration is needed
+    # please note that last definitions always *replace* previous ones
+
+    Psr\Container\ContainerInterface:
+        alias: 'service_container'
+
+    App\Admin\Extensions\CommonExtension:
+        tags:
+            - { name: sonata.admin.extension, global: true }
+        
+    App\DataFixtures\TestSiteFixtures:
+        arguments:
+            $requiredLocales: '%requiredlocales%'
+
+    App\Command\InitAclCommand:
+        calls:
+            - [ setAclProvider, [ '@security.acl.provider' ] ]
+            - [ setOiaStrategy, [ '@security.acl.object_identity_retrieval_strategy' ] ]
+
+    App\EventListener\WebProfilerListener:
+        calls:
+            - [ setProfiler, [ '@?profiler' ] ]
+        arguments:
+            $showToolbar: '%env(bool:SHOW_WEB_PROFILER)%'
+
+    # Redirect/Mail/Subscriber/Content admins are ROLE_KING-only, even
+    # for super admins (see the class's docblock). Decorates Sonata's own
+    # handler, every other admin keeps its normal role-based behaviour.
+    App\Security\KingOnlyAdminSecurityHandler:
+        decorates: 'sonata.admin.security.handler.role'
+        decoration_priority: 10
+
+    Liip\ImagineBundle\Service\FilterService:
+        alias: liip_imagine.service.filter
+
+    hgabka_utils.logger.handler:
+        class: Monolog\Handler\NoopHandler

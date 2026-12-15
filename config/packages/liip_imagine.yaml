@@ -1,0 +1,14 @@
+# Documentation on how to configure the bundle can be found at: https://symfony.com/doc/current/bundles/LiipImagineBundle/basic-usage.html
+liip_imagine:
+    loaders:
+        default:
+            filesystem:
+                data_root: '%liip_imagine.data_root%'
+    resolvers:
+        default:
+            web_path:
+                cache_prefix: uploads/cache
+    # valid drivers options include "gd" or "gmagick" or "imagick"
+    driver: "gd"
+    twig:
+        mode: lazy

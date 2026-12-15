@@ -1,0 +1,28 @@
+sonata_admin:
+    title: 'Alizee Admin'
+    title_logo: build/images/logo/alizee-logo.jpg
+    options:
+        logo_content: icon
+    show_mosaic_button: false
+    persist_filters: true
+
+    # Entity-level access by roles (ROLE_<ADMIN CODE>_<ACTION>). Without this the "noop" handler is used: every
+    # user who passes the firewall can do everything, and the KingOnlyAdminSecurityHandler decorator is not in use.
+    security:
+        handler: sonata.admin.security.handler.role
+        role_admin: ROLE_ADMIN
+        role_super_admin: ROLE_SUPER_ADMIN
+
+    dashboard:
+        blocks:
+            - { type: sonata.admin.block.admin_list, position: left }
+    templates:
+        layout: admin_layout/base.html.twig
+        list:           'admin_layout/base_list.html.twig'
+        user_block:     'admin_layout/Block/user_block.html.twig'
+
+
+sonata_block:
+    blocks:
+        sonata.admin.block.admin_list:
+            contexts: [admin]

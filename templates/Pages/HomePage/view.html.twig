@@ -1,0 +1,24 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}{{ page.pageTitle }}{% endblock %}
+{# Extra body classes #}
+{% block extra_body_classes %} homepage{% endblock %}
+
+{# Breadcrumbs #}
+{% block breadcrumbs %}{% endblock %}
+
+{# Content #}
+{% block body %}
+    {{ render_pagetemplate(page) }}
+{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    {{ encore_entry_link_tags('js/home') }}
+{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    {{ encore_entry_script_tags('js/home') }}
+{% endblock %}
+

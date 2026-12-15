@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html class="login">
+<head>
+    <meta charset="UTF-8" />
+    <title>{% block title %}Alizee adminisztrációs felület - Bejelentkezés{% endblock %}</title>
+    {% block stylesheets %}
+        {{ encore_entry_link_tags('js/admin_login') }}
+    {% endblock %}
+</head>
+<body>
+{% block body %}{% block fos_user_content %}{% endblock %}{% endblock %}
+{% block javascripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,4 @@
+jms_i18n_routing:
+    default_locale: '%locale%'
+    locales: [hu, en]
+    strategy: prefix_except_default

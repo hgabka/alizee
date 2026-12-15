@@ -1,0 +1,25 @@
+{% extends 'base.html.twig' %}
+
+
+{% block page_title %}
+    {% set nt = get_node_translation_for(page) %}
+        <h1>{{ nt.title }}</h1>
+{% endblock %}
+
+{% block breadcrumb %}
+    {% include 'Pages/_breadcrumb.html.twig' %}
+{% endblock %}
+
+{% block body %}
+    {{ render_pagetemplate(page) }}
+{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    {{ encore_entry_link_tags('js/content') }}
+{% endblock %}
+
+{% block javascripts %}
+    {{ parent() }}
+    {{ encore_entry_script_tags('js/content') }}
+{% endblock %}

@@ -1,0 +1,22 @@
+#!/bin/bash
+## Description: PHP kódformázás php-cs-fixerrel
+## Usage: csfix [path] [options]
+## Example: "ddev csfix" / "ddev csfix src/Admin" / "ddev csfix --dry-run --diff"
+
+ARGS=("$@")
+
+# Without a path the Finder in .php-cs-fixer.dist decides what is checked.
+# --path-mode=intersection narrows that down to the given path, but with no
+# path at all it would intersect with nothing and check 0 files.
+MODE=()
+for arg in "${ARGS[@]}"; do
+    if [[ "$arg" != -* ]]; then
+        MODE=(--path-mode=intersection)
+        break
+    fi
+done
+
+echo "==> php-cs-fixer (PHP)..."
+vendor/bin/php-cs-fixer fix "${ARGS[@]}" --config=.php-cs-fixer.dist "${MODE[@]}"
+
+echo "==> Kész."

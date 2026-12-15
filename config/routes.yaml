@@ -1,0 +1,30 @@
+controllers:
+    resource: ../src/Controller/
+    type: attribute
+
+kernel:
+    resource: ../src/Kernel.php
+    type: attribute
+
+HgabkaSeoBundle_robots:
+    resource: "@HgabkaSeoBundle/Controller/RobotsController.php"
+    type:     attribute
+
+Hgabka_email:
+    resource: '@HgabkaEmailBundle/Resources/config/routing.yaml'
+
+
+Hgabka_media:
+    resource: '@HgabkaMediaBundle/Resources/config/routing.yaml'
+    prefix: /admin
+
+Hgabka_node:
+    resource: '@HgabkaNodeBundle/Resources/config/routing.yaml'
+    prefix: /admin
+
+Hgabka_pagepart:
+    resource: '@HgabkaPagePartBundle/Resources/config/routing.yaml'
+    prefix: /admin
+
+Hgabka_media_public:
+    resource: '@HgabkaMediaBundle/Resources/config/routing_public.yaml'

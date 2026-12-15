@@ -1,0 +1,201 @@
+{
+    "type": "project",
+    "license": "proprietary",
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "require": {
+        "php": "^8.4",
+        "ext-ctype": "*",
+        "ext-iconv": "*",
+        "a2lix/translation-form-bundle": "^4.0",
+        "behat/transliterator": "^1.5",
+        "composer/package-versions-deprecated": "1.11.99.4",
+        "doctrine/annotations": "^2.0",
+        "doctrine/doctrine-bundle": "^3.2",
+        "doctrine/doctrine-migrations-bundle": "^3.2",
+        "doctrine/migrations": "^3.5",
+        "doctrine/orm": "^3.0",
+        "gedmo/doctrine-extensions": "^3.6",
+        "hgabka/acl-bundle": "^8.0",
+        "hgabka/email-bundle": "^8.0",
+        "hgabka/i18n-routing-bundle": "^8.0",
+        "hgabka/logger-bundle": "^8.0",
+        "hgabka/media-bundle": "^8.0",
+        "hgabka/menu-bundle": "^8.0",
+        "hgabka/node-bundle": "^8.0",
+        "hgabka/settings-bundle": "^8.0",
+        "hgabka/simple-content-bundle": "^8.0",
+        "hgabka/utils-bundle": "^8.0",
+        "liip/imagine-bundle": "^2.7",
+        "pagerfanta/doctrine-dbal-adapter": "^4.0",
+        "pagerfanta/twig": "^4.0",
+        "phpdocumentor/reflection-docblock": "^5.3",
+        "phpoffice/phpspreadsheet": "^2.4",
+        "phpstan/phpdoc-parser": "^1.5",
+        "sonata-project/admin-bundle": "^4.11",
+        "sonata-project/doctrine-orm-admin-bundle": "^4.2",
+        "stof/doctrine-extensions-bundle": "^1.7",
+        "symfony/apache-pack": "^1.0",
+        "symfony/asset": "^8.1",
+        "symfony/console": "^8.1",
+        "symfony/doctrine-messenger": "^8.1",
+        "symfony/dotenv": "^8.1",
+        "symfony/expression-language": "^8.1",
+        "symfony/finder": "^8.1",
+        "symfony/flex": "^2",
+        "symfony/form": "^8.1",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/http-client": "^8.1",
+        "symfony/intl": "^8.1",
+        "symfony/lock": "^8.1",
+        "symfony/mailer": "^8.1",
+        "symfony/mime": "^8.1",
+        "symfony/monolog-bundle": "^3.0|^4.0",
+        "symfony/notifier": "^8.1",
+        "symfony/process": "^8.1",
+        "symfony/property-access": "^8.1",
+        "symfony/property-info": "^8.1",
+        "symfony/runtime": "^8.1",
+        "symfony/security-acl": "^8.0",
+        "symfony/security-bundle": "^8.1",
+        "symfony/serializer": "^8.1",
+        "symfony/string": "^8.1",
+        "symfony/translation": "^8.1",
+        "symfony/twig-bundle": "^8.1",
+        "symfony/validator": "^8.1",
+        "symfony/web-link": "^8.1",
+        "symfony/webapp-meta": "^1.0",
+        "symfony/webpack-encore-bundle": "^2.1",
+        "symfony/yaml": "^8.1",
+        "twig/extra-bundle": "^2.12|^3.0",
+        "twig/twig": "^2.12|^3.0"
+    },
+    "repositories": [
+        {
+            "name": "menu-bundle",
+            "type": "vcs",
+            "url": "git@github.com:hgabka/menu-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/logger-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/node-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/media-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/settings-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/utils-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/seo-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/pagepart-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/doctrine-translatable.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/doctrine-translatable-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/email-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/simple-content-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/i18n-routing-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/acl-bundle.git"
+        },
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/security-acl.git"
+        }
+    ],
+    "config": {
+        "allow-plugins": {
+            "composer/package-versions-deprecated": true,
+            "symfony/flex": true,
+            "symfony/runtime": true
+        },
+        "optimize-autoloader": true,
+        "preferred-install": {
+            "*": "dist"
+        },
+        "sort-packages": true
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\Tests\\": "tests/"
+        }
+    },
+    "replace": {
+        "symfony/polyfill-ctype": "*",
+        "symfony/polyfill-iconv": "*",
+        "symfony/polyfill-php72": "*",
+        "symfony/polyfill-php73": "*",
+        "symfony/polyfill-php74": "*",
+        "symfony/polyfill-php80": "*"
+    },
+    "scripts": {
+        "auto-scripts": {
+            "cache:clear": "symfony-cmd",
+            "assets:install %PUBLIC_DIR%": "symfony-cmd"
+        },
+        "post-install-cmd": [
+            "@auto-scripts"
+        ],
+        "post-update-cmd": [
+            "@auto-scripts"
+        ],
+        "post-create-project-cmd": [
+            "@php bin/init-project"
+        ]
+    },
+    "conflict": {
+        "symfony/symfony": "*"
+    },
+    "extra": {
+        "symfony": {
+            "allow-contrib": false,
+            "require": "^8.1"
+        }
+    },
+    "require-dev": {
+        "deployer/deployer": "^8.0",
+        "doctrine/doctrine-fixtures-bundle": "^3.4|^4.0",
+        "friendsofphp/php-cs-fixer": "^3.95",
+        "phpstan/phpstan": "^2.3",
+        "phpstan/phpstan-doctrine": "^2.0",
+        "symfony/debug-bundle": "^8.1",
+        "symfony/maker-bundle": "^1.40",
+        "symfony/stopwatch": "^8.1",
+        "symfony/web-profiler-bundle": "^8.1"
+    }
+}

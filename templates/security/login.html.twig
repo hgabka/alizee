@@ -1,0 +1,50 @@
+{% extends "base_login.html.twig" %}
+
+{% block body %}
+    <div class="login-wrapper">
+        <div class="login-box">
+            <div class="login-logo">
+                <img src="{{ asset('build/images/logo/alizee-logo-light.png') }}" alt="Alizee">
+            </div>
+            <div class="login__form">
+                <form id="app__login__form" action="{{ path("admin_login") }}" method="post">
+                    {% if error %}
+                        <div class="alert alert-danger">
+                            Hibás bejelentkezési adatok
+                            <button type="button" class="close" aria-label="Close" data-dismiss="alert">
+                                <i class="fa fa-times"></i>
+                            </button>
+                        </div>
+                    {% endif %}
+                    {% for label, flashes in app.session.flashbag.all %}
+                        {% for flash in flashes %}
+                            <div class="alert alert-{{ label }}">
+                                {{ flash }}
+                            </div>
+                        {% endfor %}
+                    {% endfor %}
+                    <div class="form-group form-group--icon-in-control">
+                        <input type="hidden" name="_csrf_token" value="{{ csrf_token('authenticate') }}">
+                        <label for="username" class="label--lighter">
+                            Felhasználónév:
+                        </label>
+                        <input class="form-control form-group--icon-in-control__form-control" id="username" type="text" name="_username" value="{{ last_username }}" placeholder="Felhasználónév" autofocus>
+                        <i class="fa fa-user form-group--icon-in-control__icon"></i>
+                    </div>
+
+                    <div class="form-group form-group--icon-in-control">
+                        <label for="password" class="label--lighter">
+                            Jelszó:
+                        </label>
+                        <input class="form-control form-group--icon-in-control__form-control" id="password" type="password" name="_password" value="" placeholder="Jelszó">
+                        <i class="fa fa-key form-group--icon-in-control__icon"></i>
+                    </div>
+
+
+                    <button type="submit" id="_submit" name="_submit" class="btn btn-brand btn-block btn--raise-on-hover">
+                        Bejelentkezés
+                    </button>
+                </form>            </div>
+        </div>
+    </div>
+{% endblock %}

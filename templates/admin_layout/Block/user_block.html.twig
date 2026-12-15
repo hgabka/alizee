@@ -1,0 +1,9 @@
+<li>
+    <a>Bejelentkezve: {{ app.user.username }}</a>
+</li>
+<li>
+    <a href="{{ path('admin_logout') }}">
+        <i class="fa fa-sign-out"></i>&nbsp;
+        {{ 'Kijelentkezés'|trans }}
+    </a>
+</li>

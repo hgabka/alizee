@@ -1,0 +1,59 @@
+#!/usr/bin/env php
+<?php
+/**
+ * Runs once after `composer create-project hgabka/sf8-skeleton <dir>`:
+ * renames the project, generates APP_SECRET, re-initialises git.
+ *
+ * Usage: php bin/init-project [project-name]   (name: [a-z0-9-])
+ */
+chdir(dirname(__DIR__));
+
+$name = $argv[1] ?? null;
+if (null === $name && function_exists('posix_isatty') && posix_isatty(STDIN)) {
+    $default = preg_replace('/[^a-z0-9-]+/', '-', strtolower(basename(getcwd())));
+    echo "Project name [$default]: ";
+    $name = trim((string) fgets(STDIN)) ?: $default;
+}
+$name ??= preg_replace('/[^a-z0-9-]+/', '-', strtolower(basename(getcwd())));
+if (!preg_match('/^[a-z0-9][a-z0-9-]*$/', $name)) {
+    fwrite(STDERR, "Invalid project name: $name\n");
+    exit(1);
+}
+
+function replaceIn(string $file, string $pattern, string $replacement): void
+{
+    if (!is_file($file)) {
+        return;
+    }
+    $new = preg_replace($pattern, $replacement, file_get_contents($file), 1, $count);
+    if ($count) {
+        file_put_contents($file, $new);
+    }
+}
+
+replaceIn('composer.json', '/"name":\s*"hgabka\/sf8-skeleton"/', '"name": "hgabka/'.$name.'"');
+replaceIn('composer.json', '/"description":\s*"[^"]*"/', '"description": "'.$name.'"');
+replaceIn('.ddev/config.yaml', '/^name:.*$/m', 'name: '.$name);
+replaceIn('.env', '/^APP_SECRET=.*$/m', 'APP_SECRET='.bin2hex(random_bytes(16)));
+if (is_file('package.json')) {
+    $pkg = json_decode(file_get_contents('package.json'), true);
+    $pkg['name'] = $name;
+    file_put_contents('package.json', json_encode($pkg, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES)."\n");
+}
+
+// composer.json changed -> refresh the lock's content-hash (no package changes)
+passthru('composer update --lock --no-scripts --no-interaction --quiet', $rc);
+if ($rc) {
+    echo "! composer update --lock failed; run it manually.\n";
+}
+
+// Source installs (git clone) ignore .gitattributes export-ignore, so drop these here
+foreach (['SYMFONY8_UPGRADE_PLAN.md', '.gitattributes', '.php-cs-fixer.cache'] as $file) {
+    @unlink($file);
+}
+
+if (!is_dir('.git')) {
+    passthru('git init -q -b main && git -c core.safecrlf=false add -A 2>/dev/null');
+}
+
+echo "\nProject '$name' ready. Next:\n  ddev start && ddev composer install\n  ddev exec yarn install   # or npm\n  ddev exec 'php bin/console doctrine:migrations:migrate'\n";

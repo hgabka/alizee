@@ -1,0 +1,12 @@
+services:
+    _defaults:
+        autowire: true      # Automatically injects dependencies in your services.
+        autoconfigure: true # Automatically registers your services as commands, event subscribers, etc.
+
+#    admin.product_category:
+#        class: App\Admin\TestSortableAdmin
+#        calls:
+#            - [ setTemplate, [ 'list', '@@HgabkaUtils/Admin/Sortable/base_list.html.twig' ] ]
+#        tags:
+#            - { name: sonata.admin, model_class: App\Entity\TestEntity, controller: Hgabka\UtilsBundle\Controller\SortableCRUDController, group: Termékek, label: Teszt entity, icon: '<i class="fa fa-gift"></i>', manager_type: orm, label_translator_strategy: 'sonata.admin.label.strategy.underscore' }
+

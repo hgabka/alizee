@@ -1,0 +1,25 @@
+{% if admin.isChild and admin.parent.subject %}
+    {% for menu in items %}
+        {% if loop.last %}
+            {%- set translation_domain = menu.extra('translation_domain', 'messages') -%}
+            {%- set label = menu.label -%}
+            {%- if translation_domain is not same as(false) -%}
+                {%- set label = label|trans(menu.extra('translation_params', {}), translation_domain) -%}
+            {%- endif -%}
+            {{ 'title_child_list'|trans({'%name%': admin.parent.toString(admin.parent.subject), '%elem%': label }) }}
+        {% endif %}
+    {% endfor %}
+
+{% else %}
+    {% for menu in items %}
+        {% if loop.last %}
+            {%- set translation_domain = menu.extra('translation_domain', 'messages') -%}
+            {%- set label = menu.label -%}
+            {%- if translation_domain is not same as(false) -%}
+                {%- set label = label|trans(menu.extra('translation_params', {}), translation_domain) -%}
+            {%- endif -%}
+
+            {{ label }}
+        {% endif %}
+    {% endfor %}
+{% endif %}

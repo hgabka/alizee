@@ -1,0 +1,47 @@
+hgabka_email:
+    auto_create_text_parts: true
+    editor_role: ROLE_HG_EMAIL_ADMIN_EMAIL_TEMPLATE_LIST
+    subscriptions:
+        use_names: false
+    default_sender:
+        name: Default sender
+        email: test@test.hu
+    default_recipient:
+        name: Default recipient
+        email: test2@test.hu
+    default_name: hg_email_default_name
+
+    # templates
+    force_queueing: false                             # all template mails will be sent through the queue?
+    template_var_chars: '%%%%'
+
+    #layouts
+    layout_file: 'email/email_layout.html.twig' # ha false, nincs layout, ha nincs megadva, akkor a plugines layout; a layout_file parameterrel felulbiralhato
+    excluded_recipient_classes:
+        message: [Hgabka\EmailBundle\Recipient\DefaultMessageRecipientType]
+    message_extra_parameters:
+        becenev: 'Becenév (csak klubtagok esetén)'
+    editable_lists: false                             # can lists be administrated?
+    editable_layouts: false                             # can lists be administrated?
+    auto_append_unsubscribe_link: false               # auto append unsubscribe link (link text i18n: hg_message_unsubscribe_default_text)
+    return_path: info@hgabka.eu                  # if set, return-path header will be this address
+
+    send_limit: 50
+    max_retries: 20
+
+    #logging
+    message_logging: false
+    log_path: ~
+    use_email_logging:            false               # email logging
+
+    add_headers:
+        - { name: 'Reply-To', type: mailBoxList, value: hgabka@gmail.com }
+        - { name: 'Valami', value: 'Féreg'}
+
+    #send-manipulation
+    delete_sent_messages_after: 2                     # after how many days should sent messages be deleted
+    redirect:
+        enable: true                                    # mail redirect enabled (in dev env or on hosts specified)
+        recipients: [hgabka@gmail.com]                # redirect to [email@address.com]
+        hosts: [sf5test.loc]                           # if host among these redirect will happen in prod env too
+        subject_append: true                            # append original recipient to subject

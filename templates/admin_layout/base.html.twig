@@ -1,0 +1,42 @@
+{% extends '@SonataAdmin/standard_layout.html.twig' %}
+
+{% block body_attributes -%}
+    {{ parent() }} data-file-browse-url="{% if nodebundleisactive is defined and nodebundleisactive %}{{ path('HgabkaNodeBundle_ckselecturl') }}{% endif %}" data-image-browse-url="{% if mediabundleisactive is defined %}{{ path('HgabkaMediaBundle_chooser', {'type': 'image'}) }}{% endif %}"
+{%- endblock -%}
+
+{% block sonata_top_nav_menu_add_block %}{% endblock %}
+{% block sonata_sidebar_search %}{% endblock sonata_sidebar_search %}
+{% block side_bar_after_nav %}{% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    {{ encore_entry_link_tags_advanced('js/admin') }}
+{% endblock %}
+
+
+{% block sonata_javascript_pool %}
+    {{ encore_entry_script_tags('js/admin') }}
+
+    {{ parent() }}
+{% endblock %}
+
+{% block sonata_head_title %}
+    {% if _title is not empty %}
+        {{ _title|striptags|raw }}
+    {% else %}
+        {% if action is defined %}
+            -
+            {{ render_breadcrumbs_for_title(admin, action) }}
+        {% endif %}
+    {% endif %}
+    - Alizee admin
+{% endblock %}
+{% block sonata_top_nav_menu_user_block %}
+    {% set locales = get_backend_locales() %}
+    {% set route = app.request.attributes.get('_route') %}
+
+    {% if locales|length > 0 %}
+        {% include '@HgabkaUtils/AdminPanel/_language_chooser.html.twig' %}
+    {% endif %}
+    {{ parent() }}
+{% endblock %}

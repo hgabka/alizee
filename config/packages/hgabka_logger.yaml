@@ -1,0 +1,23 @@
+hgabka_logger:
+    notifier:
+        mails:
+            enabled: always
+            from_mail: logger@parfum.hu
+            from_name: hgNotifier
+            subject: 'Exception on [host]!'
+            recipients: [hgabka@gmail.com]
+            send_only_if_new: false
+            send_404: false
+        logging:
+            enabled: always
+            type: database
+            log_path: ~
+            log_404: false
+
+    action_logger:
+        common_identifier: symfony
+        enabled: always
+
+    column_logger:
+        common_identifier: symfony
+        enabled: always
