@@ -1,3 +1,4 @@
 hgabka_node:
     show_add_homepage: false
+    show_duplicate_with_children: true
     improved_url_chooser: true
