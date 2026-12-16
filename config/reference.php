@@ -246,11 +246,12 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         domains?: array<scalar|Param|null>,
  *         locales?: list<scalar|Param|null>,
  *     }>,
- *     globals?: array<Param|string|array{ // Default: []
+ *     globals?: array<Param|int|string|array{ // Default: []
  *         value?: mixed,
  *         message?: string|Param,
  *         parameters?: array<scalar|Param|null>,
  *         domain?: string|Param,
+ *         ...<string, mixed>
  *     }>,
  * }
  * @psalm-type WebLinkConfig = bool|array{ // Web links configuration
@@ -2385,6 +2386,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  * @psalm-type HgabkaSettingsConfig = array{
  *     editor_role?: scalar|Param|null, // Default: "ROLE_SETTING_ADMIN"
  *     creator_role?: scalar|Param|null, // Default: "ROLE_SUPER_ADMIN"
+ *     show_search?: bool|Param, // Shows a search field above the list of the settings (searches in the descriptions) // Default: false
  *     cache?: array{
  *         pool?: scalar|Param|null, // Service id of the cache pool of the settings (any Symfony cache pool: filesystem, Redis, ...); null: a filesystem cache in the cache directory of the kernel // Default: null
  *         ttl?: int|Param|null, // Lifetime of the cached settings in seconds; null: until they are cleared // Default: null
