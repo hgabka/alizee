@@ -41,3 +41,4 @@ yarn-error.log
 /.php-cs-fixer.cache
 ###< friendsofphp/php-cs-fixer ###
 /config/schema.json
+/.phpunit.cache/
