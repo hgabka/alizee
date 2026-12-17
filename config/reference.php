@@ -2415,6 +2415,14 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     locales?: list<scalar|Param|null>,
  *     template?: scalar|Param|null, // The template of the hgabka_menu() Twig function // Default: "@HgabkaMenu/Menu/menu.html.twig"
  * }
+ * @psalm-type HgabkaHttpCacheConfig = array{
+ *     enabled?: bool|Param, // Turns the reverse proxy, the cache headers and the purging on (it cannot be an env variable) // Default: false
+ *     default_shared_max_age?: int|Param, // Default: 3600
+ *     bypass_without_cookie?: scalar|Param|null, // Visitors without this cookie are passed to the application (e.g. for a language detection on the first visit) // Default: null
+ *     crawler_pattern?: scalar|Param|null, // User agents that are served from the cache even without the cookie above // Default: "/bot|crawl|spider|slurp|google|mediapartners|bingpreview|facebookexternalhit|embedly|quora link preview|lighthouse|pagespeed/i"
+ *     ignored_query_params?: list<scalar|Param|null>,
+ *     purge_on_change?: list<scalar|Param|null>,
+ * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
  *     parameters?: ParametersConfig,
@@ -2466,6 +2474,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     stimulus?: StimulusConfig,
  *     twig_component?: TwigComponentConfig,
  *     hgabka_menu?: HgabkaMenuConfig,
+ *     hgabka_http_cache?: HgabkaHttpCacheConfig,
  *     "when@dev"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -2520,6 +2529,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
+ *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *     },
  *     "when@prod"?: array{
  *         imports?: ImportsConfig,
@@ -2572,6 +2582,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
+ *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
@@ -2625,6 +2636,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stimulus?: StimulusConfig,
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
+ *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *     },
  *     ...<string, ExtensionType|array{ // extra keys must follow the when@%env% pattern or match an extension alias
  *         imports?: ImportsConfig,

@@ -1,0 +1,7 @@
+# off by default: in development a changed template would not show up
+hgabka_http_cache:
+    enabled: false
+
+when@prod:
+    hgabka_http_cache:
+        enabled: true

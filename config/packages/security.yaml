@@ -35,6 +35,7 @@ security:
             - ROLE_HGABKA_SEO_ADMIN_ROBOTS_ALL
         ROLE_ADMIN:
             - ROLE_USER
+            - ROLE_HTTP_CACHE_PURGE
             - ROLE_EMAIL_ADMIN
             - ROLE_SETTING_ADMIN
             - ROLE_SIMPLE_CONTENT_ADMIN
