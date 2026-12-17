@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b191c41b0beaad8e9a46ade4d2650dc9",
+    "content-hash": "3e5bd2fd1609a34461f10cc936da4de3",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -3226,16 +3226,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.11.4",
+            "version": "8.12.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/node-bundle.git",
-                "reference": "0a546f9fbdd0a725898ce43b7479a3ef050d5853"
+                "reference": "aee0816d2565d4108d6957b9136b08b0e9fcf1c9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/0a546f9fbdd0a725898ce43b7479a3ef050d5853",
-                "reference": "0a546f9fbdd0a725898ce43b7479a3ef050d5853",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/aee0816d2565d4108d6957b9136b08b0e9fcf1c9",
+                "reference": "aee0816d2565d4108d6957b9136b08b0e9fcf1c9",
                 "shasum": ""
             },
             "require": {
@@ -3246,7 +3246,10 @@
                 "php": "^8.4",
                 "symfony/expression-language": "^7.0|^8.0",
                 "symfony/form": "^7.0|^8.0",
-                "symfony/framework-bundle": "^7.0|^8.0"
+                "symfony/framework-bundle": "^7.1|^8.0"
+            },
+            "conflict": {
+                "hgabka/settings-bundle": "<8.13.0"
             },
             "require-dev": {
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
@@ -3291,7 +3294,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-17T08:43:20+00:00"
+            "time": "2026-12-17T10:15:10+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
@@ -3363,16 +3366,16 @@
         },
         {
             "name": "hgabka/seo-bundle",
-            "version": "8.10.0",
+            "version": "8.11.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/seo-bundle.git",
-                "reference": "efe683047b03c41e97726cfaed530fcab8d9a960"
+                "reference": "e68a401fb72c5e5ee1d367ecbe9a9973b14f0df0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/efe683047b03c41e97726cfaed530fcab8d9a960",
-                "reference": "efe683047b03c41e97726cfaed530fcab8d9a960",
+                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/e68a401fb72c5e5ee1d367ecbe9a9973b14f0df0",
+                "reference": "e68a401fb72c5e5ee1d367ecbe9a9973b14f0df0",
                 "shasum": ""
             },
             "require": {
@@ -3432,20 +3435,20 @@
                 "opengraph",
                 "seo"
             ],
-            "time": "2026-12-11T15:26:57+00:00"
+            "time": "2026-12-17T09:49:37+00:00"
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.12.1",
+            "version": "8.14.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/settings-bundle.git",
-                "reference": "8beed5bf794dde83ae765535795afee7821696f0"
+                "reference": "336ae2f298f071c01903d5a3c90e03a1f0db2dcd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/8beed5bf794dde83ae765535795afee7821696f0",
-                "reference": "8beed5bf794dde83ae765535795afee7821696f0",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/336ae2f298f071c01903d5a3c90e03a1f0db2dcd",
+                "reference": "336ae2f298f071c01903d5a3c90e03a1f0db2dcd",
                 "shasum": ""
             },
             "require": {
@@ -3500,7 +3503,7 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-16T12:19:16+00:00"
+            "time": "2026-12-17T10:31:21+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",

@@ -2299,6 +2299,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     publish_later_stepping?: scalar|Param|null, // Default: "15"
  *     unpublish_later_stepping?: scalar|Param|null, // Default: "15"
  *     user_entity_class?: scalar|Param|null, // Default: "App\\Entity\\User"
+ *     auto_redirect?: bool|Param, // A changed URL of a public page leaves a permanent redirect behind (needs hgabka/settings-bundle ^8.13) // Default: true
  *     show_add_homepage?: bool|Param, // Default: true
  *     show_duplicate_with_children?: bool|Param, // Default: false
  *     improved_url_chooser?: bool|Param, // Default: false
@@ -2387,6 +2388,13 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     editor_role?: scalar|Param|null, // Default: "ROLE_SETTING_ADMIN"
  *     creator_role?: scalar|Param|null, // Default: "ROLE_SUPER_ADMIN"
  *     show_search?: bool|Param, // Shows a search field above the list of the settings (searches in the descriptions) // Default: false
+ *     not_found_log?: bool|array{ // Collects the addresses that ended in a 404, so that they can be redirected from the admin
+ *         enabled?: bool|Param, // Resolved at compile time // Default: false
+ *         max_entries?: int|Param, // Default: 1000
+ *         only_with_referer?: bool|Param, // Only the addresses something linked to: keeps the guesses of robots out // Default: false
+ *         ignored_user_agents?: scalar|Param|null, // Regular expression of user agents whose requests are not kept (scanners and scripts, not the search engines); requests without a user agent are never kept. null: keep every user agent // Default: "/curl|wget|python|go-http|httpclient|libwww|java\\/|okhttp|scrapy|masscan|zgrab|nmap|nikto|sqlmap|nuclei|headless/i"
+ *         ignore?: list<scalar|Param|null>,
+ *     },
  *     cache?: array{
  *         pool?: scalar|Param|null, // Service id of the cache pool of the settings (any Symfony cache pool: filesystem, Redis, ...); null: a filesystem cache in the cache directory of the kernel // Default: null
  *         ttl?: int|Param|null, // Lifetime of the cached settings in seconds; null: until they are cleared // Default: null
