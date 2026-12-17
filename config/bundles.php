@@ -41,4 +41,5 @@ return [
     Symfony\UX\StimulusBundle\StimulusBundle::class => ['all' => true],
     Symfony\UX\TwigComponent\TwigComponentBundle::class => ['all' => true],
     Hgabka\MenuBundle\HgabkaMenuBundle::class => ['all' => true],
+    Hgabka\HttpCacheBundle\HgabkaHttpCacheBundle::class => ['all' => true],
 ];

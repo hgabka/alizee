@@ -28,3 +28,7 @@ Hgabka_pagepart:
 
 Hgabka_media_public:
     resource: '@HgabkaMediaBundle/Resources/config/routing_public.yaml'
+
+hgabka_http_cache:
+    resource: '@HgabkaHttpCacheBundle/config/routes.php'
+    prefix: /admin

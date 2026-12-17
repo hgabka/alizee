@@ -4,11 +4,13 @@ namespace App\Entity\Pages;
 
 use App\Form\Pages\ContentPageAdminType;
 use Doctrine\ORM\Mapping as ORM;
+use Hgabka\HttpCacheBundle\Attribute\HttpCache;
 use Hgabka\NodeBundle\Entity\AbstractPage;
 use Hgabka\PagePartBundle\Helper\HasPageTemplateInterface;
 
 #[ORM\Entity]
 #[ORM\Table(name: 'app_content_pages')]
+#[HttpCache]
 class ContentPage extends AbstractPage implements HasPageTemplateInterface
 {
     /**

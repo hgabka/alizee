@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "65490847a2abd4fac60a0b398a1f9200",
+    "content-hash": "b191c41b0beaad8e9a46ade4d2650dc9",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -2864,6 +2864,82 @@
             "time": "2026-12-11T15:26:41+00:00"
         },
         {
+            "name": "hgabka/http-cache-bundle",
+            "version": "8.11.0",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:hgabka/http-cache-bundle.git",
+                "reference": "4f09c20aa3fde6b1408d2a6c3fb9ba57fe88e763"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/4f09c20aa3fde6b1408d2a6c3fb9ba57fe88e763",
+                "reference": "4f09c20aa3fde6b1408d2a6c3fb9ba57fe88e763",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/doctrine-bundle": "^2.11|^3.0",
+                "doctrine/orm": "^3.0",
+                "php": "^8.4",
+                "symfony/console": "^7.3|^8.0",
+                "symfony/filesystem": "^7.3|^8.0",
+                "symfony/framework-bundle": "^7.3|^8.0",
+                "symfony/lock": "^7.3|^8.0",
+                "symfony/security-core": "^7.3|^8.0",
+                "symfony/security-csrf": "^7.3|^8.0",
+                "toflar/psr6-symfony-http-cache-store": "^4.3"
+            },
+            "require-dev": {
+                "knplabs/knp-menu": "^3.0",
+                "phpunit/phpunit": "^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.0"
+            },
+            "suggest": {
+                "sonata-project/admin-bundle": "For the Cache group of the admin menu"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "8.10.x-dev",
+                    "dev-v8": "8.10.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Hgabka\\HttpCacheBundle\\": "src"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Hgabka\\HttpCacheBundle\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gabe",
+                    "email": "hgabka@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "HTTP cache for CMS pages on the Symfony reverse proxy, purged when the content changes",
+            "homepage": "https://github.com/hgabka/http-cache-bundle",
+            "keywords": [
+                "cache",
+                "http cache",
+                "reverse proxy",
+                "symfony"
+            ],
+            "time": "2026-12-17T08:59:10+00:00"
+        },
+        {
             "name": "hgabka/i18n-routing-bundle",
             "version": "8.10.0",
             "target-dir": "JMS/I18nRoutingBundle",
@@ -3150,16 +3226,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.11.3",
+            "version": "8.11.4",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/node-bundle.git",
-                "reference": "8cf9704438230e3b004fffcbbfa2ced000fc8942"
+                "reference": "0a546f9fbdd0a725898ce43b7479a3ef050d5853"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/8cf9704438230e3b004fffcbbfa2ced000fc8942",
-                "reference": "8cf9704438230e3b004fffcbbfa2ced000fc8942",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/0a546f9fbdd0a725898ce43b7479a3ef050d5853",
+                "reference": "0a546f9fbdd0a725898ce43b7479a3ef050d5853",
                 "shasum": ""
             },
             "require": {
@@ -3215,7 +3291,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-15T11:13:50+00:00"
+            "time": "2026-12-17T08:43:20+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
@@ -12569,6 +12645,55 @@
             },
             "time": "2025-12-02T11:56:42+00:00",
             "published-time": "2025-12-11T21:29:16+00:00"
+        },
+        {
+            "name": "toflar/psr6-symfony-http-cache-store",
+            "version": "4.3.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/Toflar/psr6-symfony-http-cache-store.git",
+                "reference": "2e4d32b874ee32a9ee40261a236962287a9db1a4"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/Toflar/psr6-symfony-http-cache-store/zipball/2e4d32b874ee32a9ee40261a236962287a9db1a4",
+                "reference": "2e4d32b874ee32a9ee40261a236962287a9db1a4",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.1",
+                "symfony/cache": "^6.0 || ^7.0 || ^8.0",
+                "symfony/http-foundation": "^6.0 || ^7.0 || ^8.0",
+                "symfony/http-kernel": "^6.0 || ^7.0 || ^8.0",
+                "symfony/lock": "^6.0 || ^7.0 || ^8.0",
+                "symfony/options-resolver": "^6.0 || ^7.0 || ^8.0"
+            },
+            "require-dev": {
+                "symfony/phpunit-bridge": "^7.4 || ^8.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Toflar\\Psr6HttpCacheStore\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Yanick Witschi",
+                    "email": "yanick.witschi@terminal42.ch"
+                }
+            ],
+            "description": "An alternative store implementation for Symfony's HttpCache reverse proxy that supports auto-pruning of expired entries and cache invalidation by tags.",
+            "support": {
+                "issues": "https://github.com/Toflar/psr6-symfony-http-cache-store/issues",
+                "source": "https://github.com/Toflar/psr6-symfony-http-cache-store/tree/4.3.1"
+            },
+            "time": "2026-11-12T10:32:20+00:00",
+            "published-time": "2026-11-12T10:32:49+00:00"
         },
         {
             "name": "twig/cssinliner-extra",

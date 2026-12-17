@@ -18,6 +18,7 @@
         "gedmo/doctrine-extensions": "^3.6",
         "hgabka/acl-bundle": "^8.0",
         "hgabka/email-bundle": "^8.0",
+        "hgabka/http-cache-bundle": "^8.11.0",
         "hgabka/i18n-routing-bundle": "^8.0",
         "hgabka/logger-bundle": "^8.0",
         "hgabka/media-bundle": "^8.0",
@@ -71,6 +72,10 @@
         "twig/twig": "^2.12|^3.0"
     },
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "git@github.com:hgabka/http-cache-bundle.git"
+        },
         {
             "name": "menu-bundle",
             "type": "vcs",
