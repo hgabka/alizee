@@ -2657,16 +2657,16 @@
         },
         {
             "name": "hgabka/doctrine-translatable",
-            "version": "8.11.0",
+            "version": "8.11.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/doctrine-translatable.git",
-                "reference": "cae99808859f323b952c30671b5d0cb29228430e"
+                "reference": "534995991d2f1fd6e3d40727eac6838b6a64751e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/doctrine-translatable/zipball/cae99808859f323b952c30671b5d0cb29228430e",
-                "reference": "cae99808859f323b952c30671b5d0cb29228430e",
+                "url": "https://api.github.com/repos/hgabka/doctrine-translatable/zipball/534995991d2f1fd6e3d40727eac6838b6a64751e",
+                "reference": "534995991d2f1fd6e3d40727eac6838b6a64751e",
                 "shasum": ""
             },
             "require": {
@@ -2678,10 +2678,24 @@
                 "php": "^8.4"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
+                "doctrine/annotations": "^2.0",
+                "doctrine/doctrine-bundle": "^3.4",
                 "doctrine/orm": "^3.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
                 "symfony/yaml": "^6.0"
             },
             "type": "library",
@@ -2719,7 +2733,7 @@
                 "i18n",
                 "translatable"
             ],
-            "time": "2026-12-18T09:28:17+00:00"
+            "time": "2026-12-18T14:52:44+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable-bundle",
@@ -3080,16 +3094,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.12.1",
+            "version": "8.12.2",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/media-bundle.git",
-                "reference": "5fbea297874ad9187e7370d58db1f2f2ba484681"
+                "reference": "65e9de9174363d35e948c48d4f81db9b0ea07a0b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/5fbea297874ad9187e7370d58db1f2f2ba484681",
-                "reference": "5fbea297874ad9187e7370d58db1f2f2ba484681",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/65e9de9174363d35e948c48d4f81db9b0ea07a0b",
+                "reference": "65e9de9174363d35e948c48d4f81db9b0ea07a0b",
                 "shasum": ""
             },
             "require": {
@@ -3103,12 +3117,22 @@
                 "twig/intl-extra": "^3.3"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "doctrine/doctrine-fixtures-bundle": "^3.4",
                 "gedmo/doctrine-extensions": "^3.0",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3146,7 +3170,7 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-18T12:33:15+00:00"
+            "time": "2026-12-18T14:52:42+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
@@ -3228,16 +3252,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.15.0",
+            "version": "8.15.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/node-bundle.git",
-                "reference": "757713d12b0e346ea5cba41b87d73b1483293533"
+                "reference": "7d1858a81036116e4d3e39e2f3b268074e3598af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/757713d12b0e346ea5cba41b87d73b1483293533",
-                "reference": "757713d12b0e346ea5cba41b87d73b1483293533",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/7d1858a81036116e4d3e39e2f3b268074e3598af",
+                "reference": "7d1858a81036116e4d3e39e2f3b268074e3598af",
                 "shasum": ""
             },
             "require": {
@@ -3254,11 +3278,22 @@
                 "hgabka/settings-bundle": "<8.13.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "gedmo/doctrine-extensions": "^3.0",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/settings-bundle": "^8.15",
+                "hgabka/utils-bundle": "^8.13.1",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3296,20 +3331,20 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-18T13:44:38+00:00"
+            "time": "2026-12-18T14:52:33+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.11.0",
+            "version": "8.11.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/pagepart-bundle.git",
-                "reference": "784e4fc76c308d48d3fd9052d0dbc09e85444308"
+                "reference": "d0b88ec36db2eb064dafa7d8f109b8ff636943eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/784e4fc76c308d48d3fd9052d0dbc09e85444308",
-                "reference": "784e4fc76c308d48d3fd9052d0dbc09e85444308",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/d0b88ec36db2eb064dafa7d8f109b8ff636943eb",
+                "reference": "d0b88ec36db2eb064dafa7d8f109b8ff636943eb",
                 "shasum": ""
             },
             "require": {
@@ -3318,15 +3353,26 @@
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
+                "doctrine/doctrine-bundle": "^3.4",
                 "doctrine/orm": "^3.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/media-bundle": "^8.10.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
                 "symfony/config": "^7.0|^8.0",
                 "symfony/dependency-injection": "^7.0|^8.0",
                 "symfony/form": "^7.0|^8.0",
                 "symfony/http-kernel": "^7.0|^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3364,20 +3410,20 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-18T13:44:38+00:00"
+            "time": "2026-12-18T14:52:35+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
-            "version": "8.12.0",
+            "version": "8.12.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/seo-bundle.git",
-                "reference": "497bd1866856eb12718611185b6a85960655513c"
+                "reference": "b7ff80e46336aebf3dfa35ea0a99c66b25e5b521"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/497bd1866856eb12718611185b6a85960655513c",
-                "reference": "497bd1866856eb12718611185b6a85960655513c",
+                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/b7ff80e46336aebf3dfa35ea0a99c66b25e5b521",
+                "reference": "b7ff80e46336aebf3dfa35ea0a99c66b25e5b521",
                 "shasum": ""
             },
             "require": {
@@ -3387,13 +3433,22 @@
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "doctrine/orm": "^3.7",
                 "gedmo/doctrine-extensions": "^3.0",
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/node-bundle": "^7.1|^8.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3437,20 +3492,20 @@
                 "opengraph",
                 "seo"
             ],
-            "time": "2026-12-18T13:44:38+00:00"
+            "time": "2026-12-18T14:52:36+00:00"
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.15.0",
+            "version": "8.15.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/settings-bundle.git",
-                "reference": "726dae213d96cdfdc1fc14d8d55779f1be978593"
+                "reference": "ba11ea4205e8c9d775a0a43f8bd51b76a9b70efa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/726dae213d96cdfdc1fc14d8d55779f1be978593",
-                "reference": "726dae213d96cdfdc1fc14d8d55779f1be978593",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/ba11ea4205e8c9d775a0a43f8bd51b76a9b70efa",
+                "reference": "ba11ea4205e8c9d775a0a43f8bd51b76a9b70efa",
                 "shasum": ""
             },
             "require": {
@@ -3463,11 +3518,22 @@
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
                 "sonata-project/form-extensions": "^2.0",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3505,20 +3571,20 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-18T09:29:31+00:00"
+            "time": "2026-12-18T14:52:38+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
-            "version": "8.11.0",
+            "version": "8.11.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/simple-content-bundle.git",
-                "reference": "8d04dfa498702ed00e41c6e12b27e750fe7cb857"
+                "reference": "530af9135833aa075f7b90c18927f2107ba2ef28"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/simple-content-bundle/zipball/8d04dfa498702ed00e41c6e12b27e750fe7cb857",
-                "reference": "8d04dfa498702ed00e41c6e12b27e750fe7cb857",
+                "url": "https://api.github.com/repos/hgabka/simple-content-bundle/zipball/530af9135833aa075f7b90c18927f2107ba2ef28",
+                "reference": "530af9135833aa075f7b90c18927f2107ba2ef28",
                 "shasum": ""
             },
             "require": {
@@ -3528,11 +3594,22 @@
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
                 "sonata-project/admin-bundle": "^4.0",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
             "type": "symfony-bundle",
@@ -3569,20 +3646,20 @@
             ],
             "description": "Simple content bundle",
             "homepage": "https://github.com/hgabka/simple-content-bundle",
-            "time": "2026-12-18T09:29:31+00:00"
+            "time": "2026-12-18T14:52:40+00:00"
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.13.0",
+            "version": "8.13.1",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/utils-bundle.git",
-                "reference": "20c6d505b90a6d9931c606298522205a84c7086d"
+                "reference": "59f343efd4528eb25125a622f65b51422549cff5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/20c6d505b90a6d9931c606298522205a84c7086d",
-                "reference": "20c6d505b90a6d9931c606298522205a84c7086d",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/59f343efd4528eb25125a622f65b51422549cff5",
+                "reference": "59f343efd4528eb25125a622f65b51422549cff5",
                 "shasum": ""
             },
             "require": {
@@ -3610,10 +3687,22 @@
                 "hgabka/translator-bundle": "<8.13.0"
             },
             "require-dev": {
+                "doctrine/doctrine-bundle": "^3.4",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
                 "phpoffice/phpspreadsheet": "^2.4|^5.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
             "suggest": {
@@ -3653,7 +3742,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-18T13:44:38+00:00"
+            "time": "2026-12-18T14:39:22+00:00"
         },
         {
             "name": "imagine/imagine",
