@@ -44,8 +44,10 @@ class TestSiteFixtures extends Fixture implements OrderedFixtureInterface
 
     /**
      * Defined locales during generation.
+     *
+     * @var list<string>
      */
-    private $requiredLocales;
+    private array $requiredLocales;
 
     /**
      * TestSiteFixtures constructor.
@@ -53,13 +55,13 @@ class TestSiteFixtures extends Fixture implements OrderedFixtureInterface
      * @param PageCreatorService     $pageCreator
      * @param PagePartCreatorService $pagePartCreator
      * @param UserManager            $userManager
-     * @param                        $requiredLocales
+     * @param string                 $requiredLocales the locales, separated by "|"
      */
     public function __construct(
         PageCreatorService $pageCreator,
         PagePartCreatorService $pagePartCreator,
         UserManager $userManager,
-        $requiredLocales,
+        string $requiredLocales,
     ) {
         $this->pageCreator = $pageCreator;
         $this->pagePartCreator = $pagePartCreator;
@@ -118,7 +120,7 @@ class TestSiteFixtures extends Fixture implements OrderedFixtureInterface
         return 51;
     }
 
-    protected function createNewContentPageHelper($parent, $title, $slug, $internalName): ContentPage
+    protected function createNewContentPageHelper(Node $parent, string $title, string $slug, string $internalName): ContentPage
     {
         $contentPage = new ContentPage();
         $contentPage->setTitle($title);

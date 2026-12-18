@@ -22,7 +22,7 @@ class FolderPage extends AbstractFolderPage
     }
 
     /**
-     * @return array
+     * @return array<array<string, mixed>>
      */
     public function getPossibleChildTypes(): array
     {

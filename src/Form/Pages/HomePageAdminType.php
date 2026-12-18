@@ -21,7 +21,7 @@ class HomePageAdminType extends PageAdminType
      * @see FormTypeExtensionInterface::buildForm()
      *
      * @param FormBuilderInterface $builder The form builder
-     * @param array                $options The options
+     * @param array<string, mixed> $options The options
      *
      * @SuppressWarnings("unused")
      */

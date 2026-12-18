@@ -24,7 +24,7 @@ class ContentPage extends AbstractPage implements HasPageTemplateInterface
     }
 
     /**
-     * @return array
+     * @return array<array<string, mixed>>
      */
     public function getPossibleChildTypes(): array
     {

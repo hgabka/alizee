@@ -5,6 +5,7 @@ namespace App\Command;
 use Doctrine\ORM\EntityManagerInterface;
 use Hgabka\NodeBundle\Entity\Node;
 use Hgabka\UtilsBundle\Helper\Security\Acl\Permission\MaskBuilder;
+use Symfony\Component\Console\Attribute\AsCommand;
 use Symfony\Component\Console\Command\Command;
 use Symfony\Component\Console\Input\InputInterface;
 use Symfony\Component\Console\Output\OutputInterface;
@@ -17,10 +18,9 @@ use Symfony\Component\Security\Acl\Model\ObjectIdentityRetrievalStrategyInterfac
 /**
  * Basic initialization of ACL entries for all nodes.
  */
+#[AsCommand(name: 'node:init:acl', description: 'Basic initialization of ACL for projects', help: 'The <info>node:init:acl</info> will create basic ACL entries for the nodes of the current project')]
 class InitAclCommand extends Command
 {
-    protected static $defaultName = 'node:init:acl';
-
     protected ?ObjectIdentityRetrievalStrategy $oiaStrategy = null;
 
     private EntityManagerInterface $entityManager;
@@ -44,16 +44,6 @@ class InitAclCommand extends Command
         $this->oiaStrategy = $oiaStrategy;
 
         return $this;
-    }
-
-    /**
-     * {@inheritdoc}
-     */
-    protected function configure(): void
-    {
-        $this->setName(static::$defaultName)
-             ->setDescription('Basic initialization of ACL for projects')
-             ->setHelp('The <info>node:init:acl</info> will create basic ACL entries for the nodes of the current project');
     }
 
     /**
