@@ -18,7 +18,7 @@ the real migration chain on an empty database), and re-run it after adding migra
 
 ```bash
 ddev csfix --dry-run                          # check formatting (`ddev csfix` fixes it)
-ddev exec "vendor/bin/phpstan analyse"        # static analysis, level 5, no baseline
+ddev exec "vendor/bin/phpstan analyse"        # static analysis, level 7, no baseline
 ddev exec "php bin/phpunit"                   # test suite
 ```
 

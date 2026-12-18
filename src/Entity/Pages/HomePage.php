@@ -26,7 +26,7 @@ class HomePage extends AbstractPage implements HasPageTemplateInterface, HomePag
     }
 
     /**
-     * @return array
+     * @return array<array<string, mixed>>
      */
     public function getPossibleChildTypes(): array
     {

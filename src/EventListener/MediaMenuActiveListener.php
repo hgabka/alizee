@@ -36,8 +36,8 @@ class MediaMenuActiveListener implements EventSubscriberInterface
             return;
         }
 
-        $folderId = $this->requestStack->getCurrentRequest()?->query->get('folderId');
-        if (null === $folderId) {
+        $folderId = $this->requestStack->getCurrentRequest()?->query->getString('folderId');
+        if (null === $folderId || '' === $folderId) {
             return;
         }
 
@@ -45,7 +45,7 @@ class MediaMenuActiveListener implements EventSubscriberInterface
             $query = [];
             parse_str((string) parse_url($child->getUri() ?? '', PHP_URL_QUERY), $query);
 
-            if (isset($query['folderId']) && (string) $query['folderId'] === (string) $folderId) {
+            if (($query['folderId'] ?? null) === $folderId) {
                 $child->setCurrent(true);
 
                 break;

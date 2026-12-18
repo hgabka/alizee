@@ -22,7 +22,7 @@ use Symfony\Component\EventDispatcher\Attribute\AsEventListener;
 final readonly class MenuOrderListener
 {
     /**
-     * @param string[] $order
+     * @param list<string> $order
      */
     public function __construct(
         #[Autowire('%admin_menu_order%')]

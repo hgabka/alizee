@@ -5,10 +5,13 @@ namespace App\Admin\Extensions;
 use Sonata\AdminBundle\Admin\AbstractAdminExtension;
 use Sonata\AdminBundle\Datagrid\DatagridMapper;
 
+/**
+ * @extends AbstractAdminExtension<object>
+ */
 final class CommonExtension extends AbstractAdminExtension
 {
     /**
-     * @param DatagridMapper $datagridMapper
+     * @param DatagridMapper<object> $datagridMapper
      */
     public function configureDatagridFilters(DatagridMapper $datagridMapper): void
     {

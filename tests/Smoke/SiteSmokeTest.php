@@ -5,6 +5,7 @@ namespace App\Tests\Smoke;
 use App\Entity\Pages\ContentPage;
 use App\Entity\Pages\HomePage;
 use App\Entity\User;
+use App\Tests\TypedServices;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\EntityManagerInterface;
 use Hgabka\NodeBundle\Entity\NodeTranslation;
@@ -18,6 +19,8 @@ use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
  */
 class SiteSmokeTest extends WebTestCase
 {
+    use TypedServices;
+
     /** the tables the page creation writes to */
     private const TABLES = ['hg_node_node_versions', 'hg_node_node_translations', 'hg_node_nodes', 'app_home_pages', 'app_content_pages', 'hg_seo_seo', 'acl_object_identity_ancestors', 'acl_entries', 'acl_object_identities'];
 
@@ -105,7 +108,9 @@ class SiteSmokeTest extends WebTestCase
 
     private function loginAsAdmin(): void
     {
-        $this->client->loginUser($this->entityManager()->getRepository(User::class)->findOneBy(['username' => 'smoke-test']), 'admin');
+        $user = $this->entityManager()->getRepository(User::class)->findOneBy(['username' => 'smoke-test']);
+        self::assertInstanceOf(User::class, $user);
+        $this->client->loginUser($user, 'admin');
     }
 
     private function page(HomePage|ContentPage $page, string $slug, bool $online, ?NodeTranslation $parent = null): NodeTranslation
@@ -116,7 +121,7 @@ class SiteSmokeTest extends WebTestCase
             $options['parent'] = $parent->getNode();
         }
 
-        $node = static::getContainer()->get(PageCreatorService::class)->createPage($page, [[
+        $node = self::service(PageCreatorService::class)->createPage($page, [[
             'language' => 'hu',
             'callback' => static function ($page, NodeTranslation $translation) use ($slug, $parent): void {
                 $translation->setTitle($slug);
@@ -134,7 +139,7 @@ class SiteSmokeTest extends WebTestCase
 
     private function entityManager(): EntityManagerInterface
     {
-        return static::getContainer()->get(EntityManagerInterface::class);
+        return self::service(EntityManagerInterface::class);
     }
 
     private function connection(): Connection
