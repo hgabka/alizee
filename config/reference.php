@@ -2295,6 +2295,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  *     api?: array{
  *         cache_max_age?: int|Param, // Default: 300
+ *         preview_url?: scalar|Param|null, // Address of the frontend that shows the preview of a page from the API: {token}, {locale} and {slug} are replaced. Empty: the preview opens on the Symfony site // Default: null
  *     },
  *     publish_later_stepping?: scalar|Param|null, // Default: "15"
  *     unpublish_later_stepping?: scalar|Param|null, // Default: "15"
@@ -2430,6 +2431,11 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     crawler_pattern?: scalar|Param|null, // User agents that are served from the cache even without the cookie above // Default: "/bot|crawl|spider|slurp|google|mediapartners|bingpreview|facebookexternalhit|embedly|quora link preview|lighthouse|pagespeed/i"
  *     ignored_query_params?: list<scalar|Param|null>,
  *     purge_on_change?: list<scalar|Param|null>,
+ *     notify?: array<array{ // Default: []
+ *         url?: scalar|Param|null,
+ *         secret?: scalar|Param|null, // Signs the request (HMAC-SHA256)
+ *         timeout?: float|Param, // Default: 3.0
+ *     }>,
  * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
