@@ -3650,16 +3650,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.13.1",
+            "version": "8.14.0",
             "source": {
                 "type": "git",
                 "url": "git@github.com:hgabka/utils-bundle.git",
-                "reference": "59f343efd4528eb25125a622f65b51422549cff5"
+                "reference": "095a08cb2971bf3e1177223f640fa68eb2a51522"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/59f343efd4528eb25125a622f65b51422549cff5",
-                "reference": "59f343efd4528eb25125a622f65b51422549cff5",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/095a08cb2971bf3e1177223f640fa68eb2a51522",
+                "reference": "095a08cb2971bf3e1177223f640fa68eb2a51522",
                 "shasum": ""
             },
             "require": {
@@ -3742,7 +3742,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-18T14:39:22+00:00"
+            "time": "2026-12-19T06:07:36+00:00"
         },
         {
             "name": "imagine/imagine",
@@ -14396,16 +14396,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.6.3",
+            "version": "14.6.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf"
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
-                "reference": "f8799c29217d9f8c91fa0948e68dc8ec67b0e0bf",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
+                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
                 "shasum": ""
             },
             "require": {
@@ -14423,7 +14423,7 @@
                 "sebastian/version": "^7.1.0"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.5.2"
+                "phpunit/phpunit": "^13.5.4"
             },
             "suggest": {
                 "ext-pcov": "PHP extension that provides line coverage",
@@ -14461,7 +14461,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.3"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.4"
             },
             "funding": [
                 {
@@ -14477,8 +14477,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-16T08:50:00+00:00",
-            "published-time": "2026-12-16T08:50:46+00:00"
+            "time": "2026-12-17T15:01:45+00:00",
+            "published-time": "2026-12-17T15:02:40+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
