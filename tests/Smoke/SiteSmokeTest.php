@@ -8,21 +8,27 @@ use App\Entity\User;
 use App\Tests\TypedServices;
 use Doctrine\DBAL\Connection;
 use Doctrine\ORM\EntityManagerInterface;
+use Hgabka\MediaBundle\Entity\Folder;
+use Hgabka\MediaBundle\Entity\Media;
 use Hgabka\NodeBundle\Entity\NodeTranslation;
 use Hgabka\NodeBundle\Helper\Services\PageCreatorService;
+use Symfony\Bundle\FrameworkBundle\Console\Application;
 use Symfony\Bundle\FrameworkBundle\KernelBrowser;
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
+use Symfony\Component\Console\Tester\CommandTester;
 
 /**
  * The basics of every project: the public pages open, the admin needs a login, a preview needs a signed link.
  * Extend it with the pages of the project.
+ *
+ * @coversNothing
  */
 class SiteSmokeTest extends WebTestCase
 {
     use TypedServices;
 
-    /** the tables the page creation writes to */
-    private const TABLES = ['hg_node_node_versions', 'hg_node_node_translations', 'hg_node_nodes', 'app_home_pages', 'app_content_pages', 'hg_seo_seo', 'acl_object_identity_ancestors', 'acl_entries', 'acl_object_identities'];
+    /** the tables the tests write to */
+    private const TABLES = ['hg_media_folders', 'hg_media_folder_translation', 'hg_media_media', 'hg_media_media_translation', 'hg_node_node_versions', 'hg_node_node_translations', 'hg_node_nodes', 'app_home_pages', 'app_content_pages', 'hg_seo_seo', 'acl_object_identity_ancestors', 'acl_entries', 'acl_object_identities'];
 
     private KernelBrowser $client;
 
@@ -104,6 +110,61 @@ class SiteSmokeTest extends WebTestCase
         $this->loginAsAdmin();
         $this->client->request('GET', '/admin/cms/list');
         $this->assertResponseIsSuccessful();
+    }
+
+    public function testEveryPageOfTheAdminMenuOpens(): void
+    {
+        $this->mediaFolder();
+        $this->loginAsAdmin();
+
+        $crawler = $this->client->request('GET', '/admin/dashboard');
+        $this->assertResponseIsSuccessful();
+        $urls = array_unique($crawler->filter('.sidebar-menu a[href^="/"]')->extract(['href']));
+        self::assertGreaterThan(5, count($urls), 'The admin menu is not there');
+
+        foreach ($urls as $url) {
+            $this->client->request('GET', $url);
+            while ($this->client->getResponse()->isRedirection()) {
+                $this->client->followRedirect();
+            }
+            $this->assertResponseIsSuccessful($url);
+        }
+    }
+
+    public function testThePageEditorAndTheMediaPagesOpen(): void
+    {
+        $page = $this->page(new ContentPage(), 'smoke-edit', true);
+        $media = (new Media())->setCurrentLocale('hu')->setUuid(uniqid('smoke'))->setName('smoke.pdf')
+            ->setContentType('application/pdf')->setLocation('local')->setOriginalFilename('smoke.pdf')->setUrl('/uploads/media/smoke.pdf');
+        $media->setFolder($this->mediaFolder());
+        $this->entityManager()->persist($media);
+        $this->entityManager()->flush();
+        $this->loginAsAdmin();
+
+        foreach (['/admin/cms/nodes/' . $page->getNode()?->getId(), '/admin/media/' . $media->getId(), '/admin/media/usage/' . $media->getId()] as $url) {
+            $this->client->request('GET', $url);
+            $this->assertResponseIsSuccessful($url);
+        }
+    }
+
+    public function testTheScheduledCommandsRun(): void
+    {
+        $application = new Application(self::$kernel);
+
+        foreach (['hgabka:nodes:cron', 'hgabka:links:check'] as $name) {
+            $tester = new CommandTester($application->find($name));
+            $this->assertSame(0, $tester->execute([]), $name . ': ' . $tester->getDisplay());
+        }
+    }
+
+    private function mediaFolder(): Folder
+    {
+        $folder = (new Folder())->setCurrentLocale('hu')->setRel('media');
+        $folder->setName('smoke');
+        $this->entityManager()->persist($folder);
+        $this->entityManager()->flush();
+
+        return $folder;
     }
 
     private function loginAsAdmin(): void

@@ -9,7 +9,8 @@ New project from it (needs PHP 8.4 and GitHub SSH access on the host; `--prefer-
 ## Tests
 
 PHPUnit lives in `tests/` (`ddev exec "php bin/phpunit"`). `tests/Smoke` checks the basics of every project (public
-pages, sitemap, admin login, preview protection); extend it with the pages of the project. The functional tests boot
+pages, sitemap, admin login, preview protection, every page of the admin menu, the page editor and the media pages, the
+scheduled commands, the prod container); extend it with the pages of the project. The functional tests boot
 the kernel against the ddev schema **`db_test`**: build it once with `tools/setup-test-db.sh` (run from the host; it runs
 the real migration chain on an empty database), and re-run it after adding migrations. The test env does not load
 `.env.local`: what the app needs at boot gets dummy values in `.env.test`.
