@@ -75,68 +75,84 @@
     "repositories": [
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/http-cache-bundle.git"
+            "url": "https://github.com/hgabka/http-cache-bundle.git",
+            "no-api": true
         },
         {
             "name": "menu-bundle",
             "type": "vcs",
-            "url": "git@github.com:hgabka/menu-bundle.git"
+            "url": "https://github.com/hgabka/menu-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/logger-bundle.git"
+            "url": "https://github.com/hgabka/logger-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/node-bundle.git"
+            "url": "https://github.com/hgabka/node-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/media-bundle.git"
+            "url": "https://github.com/hgabka/media-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/settings-bundle.git"
+            "url": "https://github.com/hgabka/settings-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/utils-bundle.git"
+            "url": "https://github.com/hgabka/utils-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/seo-bundle.git"
+            "url": "https://github.com/hgabka/seo-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/pagepart-bundle.git"
+            "url": "https://github.com/hgabka/pagepart-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/doctrine-translatable.git"
+            "url": "https://github.com/hgabka/doctrine-translatable.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/doctrine-translatable-bundle.git"
+            "url": "https://github.com/hgabka/doctrine-translatable-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/email-bundle.git"
+            "url": "https://github.com/hgabka/email-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/simple-content-bundle.git"
+            "url": "https://github.com/hgabka/simple-content-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/i18n-routing-bundle.git"
+            "url": "https://github.com/hgabka/i18n-routing-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/acl-bundle.git"
+            "url": "https://github.com/hgabka/acl-bundle.git",
+            "no-api": true
         },
         {
             "type": "vcs",
-            "url": "git@github.com:hgabka/security-acl.git"
+            "url": "https://github.com/hgabka/security-acl.git",
+            "no-api": true
         }
     ],
     "config": {

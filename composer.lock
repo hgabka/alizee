@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f94430f1b3af2bed2d248f0ebdacdfc",
+    "content-hash": "1a51473caa0df79f6d948aa31b67950c",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -2591,7 +2591,7 @@
             "version": "8.10.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/acl-bundle.git",
+                "url": "https://github.com/hgabka/acl-bundle.git",
                 "reference": "42620d4458f90e473528a4e10157ca33bb116683"
             },
             "dist": {
@@ -2660,7 +2660,7 @@
             "version": "8.11.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/doctrine-translatable.git",
+                "url": "https://github.com/hgabka/doctrine-translatable.git",
                 "reference": "534995991d2f1fd6e3d40727eac6838b6a64751e"
             },
             "dist": {
@@ -2740,7 +2740,7 @@
             "version": "8.10.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/doctrine-translatable-bundle.git",
+                "url": "https://github.com/hgabka/doctrine-translatable-bundle.git",
                 "reference": "bc9b85d3982975e36af0413b3a8aa38dbfdbf2ad"
             },
             "dist": {
@@ -2811,7 +2811,7 @@
             "version": "8.11.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/email-bundle.git",
+                "url": "https://github.com/hgabka/email-bundle.git",
                 "reference": "0adafb4472d80bb8135de3c6694a0cba8b050415"
             },
             "dist": {
@@ -2882,7 +2882,7 @@
             "version": "8.12.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/http-cache-bundle.git",
+                "url": "https://github.com/hgabka/http-cache-bundle.git",
                 "reference": "69f848c305055797f591364356fcaedca938e1bb"
             },
             "dist": {
@@ -2961,7 +2961,7 @@
             "target-dir": "JMS/I18nRoutingBundle",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/i18n-routing-bundle.git",
+                "url": "https://github.com/hgabka/i18n-routing-bundle.git",
                 "reference": "c61c0666d16622b5a664eb4a7ef9bba6af262d1b"
             },
             "dist": {
@@ -3029,7 +3029,7 @@
             "version": "8.10.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/logger-bundle.git",
+                "url": "https://github.com/hgabka/logger-bundle.git",
                 "reference": "388203686ac2dc36bfa2f9beaeb4b476d4a1d15d"
             },
             "dist": {
@@ -3094,16 +3094,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.15.0",
+            "version": "8.15.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/media-bundle.git",
-                "reference": "853ff5966178c9289ec529da189b5d0c79dd6bd8"
+                "url": "https://github.com/hgabka/media-bundle.git",
+                "reference": "40fa048fc05727f5ba91b239eb0a05387a9b6f63"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/853ff5966178c9289ec529da189b5d0c79dd6bd8",
-                "reference": "853ff5966178c9289ec529da189b5d0c79dd6bd8",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/40fa048fc05727f5ba91b239eb0a05387a9b6f63",
+                "reference": "40fa048fc05727f5ba91b239eb0a05387a9b6f63",
                 "shasum": ""
             },
             "require": {
@@ -3170,14 +3170,14 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-20T09:14:40+00:00"
+            "time": "2026-12-20T09:28:18+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
             "version": "8.10.5",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/menu-bundle.git",
+                "url": "https://github.com/hgabka/menu-bundle.git",
                 "reference": "599460720773bb1eb5217c69ebba4a96dad573c7"
             },
             "dist": {
@@ -3255,7 +3255,7 @@
             "version": "8.16.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/node-bundle.git",
+                "url": "https://github.com/hgabka/node-bundle.git",
                 "reference": "0ea93650d562dad467e51f382656fcfa9401bfb3"
             },
             "dist": {
@@ -3340,7 +3340,7 @@
             "version": "8.11.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/pagepart-bundle.git",
+                "url": "https://github.com/hgabka/pagepart-bundle.git",
                 "reference": "d0b88ec36db2eb064dafa7d8f109b8ff636943eb"
             },
             "dist": {
@@ -3419,7 +3419,7 @@
             "version": "8.12.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/seo-bundle.git",
+                "url": "https://github.com/hgabka/seo-bundle.git",
                 "reference": "b7ff80e46336aebf3dfa35ea0a99c66b25e5b521"
             },
             "dist": {
@@ -3501,7 +3501,7 @@
             "version": "8.15.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/settings-bundle.git",
+                "url": "https://github.com/hgabka/settings-bundle.git",
                 "reference": "ba11ea4205e8c9d775a0a43f8bd51b76a9b70efa"
             },
             "dist": {
@@ -3580,7 +3580,7 @@
             "version": "8.11.1",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/simple-content-bundle.git",
+                "url": "https://github.com/hgabka/simple-content-bundle.git",
                 "reference": "530af9135833aa075f7b90c18927f2107ba2ef28"
             },
             "dist": {
@@ -3655,7 +3655,7 @@
             "version": "8.14.0",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/utils-bundle.git",
+                "url": "https://github.com/hgabka/utils-bundle.git",
                 "reference": "095a08cb2971bf3e1177223f640fa68eb2a51522"
             },
             "dist": {
@@ -10711,7 +10711,7 @@
             "version": "8.0.2",
             "source": {
                 "type": "git",
-                "url": "git@github.com:hgabka/security-acl.git",
+                "url": "https://github.com/hgabka/security-acl.git",
                 "reference": "863695e84b030caca688795f0b52e9b777ea620d"
             },
             "dist": {
@@ -15634,24 +15634,24 @@
         },
         {
             "name": "sebastian/diff",
-            "version": "9.0.1",
+            "version": "9.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26"
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/a2df6626c1baf31d5a88674882a3072f151b5a26",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/c5e302c86672a6b553d10100c558553583dc22de",
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.3.1",
-                "symfony/process": "^7.4.17"
+                "phpunit/phpunit": "^13.5.4",
+                "symfony/process": "^7.4.27"
             },
             "type": "library",
             "extra": {
@@ -15689,7 +15689,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/diff/issues",
                 "security": "https://github.com/sebastianbergmann/diff/security/policy",
-                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.2"
             },
             "funding": [
                 {
@@ -15703,14 +15703,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/diff",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-25T15:38:55+00:00",
-            "published-time": "2026-08-25T15:39:44+00:00"
+            "time": "2026-12-20T10:16:22+00:00",
+            "published-time": "2026-12-20T10:17:12+00:00"
         },
         {
             "name": "sebastian/environment",
