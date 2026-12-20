@@ -1730,6 +1730,9 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     cache?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: false
  *     },
+ *     clock?: bool|array{
+ *         enabled?: bool|Param, // Resolved at compile time // Default: false
+ *     },
  *     html?: bool|array{
  *         enabled?: bool|Param, // Resolved at compile time // Default: true
  *     },
@@ -2237,6 +2240,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         images?: scalar|Param|null, // Default: "imageroot"
  *         files?: scalar|Param|null, // Default: "fileroot"
  *     },
+ *     usage_ignored_entities?: list<scalar|Param|null>,
  * }
  * @psalm-type A2lixAutoFormConfig = array{
  *     children_excluded?: list<scalar|Param|null>,
@@ -2301,6 +2305,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     unpublish_later_stepping?: scalar|Param|null, // Default: "15"
  *     user_entity_class?: scalar|Param|null, // Default: "App\\Entity\\User"
  *     auto_redirect?: bool|Param, // A changed URL of a public page leaves a permanent redirect behind (needs hgabka/settings-bundle ^8.13) // Default: true
+ *     link_check_ignored_entities?: list<scalar|Param|null>,
  *     show_add_homepage?: bool|Param, // Default: true
  *     show_duplicate_with_children?: bool|Param, // Default: false
  *     improved_url_chooser?: bool|Param, // Default: false
