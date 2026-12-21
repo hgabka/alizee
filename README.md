@@ -51,8 +51,9 @@ The runner starts the jobs that the bundles mark and records every run:
 | `hgabka:nodes:cron` | every 15 minutes (`*/15`, set in `config/packages/hgabka_cron.yaml`: the editors choose the time of a scheduled publication in steps of 15 minutes) | publishes and unpublishes the pages at their time |
 | `hgabka:links:check` | nightly, 03:30 | looks for the broken links of the content |
 | `hgabka:links:check --external` | Sunday, 04:00 | the addresses of other sites too (slow); only with `symfony/http-client` |
-| `hgabka:email:send-emails`, `send-messages` | off | the mail queue is not run by the runner here; turn them on under `hgabka_cron.jobs` if the queue is wanted |
 
+- **Time zone:** the schedules are read in `Europe/Budapest` (`hgabka_cron.timezone`), whatever the `date.timezone` of the PHP of the server is.
+- **Left out:** the jobs of the mail queue (`hgabka:email:send-emails`, `send-messages`) are no jobs here (`hgabka_cron.exclude`); if a project runs the queue with the runner, it removes them from the list.
 - **Admin:** *Rendszer / Időzített feladatok* (`/admin/cron/list`): the state of the jobs, the last run, "run now", turning a job on or off, the history. Role: `ROLE_CRON_ADMIN` (part of `ROLE_ADMIN`).
 - **Trouble:** one mail to the recipients in `config/packages/hgabka_cron.yaml` (in production, when a job fails, times out, crashes or does not start; not every minute while it lasts).
 - **Cron lines the server has already** (for `hgabka:nodes:cron` or the mail queue) may stay: their runs are recorded, and the runner does not start again what the crontab started in its time slice. Remove them when the runner has taken over.

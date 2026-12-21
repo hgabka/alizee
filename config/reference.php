@@ -2445,6 +2445,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  * @psalm-type HgabkaCronConfig = array{
  *     console?: scalar|Param|null, // The console script the jobs are run with // Default: "%kernel.project_dir%/bin/console"
  *     arguments?: list<scalar|Param|null>,
+ *     timezone?: scalar|Param|null, // The time zone the schedules are written in, e.g. "Europe/Budapest"; empty: the default time zone of PHP (date.timezone). The times of the runs and of the admin are in the time zone of PHP in any case. // Default: null
  *     output_limit?: int|Param, // How many bytes of the end of the output of a job are kept (the output may hold personal data: only the admin sees it) // Default: 8192
  *     retention_days?: int|Param, // The runs older than this are deleted // Default: 30
  *     notify?: array{ // Telling the operators when a job fails, times out, crashes or is overdue (once, when the trouble begins). It goes by the mail of the logger bundle.
@@ -2452,6 +2453,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         recipients?: list<scalar|Param|null>,
  *         exclude?: list<scalar|Param|null>,
  *     },
+ *     exclude?: list<scalar|Param|null>,
  *     jobs?: array<array{ // Default: []
  *         schedule?: scalar|Param|null, // Default: null
  *         command?: scalar|Param|null, // the console command, when the name of the job is not it // Default: null
