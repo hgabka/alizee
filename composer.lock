@@ -2722,16 +2722,16 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.11.0",
+            "version": "8.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "273019ac93aa920db4454fa85ccb1281f34e0946"
+                "reference": "7dd4fe13aa9e037e1add9853bff8a2270c0b0691"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/273019ac93aa920db4454fa85ccb1281f34e0946",
-                "reference": "273019ac93aa920db4454fa85ccb1281f34e0946",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/7dd4fe13aa9e037e1add9853bff8a2270c0b0691",
+                "reference": "7dd4fe13aa9e037e1add9853bff8a2270c0b0691",
                 "shasum": ""
             },
             "require": {
@@ -2814,7 +2814,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-21T12:42:39+00:00"
+            "time": "2026-12-21T13:37:02+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",

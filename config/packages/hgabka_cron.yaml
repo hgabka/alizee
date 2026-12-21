@@ -1,4 +1,10 @@
 hgabka_cron:
+    # The schedules are read in this time zone, whatever the date.timezone of the PHP of the server is (empty: the time zone of PHP).
+    timezone: Europe/Budapest
+    # These jobs of the email bundle are no jobs here at all (not run, not even listed): no mail queue is run by the runner here.
+    exclude:
+        - hgabka:email:send-emails
+        - hgabka:email:send-messages
     # An error mail about a job that failed, timed out, crashed or did not start (once, when the trouble begins).
     # The mail goes by hgabka/logger-bundle; its own switch (hgabka_logger.notifier.mails.enabled) does not matter here.
     notify:
