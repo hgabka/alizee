@@ -2734,16 +2734,16 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.13.1",
+            "version": "8.13.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "14ec308c8ae88ab4e6b8d8edfc7e62a109c103ba"
+                "reference": "758ab76fbb371639564e1aeaed5247ae6b610fc1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/14ec308c8ae88ab4e6b8d8edfc7e62a109c103ba",
-                "reference": "14ec308c8ae88ab4e6b8d8edfc7e62a109c103ba",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/758ab76fbb371639564e1aeaed5247ae6b610fc1",
+                "reference": "758ab76fbb371639564e1aeaed5247ae6b610fc1",
                 "shasum": ""
             },
             "require": {
@@ -2826,7 +2826,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-21T13:56:55+00:00"
+            "time": "2026-12-21T14:48:18+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -2991,16 +2991,16 @@
         },
         {
             "name": "hgabka/email-bundle",
-            "version": "8.13.1",
+            "version": "8.13.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/email-bundle.git",
-                "reference": "da57e46c4fe3564182a1bdcc00844ae7f33a395a"
+                "reference": "93254ba58924b539919e07c5568547af1814fa52"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/da57e46c4fe3564182a1bdcc00844ae7f33a395a",
-                "reference": "da57e46c4fe3564182a1bdcc00844ae7f33a395a",
+                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/93254ba58924b539919e07c5568547af1814fa52",
+                "reference": "93254ba58924b539919e07c5568547af1814fa52",
                 "shasum": ""
             },
             "require": {
@@ -3070,20 +3070,20 @@
             ],
             "description": "Email sending bundle with administratable templates",
             "homepage": "https://github.com/hgabka/email-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:20+00:00"
         },
         {
             "name": "hgabka/http-cache-bundle",
-            "version": "8.12.2",
+            "version": "8.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/http-cache-bundle.git",
-                "reference": "f2edfcad52f655173e50c3138095ff31ac9f8865"
+                "reference": "9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/f2edfcad52f655173e50c3138095ff31ac9f8865",
-                "reference": "f2edfcad52f655173e50c3138095ff31ac9f8865",
+                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6",
+                "reference": "9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6",
                 "shasum": ""
             },
             "require": {
@@ -3162,7 +3162,7 @@
                 "reverse proxy",
                 "symfony"
             ],
-            "time": "2026-12-21T13:56:55+00:00"
+            "time": "2026-12-21T14:48:23+00:00"
         },
         {
             "name": "hgabka/i18n-routing-bundle",
@@ -3323,16 +3323,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.15.2",
+            "version": "8.15.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "6a784d1909a5e4b042cf6e10ba3723a5cad0e607"
+                "reference": "a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/6a784d1909a5e4b042cf6e10ba3723a5cad0e607",
-                "reference": "6a784d1909a5e4b042cf6e10ba3723a5cad0e607",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c",
+                "reference": "a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c",
                 "shasum": ""
             },
             "require": {
@@ -3399,20 +3399,20 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:25+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
-            "version": "8.10.7",
+            "version": "8.10.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/menu-bundle.git",
-                "reference": "6418ac4c40fa9500729d4136cfb43cedc35e03a9"
+                "reference": "fc49d73e6cfde2c5055704e03c70cded0e508e47"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/6418ac4c40fa9500729d4136cfb43cedc35e03a9",
-                "reference": "6418ac4c40fa9500729d4136cfb43cedc35e03a9",
+                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/fc49d73e6cfde2c5055704e03c70cded0e508e47",
+                "reference": "fc49d73e6cfde2c5055704e03c70cded0e508e47",
                 "shasum": ""
             },
             "require": {
@@ -3490,20 +3490,20 @@
                 "sonata",
                 "symfony"
             ],
-            "time": "2026-12-21T13:56:55+00:00"
+            "time": "2026-12-21T14:48:28+00:00"
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.19.1",
+            "version": "8.19.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "8ec991fa1d619f4109bc2c0704885cc5a655a45a"
+                "reference": "a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/8ec991fa1d619f4109bc2c0704885cc5a655a45a",
-                "reference": "8ec991fa1d619f4109bc2c0704885cc5a655a45a",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd",
+                "reference": "a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd",
                 "shasum": ""
             },
             "require": {
@@ -3578,20 +3578,20 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:30+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.12.1",
+            "version": "8.12.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "911b4303ae05e7312d13b3255b110cd59240ac9b"
+                "reference": "6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/911b4303ae05e7312d13b3255b110cd59240ac9b",
-                "reference": "911b4303ae05e7312d13b3255b110cd59240ac9b",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9",
+                "reference": "6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9",
                 "shasum": ""
             },
             "require": {
@@ -3660,20 +3660,20 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:33+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
-            "version": "8.12.2",
+            "version": "8.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/seo-bundle.git",
-                "reference": "00837c25e10b26c28cdd09d019a02e42fb914710"
+                "reference": "0a13fb8f60a6f238efa6a6591587dd175a634325"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/00837c25e10b26c28cdd09d019a02e42fb914710",
-                "reference": "00837c25e10b26c28cdd09d019a02e42fb914710",
+                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/0a13fb8f60a6f238efa6a6591587dd175a634325",
+                "reference": "0a13fb8f60a6f238efa6a6591587dd175a634325",
                 "shasum": ""
             },
             "require": {
@@ -3742,20 +3742,20 @@
                 "opengraph",
                 "seo"
             ],
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:35+00:00"
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.15.2",
+            "version": "8.15.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/settings-bundle.git",
-                "reference": "aac8c68b1227f4d270521d7f5c3eae636a658b74"
+                "reference": "28c614a6a9082c8732e309c6b8231724c676edcf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/aac8c68b1227f4d270521d7f5c3eae636a658b74",
-                "reference": "aac8c68b1227f4d270521d7f5c3eae636a658b74",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/28c614a6a9082c8732e309c6b8231724c676edcf",
+                "reference": "28c614a6a9082c8732e309c6b8231724c676edcf",
                 "shasum": ""
             },
             "require": {
@@ -3821,7 +3821,7 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:38+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
@@ -3900,16 +3900,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.16.1",
+            "version": "8.16.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "a31eb4dffd8c41faac2e6ab8d7dcab764e44e066"
+                "reference": "bccefe722971f7e48b11347cca71bdc1d96b8d05"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/a31eb4dffd8c41faac2e6ab8d7dcab764e44e066",
-                "reference": "a31eb4dffd8c41faac2e6ab8d7dcab764e44e066",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/bccefe722971f7e48b11347cca71bdc1d96b8d05",
+                "reference": "bccefe722971f7e48b11347cca71bdc1d96b8d05",
                 "shasum": ""
             },
             "require": {
@@ -3992,7 +3992,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-21T14:48:40+00:00"
         },
         {
             "name": "imagine/imagine",
