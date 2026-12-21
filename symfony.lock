@@ -92,6 +92,9 @@
     "hgabka/acl-bundle": {
         "version": "7.1.1"
     },
+    "hgabka/cron-bundle": {
+        "version": "8.11.0"
+    },
     "hgabka/doctrine-translatable-bundle": {
         "version": "7.0.1"
     },

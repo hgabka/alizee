@@ -17,6 +17,7 @@
         "doctrine/orm": "^3.0",
         "gedmo/doctrine-extensions": "^3.6",
         "hgabka/acl-bundle": "^8.0",
+        "hgabka/cron-bundle": "^8.11",
         "hgabka/email-bundle": "^8.0",
         "hgabka/http-cache-bundle": "^8.11.0",
         "hgabka/i18n-routing-bundle": "^8.0",
@@ -73,6 +74,11 @@
         "twig/twig": "^2.12|^3.0"
     },
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/hgabka/cron-bundle.git",
+            "no-api": true
+        },
         {
             "type": "vcs",
             "url": "https://github.com/hgabka/http-cache-bundle.git",

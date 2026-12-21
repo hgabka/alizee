@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1a51473caa0df79f6d948aa31b67950c",
+    "content-hash": "af898d7e7554d29c688cc07fc2334c35",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -1788,6 +1788,71 @@
             "published-time": "2026-02-08T16:22:50+00:00"
         },
         {
+            "name": "dragonmantank/cron-expression",
+            "version": "v3.6.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/dragonmantank/cron-expression.git",
+                "reference": "4189372ffeff09bf14f731f67a9de90c7b413ebe"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/dragonmantank/cron-expression/zipball/4189372ffeff09bf14f731f67a9de90c7b413ebe",
+                "reference": "4189372ffeff09bf14f731f67a9de90c7b413ebe",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^8.2|^8.3|^8.4|^8.5"
+            },
+            "replace": {
+                "mtdowling/cron-expression": "^1.0"
+            },
+            "require-dev": {
+                "phpstan/extension-installer": "^1.4.3",
+                "phpstan/phpstan": "^2.1.31",
+                "phpunit/phpunit": "^11.5.43 || ^12.4"
+            },
+            "type": "library",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "3.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Cron\\": "src/Cron/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Chris Tankersley",
+                    "email": "chris@ctankersley.com",
+                    "homepage": "https://github.com/dragonmantank"
+                }
+            ],
+            "description": "CRON for PHP: Calculate the next or previous run date and determine if a CRON expression is due",
+            "keywords": [
+                "cron",
+                "schedule"
+            ],
+            "support": {
+                "issues": "https://github.com/dragonmantank/cron-expression/issues",
+                "source": "https://github.com/dragonmantank/cron-expression/tree/v3.6.1"
+            },
+            "funding": [
+                {
+                    "url": "https://github.com/dragonmantank",
+                    "type": "github"
+                }
+            ],
+            "time": "2026-10-19T17:53:57+00:00",
+            "published-time": "2026-10-19T17:54:31+00:00"
+        },
+        {
             "name": "egulias/email-validator",
             "version": "4.0.5",
             "source": {
@@ -2137,16 +2202,16 @@
         },
         {
             "name": "google/apiclient-services",
-            "version": "v0.470.0",
+            "version": "v0.471.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/google-api-php-client-services.git",
-                "reference": "edf6a851488cf259c7fc95a0a670c34eb9612a59"
+                "reference": "430401d7a3f54ca60b2e3708c5369d1688578ce2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/edf6a851488cf259c7fc95a0a670c34eb9612a59",
-                "reference": "edf6a851488cf259c7fc95a0a670c34eb9612a59",
+                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/430401d7a3f54ca60b2e3708c5369d1688578ce2",
+                "reference": "430401d7a3f54ca60b2e3708c5369d1688578ce2",
                 "shasum": ""
             },
             "require": {
@@ -2175,10 +2240,10 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/google-api-php-client-services/issues",
-                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.470.0"
+                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.471.0"
             },
-            "time": "2026-12-14T01:12:35+00:00",
-            "published-time": "2026-12-14T01:34:37+00:00"
+            "time": "2026-12-19T01:20:23+00:00",
+            "published-time": "2026-12-21T01:28:06+00:00"
         },
         {
             "name": "google/auth",
@@ -2656,6 +2721,102 @@
             "time": "2026-12-11T15:26:34+00:00"
         },
         {
+            "name": "hgabka/cron-bundle",
+            "version": "8.11.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/hgabka/cron-bundle.git",
+                "reference": "273019ac93aa920db4454fa85ccb1281f34e0946"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/273019ac93aa920db4454fa85ccb1281f34e0946",
+                "reference": "273019ac93aa920db4454fa85ccb1281f34e0946",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/doctrine-bundle": "^2.11|^3.0",
+                "doctrine/orm": "^3.0",
+                "dragonmantank/cron-expression": "^3.4",
+                "hgabka/utils-bundle": "^8.16.0",
+                "php": "^8.4",
+                "symfony/console": "^7.3|^8.0",
+                "symfony/framework-bundle": "^7.3|^8.0",
+                "symfony/lock": "^7.3|^8.0",
+                "symfony/process": "^7.3|^8.0",
+                "symfony/security-core": "^7.3|^8.0",
+                "symfony/security-csrf": "^7.3|^8.0"
+            },
+            "conflict": {
+                "hgabka/logger-bundle": "<8.11.0"
+            },
+            "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
+                "doctrine/doctrine-bundle": "^3.4",
+                "gedmo/doctrine-extensions": "^3.22",
+                "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/logger-bundle": "^8.11.0",
+                "knplabs/knp-menu": "^3.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
+                "phpunit/phpunit": "^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.0",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
+                "symfony/yaml": "^7.3|^8.0",
+                "twig/twig": "^3.0"
+            },
+            "suggest": {
+                "hgabka/logger-bundle": "Mails the operators when a job fails, times out, crashes or is overdue",
+                "sonata-project/admin-bundle": "For the Cron item of the admin menu and the layout of the admin pages"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "8.10.x-dev",
+                    "dev-v8": "8.10.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Hgabka\\CronBundle\\": "src"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Hgabka\\CronBundle\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gabe",
+                    "email": "hgabka@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Runs the scheduled commands of a project from one cron line, records the runs and shows them in the admin",
+            "homepage": "https://github.com/hgabka/cron-bundle",
+            "keywords": [
+                "cron",
+                "jobs",
+                "scheduler",
+                "symfony"
+            ],
+            "time": "2026-12-21T12:42:39+00:00"
+        },
+        {
             "name": "hgabka/doctrine-translatable",
             "version": "8.11.1",
             "source": {
@@ -2808,22 +2969,22 @@
         },
         {
             "name": "hgabka/email-bundle",
-            "version": "8.11.0",
+            "version": "8.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/email-bundle.git",
-                "reference": "0adafb4472d80bb8135de3c6694a0cba8b050415"
+                "reference": "5e6feefea8b218afaa7bff1c17cd10fb9e8a0818"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/0adafb4472d80bb8135de3c6694a0cba8b050415",
-                "reference": "0adafb4472d80bb8135de3c6694a0cba8b050415",
+                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/5e6feefea8b218afaa7bff1c17cd10fb9e8a0818",
+                "reference": "5e6feefea8b218afaa7bff1c17cd10fb9e8a0818",
                 "shasum": ""
             },
             "require": {
                 "a2lix/translation-form-bundle": "^3.2|^4.0",
                 "hgabka/media-bundle": "^8.10.0",
-                "hgabka/utils-bundle": "^8.12.0",
+                "hgabka/utils-bundle": "^8.15.0",
                 "php": "^8.4",
                 "symfony/framework-bundle": "^7.0|^8.0",
                 "symfony/mailer": "^7.0|^8.0",
@@ -2831,11 +2992,23 @@
                 "twig/cssinliner-extra": "^3.3"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
+                "doctrine/doctrine-bundle": "^3.4",
                 "egulias/email-validator": "^4.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
                 "sonata-project/doctrine-orm-admin-bundle": "^4.22|^5.0",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
             "suggest": {
@@ -2875,7 +3048,7 @@
             ],
             "description": "Email sending bundle with administratable templates",
             "homepage": "https://github.com/hgabka/email-bundle",
-            "time": "2026-12-18T09:29:31+00:00"
+            "time": "2026-12-21T12:18:04+00:00"
         },
         {
             "name": "hgabka/http-cache-bundle",
@@ -3026,16 +3199,16 @@
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.10.0",
+            "version": "8.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "388203686ac2dc36bfa2f9beaeb4b476d4a1d15d"
+                "reference": "24517803df1c8cf6201ab7fe68eb0d8699a5ee9b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/388203686ac2dc36bfa2f9beaeb4b476d4a1d15d",
-                "reference": "388203686ac2dc36bfa2f9beaeb4b476d4a1d15d",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/24517803df1c8cf6201ab7fe68eb0d8699a5ee9b",
+                "reference": "24517803df1c8cf6201ab7fe68eb0d8699a5ee9b",
                 "shasum": ""
             },
             "require": {
@@ -3043,16 +3216,26 @@
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
                 "doctrine/common": "^3.0",
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "doctrine/orm": "^3.0",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
                 "hgabka/utils-bundle": "^8.10.0",
                 "monolog/monolog": "^3.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
                 "symfony/form": "^7.0|^8.0",
+                "symfony/intl": "^8.0",
                 "symfony/mailer": "^7.0|^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
             },
@@ -3090,7 +3273,7 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-11T15:26:46+00:00"
+            "time": "2026-12-21T12:40:35+00:00"
         },
         {
             "name": "hgabka/media-bundle",
@@ -3174,16 +3357,16 @@
         },
         {
             "name": "hgabka/menu-bundle",
-            "version": "8.10.5",
+            "version": "8.10.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/menu-bundle.git",
-                "reference": "599460720773bb1eb5217c69ebba4a96dad573c7"
+                "reference": "9d80b0c64ae538a456e993fdbab3bcb00290afaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/599460720773bb1eb5217c69ebba4a96dad573c7",
-                "reference": "599460720773bb1eb5217c69ebba4a96dad573c7",
+                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/9d80b0c64ae538a456e993fdbab3bcb00290afaa",
+                "reference": "9d80b0c64ae538a456e993fdbab3bcb00290afaa",
                 "shasum": ""
             },
             "require": {
@@ -3203,9 +3386,22 @@
                 "symfony/validator": "^7.3|^8.0"
             },
             "require-dev": {
+                "a2lix/translation-form-bundle": "^4.0",
+                "doctrine/doctrine-bundle": "^3.4",
+                "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/node-bundle": "^8.15",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^11.0|^12.0|^13.0",
+                "sonata-project/admin-bundle": "^4.46",
+                "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/form": "^8.0",
+                "symfony/intl": "^8.0",
+                "symfony/maker-bundle": "^1.60",
                 "symfony/security-acl": "^7.1|^8.0",
+                "symfony/translation": "^8.0",
+                "symfony/validator": "^8.0",
                 "symfony/yaml": "^7.3|^8.0"
             },
             "type": "symfony-bundle",
@@ -3248,28 +3444,28 @@
                 "sonata",
                 "symfony"
             ],
-            "time": "2026-12-18T12:33:15+00:00"
+            "time": "2026-12-21T12:45:43+00:00"
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.16.1",
+            "version": "8.19.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "0ea93650d562dad467e51f382656fcfa9401bfb3"
+                "reference": "07e9de7f36990b01a553c6da8b03d062be0ece67"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/0ea93650d562dad467e51f382656fcfa9401bfb3",
-                "reference": "0ea93650d562dad467e51f382656fcfa9401bfb3",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/07e9de7f36990b01a553c6da8b03d062be0ece67",
+                "reference": "07e9de7f36990b01a553c6da8b03d062be0ece67",
                 "shasum": ""
             },
             "require": {
                 "doctrine/orm": "^3.7",
                 "hgabka/media-bundle": "^8.14.0",
-                "hgabka/pagepart-bundle": "^8.10.0",
+                "hgabka/pagepart-bundle": "^8.12.0",
                 "hgabka/seo-bundle": "^8.10.0",
-                "hgabka/utils-bundle": "^8.12.2",
+                "hgabka/utils-bundle": "^8.15.0",
                 "php": "^8.4",
                 "symfony/expression-language": "^7.0|^8.0",
                 "symfony/form": "^7.0|^8.0",
@@ -3284,7 +3480,7 @@
                 "gedmo/doctrine-extensions": "^3.0",
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/settings-bundle": "^8.15",
-                "hgabka/utils-bundle": "^8.13.1",
+                "hgabka/utils-bundle": "^8.15.0",
                 "phpstan/phpstan": "^2.4",
                 "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
@@ -3298,6 +3494,9 @@
                 "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
+            },
+            "suggest": {
+                "symfony/maker-bundle": "make:hgabka:page makes a new page type (dev dependency of the project; needs hgabka/pagepart-bundle ^8.12)"
             },
             "type": "symfony-bundle",
             "extra": {
@@ -3333,20 +3532,20 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-20T08:38:44+00:00"
+            "time": "2026-12-21T12:17:54+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.11.1",
+            "version": "8.12.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "d0b88ec36db2eb064dafa7d8f109b8ff636943eb"
+                "reference": "eb771451d1b6cc75ed24f57c78bd9cd78eb2d06e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/d0b88ec36db2eb064dafa7d8f109b8ff636943eb",
-                "reference": "d0b88ec36db2eb064dafa7d8f109b8ff636943eb",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/eb771451d1b6cc75ed24f57c78bd9cd78eb2d06e",
+                "reference": "eb771451d1b6cc75ed24f57c78bd9cd78eb2d06e",
                 "shasum": ""
             },
             "require": {
@@ -3377,6 +3576,9 @@
                 "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
+            },
+            "suggest": {
+                "symfony/maker-bundle": "make:hgabka:pagepart makes a new pagepart (dev dependency of the project)"
             },
             "type": "symfony-bundle",
             "extra": {
@@ -3412,7 +3614,7 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-18T14:52:35+00:00"
+            "time": "2026-12-21T08:09:08+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
@@ -3652,16 +3854,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.14.0",
+            "version": "8.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "095a08cb2971bf3e1177223f640fa68eb2a51522"
+                "reference": "f124849194cbde829cf2d55e928148bbf13aa33e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/095a08cb2971bf3e1177223f640fa68eb2a51522",
-                "reference": "095a08cb2971bf3e1177223f640fa68eb2a51522",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/f124849194cbde829cf2d55e928148bbf13aa33e",
+                "reference": "f124849194cbde829cf2d55e928148bbf13aa33e",
                 "shasum": ""
             },
             "require": {
@@ -3744,7 +3946,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-19T06:07:36+00:00"
+            "time": "2026-12-21T12:39:31+00:00"
         },
         {
             "name": "imagine/imagine",
@@ -13142,16 +13344,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v3.32.0",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "2b7fbfe19db684d368a8543aa6c36cca915a1c65"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/2b7fbfe19db684d368a8543aa6c36cca915a1c65",
-                "reference": "2b7fbfe19db684d368a8543aa6c36cca915a1c65",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -13206,7 +13408,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.32.0"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -13218,8 +13420,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-19T18:43:43+00:00",
-            "published-time": "2026-12-19T18:43:57+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -16587,16 +16789,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -16605,11 +16807,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -16627,7 +16828,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -16635,8 +16836,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "symfony/browser-kit",

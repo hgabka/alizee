@@ -33,6 +33,8 @@ security:
         ROLE_SEO_ADMIN:
             - ROLE_HGABKA_SEO_ADMIN_SEO_ALL
             - ROLE_HGABKA_SEO_ADMIN_ROBOTS_ALL
+        ROLE_CRON_ADMIN:
+            - ROLE_HG_CRON_ADMIN_JOB_ALL
         ROLE_ADMIN:
             - ROLE_USER
             - ROLE_HTTP_CACHE_PURGE
@@ -43,6 +45,7 @@ security:
             - ROLE_CMS_ADMIN
             - ROLE_SEO_ADMIN
             - ROLE_MENU_ADMIN
+            - ROLE_CRON_ADMIN
 
         ROLE_SUPER_ADMIN: # minden jogot fel kell vinni, voterrel nem lehet megcsinálni, ha unanimous a strategy
             - ROLE_ADMIN

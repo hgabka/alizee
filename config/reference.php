@@ -2442,6 +2442,27 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         timeout?: float|Param, // Default: 3.0
  *     }>,
  * }
+ * @psalm-type HgabkaCronConfig = array{
+ *     console?: scalar|Param|null, // The console script the jobs are run with // Default: "%kernel.project_dir%/bin/console"
+ *     arguments?: list<scalar|Param|null>,
+ *     output_limit?: int|Param, // How many bytes of the end of the output of a job are kept (the output may hold personal data: only the admin sees it) // Default: 8192
+ *     retention_days?: int|Param, // The runs older than this are deleted // Default: 30
+ *     notify?: array{ // Telling the operators when a job fails, times out, crashes or is overdue (once, when the trouble begins). It goes by the mail of the logger bundle.
+ *         enabled?: "always"|"prod"|"debug"|"never"|Param, // When the notices are sent: always, prod (the debug mode is off), debug or never. Like the mails of the logger bundle, but its switch is not looked at. Without the logger bundle nothing is sent. // Default: "prod"
+ *         recipients?: list<scalar|Param|null>,
+ *         exclude?: list<scalar|Param|null>,
+ *     },
+ *     jobs?: array<array{ // Default: []
+ *         schedule?: scalar|Param|null, // Default: null
+ *         command?: scalar|Param|null, // the console command, when the name of the job is not it // Default: null
+ *         options?: scalar|Param|null, // Default: null
+ *         timeout?: int|Param|null, // Default: null
+ *         enabled?: bool|Param|null, // Default: null
+ *         description?: scalar|Param|null, // Default: null
+ *         manual?: bool|Param|null, // false: the job may not be run by hand ("run now", hgabka:cron:run --job without --force) // Default: null
+ *         ...<string, mixed>
+ *     }>,
+ * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
  *     parameters?: ParametersConfig,
@@ -2494,6 +2515,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     twig_component?: TwigComponentConfig,
  *     hgabka_menu?: HgabkaMenuConfig,
  *     hgabka_http_cache?: HgabkaHttpCacheConfig,
+ *     hgabka_cron?: HgabkaCronConfig,
  *     "when@dev"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -2549,6 +2571,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
+ *         hgabka_cron?: HgabkaCronConfig,
  *     },
  *     "when@prod"?: array{
  *         imports?: ImportsConfig,
@@ -2602,6 +2625,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
+ *         hgabka_cron?: HgabkaCronConfig,
  *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
@@ -2656,6 +2680,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         twig_component?: TwigComponentConfig,
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
+ *         hgabka_cron?: HgabkaCronConfig,
  *     },
  *     ...<string, ExtensionType|array{ // extra keys must follow the when@%env% pattern or match an extension alias
  *         imports?: ImportsConfig,
