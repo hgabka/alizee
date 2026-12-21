@@ -1,0 +1,10 @@
+hgabka_cron:
+    # An error mail about a job that failed, timed out, crashed or did not start (once, when the trouble begins).
+    # The mail goes by hgabka/logger-bundle; its own switch (hgabka_logger.notifier.mails.enabled) does not matter here.
+    notify:
+        enabled: prod
+        recipients: [hgabka@gmail.com]
+    jobs:
+        # the editors choose the time of a scheduled publication in steps of 15 minutes (hgabka_node.publish_later_stepping)
+        hgabka:nodes:cron:
+            schedule: '*/15 * * * *'
