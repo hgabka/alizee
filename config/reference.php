@@ -2263,6 +2263,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             name?: scalar|Param|null,
  *             class?: scalar|Param|null,
  *             preview?: scalar|Param|null,
+ *             description?: scalar|Param|null,
  *             pagelimit?: scalar|Param|null,
  *         }>,
  *     }>,
@@ -2401,6 +2402,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         ignored_user_agents?: scalar|Param|null, // Regular expression of user agents whose requests are not kept (scanners and scripts, not the search engines); requests without a user agent are never kept. null: keep every user agent // Default: "/curl|wget|python|go-http|httpclient|libwww|java\\/|okhttp|scrapy|masscan|zgrab|nmap|nikto|sqlmap|nuclei|headless/i"
  *         ignore?: list<scalar|Param|null>,
  *     },
+ *     overrides?: array<scalar|Param|null>,
  *     cache?: array{
  *         pool?: scalar|Param|null, // Service id of the cache pool of the settings (any Symfony cache pool: filesystem, Redis, ...); null: a filesystem cache in the cache directory of the kernel // Default: null
  *         ttl?: int|Param|null, // Lifetime of the cached settings in seconds; null: until they are cleared // Default: null
