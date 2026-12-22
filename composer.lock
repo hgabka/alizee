@@ -3747,16 +3747,16 @@
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.17.0",
+            "version": "8.18.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/settings-bundle.git",
-                "reference": "0ad25c98cd290dc1897eb2cf1e91493e2ef8e20c"
+                "reference": "e25ecb54f7d51be84d87dff7babce42aa8aa37ad"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/0ad25c98cd290dc1897eb2cf1e91493e2ef8e20c",
-                "reference": "0ad25c98cd290dc1897eb2cf1e91493e2ef8e20c",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/e25ecb54f7d51be84d87dff7babce42aa8aa37ad",
+                "reference": "e25ecb54f7d51be84d87dff7babce42aa8aa37ad",
                 "shasum": ""
             },
             "require": {
@@ -3822,7 +3822,7 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-22T16:52:44+00:00"
+            "time": "2026-12-22T17:06:08+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
