@@ -1,5 +1,8 @@
 {% extends '@SonataAdmin/standard_layout.html.twig' %}
 
+{# Select2 takes its language from the lang attribute of the page (the Sonata layout has none) #}
+{% block html_attributes %}{{ parent() }} lang="{{ app.request.locale }}"{% endblock %}
+
 {% block body_attributes -%}
     {{ parent() }} data-file-browse-url="{% if nodebundleisactive is defined and nodebundleisactive %}{{ path('HgabkaNodeBundle_ckselecturl') }}{% endif %}" data-image-browse-url="{% if mediabundleisactive is defined %}{{ path('HgabkaMediaBundle_chooser', {'type': 'image'}) }}{% endif %}"
 {%- endblock -%}
