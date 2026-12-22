@@ -2653,16 +2653,16 @@
         },
         {
             "name": "hgabka/acl-bundle",
-            "version": "8.10.1",
+            "version": "8.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/acl-bundle.git",
-                "reference": "118ee9767a5b0bff3fe19d8e3ebe4f2989a10909"
+                "reference": "edf8a5580b5f494bcf6a38837e87e471a9bca023"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/acl-bundle/zipball/118ee9767a5b0bff3fe19d8e3ebe4f2989a10909",
-                "reference": "118ee9767a5b0bff3fe19d8e3ebe4f2989a10909",
+                "url": "https://api.github.com/repos/hgabka/acl-bundle/zipball/edf8a5580b5f494bcf6a38837e87e471a9bca023",
+                "reference": "edf8a5580b5f494bcf6a38837e87e471a9bca023",
                 "shasum": ""
             },
             "require": {
@@ -2707,8 +2707,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "3.x-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -2730,20 +2730,20 @@
                 "MIT"
             ],
             "description": "Symfony AclBundle fork",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-22T12:50:46+00:00"
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.13.2",
+            "version": "8.13.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "758ab76fbb371639564e1aeaed5247ae6b610fc1"
+                "reference": "089c9e76f30072f2dd00267615aa7edb6dc3ac0d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/758ab76fbb371639564e1aeaed5247ae6b610fc1",
-                "reference": "758ab76fbb371639564e1aeaed5247ae6b610fc1",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/089c9e76f30072f2dd00267615aa7edb6dc3ac0d",
+                "reference": "089c9e76f30072f2dd00267615aa7edb6dc3ac0d",
                 "shasum": ""
             },
             "require": {
@@ -2789,8 +2789,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.10.x-dev",
-                    "dev-v8": "8.10.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -2826,7 +2826,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-21T14:48:18+00:00"
+            "time": "2026-12-22T12:50:51+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -2910,16 +2910,16 @@
         },
         {
             "name": "hgabka/doctrine-translatable-bundle",
-            "version": "8.10.2",
+            "version": "8.10.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/doctrine-translatable-bundle.git",
-                "reference": "83e9852620ec3cae82fd7dc2863d6cc072e1ef0a"
+                "reference": "54bbc2aa1e4c4da70fb979a70e6f039a5fa1d403"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/doctrine-translatable-bundle/zipball/83e9852620ec3cae82fd7dc2863d6cc072e1ef0a",
-                "reference": "83e9852620ec3cae82fd7dc2863d6cc072e1ef0a",
+                "url": "https://api.github.com/repos/hgabka/doctrine-translatable-bundle/zipball/54bbc2aa1e4c4da70fb979a70e6f039a5fa1d403",
+                "reference": "54bbc2aa1e4c4da70fb979a70e6f039a5fa1d403",
                 "shasum": ""
             },
             "require": {
@@ -2953,8 +2953,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0.x-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -2987,20 +2987,20 @@
                 "symfony2",
                 "translatable"
             ],
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-22T12:50:53+00:00"
         },
         {
             "name": "hgabka/email-bundle",
-            "version": "8.13.2",
+            "version": "8.13.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/email-bundle.git",
-                "reference": "93254ba58924b539919e07c5568547af1814fa52"
+                "reference": "d38d99ffd4d4851520c0c34210e9d34dedd1787c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/93254ba58924b539919e07c5568547af1814fa52",
-                "reference": "93254ba58924b539919e07c5568547af1814fa52",
+                "url": "https://api.github.com/repos/hgabka/email-bundle/zipball/d38d99ffd4d4851520c0c34210e9d34dedd1787c",
+                "reference": "d38d99ffd4d4851520c0c34210e9d34dedd1787c",
                 "shasum": ""
             },
             "require": {
@@ -3039,8 +3039,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3070,20 +3070,20 @@
             ],
             "description": "Email sending bundle with administratable templates",
             "homepage": "https://github.com/hgabka/email-bundle",
-            "time": "2026-12-21T14:48:20+00:00"
+            "time": "2026-12-22T12:50:56+00:00"
         },
         {
             "name": "hgabka/http-cache-bundle",
-            "version": "8.12.3",
+            "version": "8.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/http-cache-bundle.git",
-                "reference": "9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6"
+                "reference": "92146dc16dfbd7ce9cad2dcda3627cbfa13ee234"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6",
-                "reference": "9a75a7e16cb8ec4170fc7a3520a4685b7e944ec6",
+                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/92146dc16dfbd7ce9cad2dcda3627cbfa13ee234",
+                "reference": "92146dc16dfbd7ce9cad2dcda3627cbfa13ee234",
                 "shasum": ""
             },
             "require": {
@@ -3125,8 +3125,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.10.x-dev",
-                    "dev-v8": "8.10.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3162,21 +3162,21 @@
                 "reverse proxy",
                 "symfony"
             ],
-            "time": "2026-12-21T14:48:23+00:00"
+            "time": "2026-12-22T12:50:59+00:00"
         },
         {
             "name": "hgabka/i18n-routing-bundle",
-            "version": "8.10.1",
+            "version": "8.10.2",
             "target-dir": "JMS/I18nRoutingBundle",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/i18n-routing-bundle.git",
-                "reference": "213ca0de6e1e0b7ca45e2936db9b3fb1b72eec8e"
+                "reference": "ef75489708b8feadad14f1f38e6277d5cb0ac3b2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/i18n-routing-bundle/zipball/213ca0de6e1e0b7ca45e2936db9b3fb1b72eec8e",
-                "reference": "213ca0de6e1e0b7ca45e2936db9b3fb1b72eec8e",
+                "url": "https://api.github.com/repos/hgabka/i18n-routing-bundle/zipball/ef75489708b8feadad14f1f38e6277d5cb0ac3b2",
+                "reference": "ef75489708b8feadad14f1f38e6277d5cb0ac3b2",
                 "shasum": ""
             },
             "require": {
@@ -3208,7 +3208,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3241,20 +3242,20 @@
                 "routing",
                 "translation"
             ],
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-22T12:51:01+00:00"
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.11.1",
+            "version": "8.11.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "350bed4e78f9d89ecbb8fb0a7426a87f3149da9a"
+                "reference": "8f4bb416e7b96da0ec1af65efa4f298ba5523252"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/350bed4e78f9d89ecbb8fb0a7426a87f3149da9a",
-                "reference": "350bed4e78f9d89ecbb8fb0a7426a87f3149da9a",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/8f4bb416e7b96da0ec1af65efa4f298ba5523252",
+                "reference": "8f4bb416e7b96da0ec1af65efa4f298ba5523252",
                 "shasum": ""
             },
             "require": {
@@ -3288,8 +3289,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "2.x-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3319,20 +3320,20 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-22T12:51:04+00:00"
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.15.3",
+            "version": "8.15.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c"
+                "reference": "aaf4a09b97f4bbe4a9971219fc0937eb46497dd7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c",
-                "reference": "a8d3ac7c2960dfd2bb34f102ab52c1c859b8683c",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/aaf4a09b97f4bbe4a9971219fc0937eb46497dd7",
+                "reference": "aaf4a09b97f4bbe4a9971219fc0937eb46497dd7",
                 "shasum": ""
             },
             "require": {
@@ -3368,8 +3369,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3399,20 +3400,20 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-21T14:48:25+00:00"
+            "time": "2026-12-22T12:51:06+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
-            "version": "8.11.0",
+            "version": "8.11.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/menu-bundle.git",
-                "reference": "76ebb3bbf28007c95d757bb5fce5a068fb6d0516"
+                "reference": "3fee356592c083df0dbed5419e335a844b9c4656"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/76ebb3bbf28007c95d757bb5fce5a068fb6d0516",
-                "reference": "76ebb3bbf28007c95d757bb5fce5a068fb6d0516",
+                "url": "https://api.github.com/repos/hgabka/menu-bundle/zipball/3fee356592c083df0dbed5419e335a844b9c4656",
+                "reference": "3fee356592c083df0dbed5419e335a844b9c4656",
                 "shasum": ""
             },
             "require": {
@@ -3453,8 +3454,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "8.11.x-dev",
-                    "dev-v8": "8.11.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3490,20 +3491,20 @@
                 "sonata",
                 "symfony"
             ],
-            "time": "2026-12-22T08:59:39+00:00"
+            "time": "2026-12-22T12:51:09+00:00"
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.19.2",
+            "version": "8.19.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd"
+                "reference": "554a378e80f46651eb5614208cfb27ebb1a2b6a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd",
-                "reference": "a20abfc4f63f2d2089bf21a1646d8ffa19cfa3cd",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/554a378e80f46651eb5614208cfb27ebb1a2b6a4",
+                "reference": "554a378e80f46651eb5614208cfb27ebb1a2b6a4",
                 "shasum": ""
             },
             "require": {
@@ -3547,8 +3548,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3578,20 +3579,20 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-21T14:48:30+00:00"
+            "time": "2026-12-22T12:51:12+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.12.2",
+            "version": "8.12.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9"
+                "reference": "b166a484db643e257bf60dbf65da8c5688a63d2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9",
-                "reference": "6c6a3cd7e8b9aa403de5dfb8614d031c84cb09b9",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/b166a484db643e257bf60dbf65da8c5688a63d2d",
+                "reference": "b166a484db643e257bf60dbf65da8c5688a63d2d",
                 "shasum": ""
             },
             "require": {
@@ -3629,8 +3630,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3660,20 +3661,20 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-21T14:48:33+00:00"
+            "time": "2026-12-22T12:51:15+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
-            "version": "8.12.3",
+            "version": "8.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/seo-bundle.git",
-                "reference": "0a13fb8f60a6f238efa6a6591587dd175a634325"
+                "reference": "697d7382a6b421ec5f995c72ccd4a97c89ecfb27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/0a13fb8f60a6f238efa6a6591587dd175a634325",
-                "reference": "0a13fb8f60a6f238efa6a6591587dd175a634325",
+                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/697d7382a6b421ec5f995c72ccd4a97c89ecfb27",
+                "reference": "697d7382a6b421ec5f995c72ccd4a97c89ecfb27",
                 "shasum": ""
             },
             "require": {
@@ -3705,8 +3706,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3742,20 +3743,20 @@
                 "opengraph",
                 "seo"
             ],
-            "time": "2026-12-21T14:48:35+00:00"
+            "time": "2026-12-22T12:51:18+00:00"
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.15.3",
+            "version": "8.15.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/settings-bundle.git",
-                "reference": "28c614a6a9082c8732e309c6b8231724c676edcf"
+                "reference": "760ab1eac0341cba18918652340c999b59288944"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/28c614a6a9082c8732e309c6b8231724c676edcf",
-                "reference": "28c614a6a9082c8732e309c6b8231724c676edcf",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/760ab1eac0341cba18918652340c999b59288944",
+                "reference": "760ab1eac0341cba18918652340c999b59288944",
                 "shasum": ""
             },
             "require": {
@@ -3790,8 +3791,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3821,20 +3822,20 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-21T14:48:38+00:00"
+            "time": "2026-12-22T12:51:20+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
-            "version": "8.11.2",
+            "version": "8.11.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/simple-content-bundle.git",
-                "reference": "e30c7a41040e40525305426e4db017fcae7986c8"
+                "reference": "2f46d6f2c7e5d9a3d1beb711274b3a873b61659a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/simple-content-bundle/zipball/e30c7a41040e40525305426e4db017fcae7986c8",
-                "reference": "e30c7a41040e40525305426e4db017fcae7986c8",
+                "url": "https://api.github.com/repos/hgabka/simple-content-bundle/zipball/2f46d6f2c7e5d9a3d1beb711274b3a873b61659a",
+                "reference": "2f46d6f2c7e5d9a3d1beb711274b3a873b61659a",
                 "shasum": ""
             },
             "require": {
@@ -3865,8 +3866,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3896,20 +3897,20 @@
             ],
             "description": "Simple content bundle",
             "homepage": "https://github.com/hgabka/simple-content-bundle",
-            "time": "2026-12-21T14:13:33+00:00"
+            "time": "2026-12-22T12:51:23+00:00"
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.17.3",
+            "version": "8.17.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "ad2c826e220240f3fcc6658e58043c18e2ccde7f"
+                "reference": "4b31f1c8414866243e40c2bebc40493453a09aa4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/ad2c826e220240f3fcc6658e58043c18e2ccde7f",
-                "reference": "ad2c826e220240f3fcc6658e58043c18e2ccde7f",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/4b31f1c8414866243e40c2bebc40493453a09aa4",
+                "reference": "4b31f1c8414866243e40c2bebc40493453a09aa4",
                 "shasum": ""
             },
             "require": {
@@ -3961,8 +3962,8 @@
             "type": "symfony-bundle",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.0-dev",
-                    "dev-v8": "8.0.x-dev"
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
                 }
             },
             "autoload": {
@@ -3992,7 +3993,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-22T10:48:39+00:00"
+            "time": "2026-12-22T12:51:30+00:00"
         },
         {
             "name": "imagine/imagine",
@@ -14647,16 +14648,16 @@
         },
         {
             "name": "phpunit/php-code-coverage",
-            "version": "14.6.4",
+            "version": "14.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/php-code-coverage.git",
-                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0"
+                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
-                "reference": "76fdb2b43a41ddef1ed7cb99383a987b3088ebe0",
+                "url": "https://api.github.com/repos/sebastianbergmann/php-code-coverage/zipball/230cfdb723b368f9447e52d923ca5b87d5b8540e",
+                "reference": "230cfdb723b368f9447e52d923ca5b87d5b8540e",
                 "shasum": ""
             },
             "require": {
@@ -14683,7 +14684,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "14.6.x-dev"
+                    "dev-main": "14.7.x-dev"
                 }
             },
             "autoload": {
@@ -14712,7 +14713,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/php-code-coverage/issues",
                 "security": "https://github.com/sebastianbergmann/php-code-coverage/security/policy",
-                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.6.4"
+                "source": "https://github.com/sebastianbergmann/php-code-coverage/tree/14.7.0"
             },
             "funding": [
                 {
@@ -14728,8 +14729,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-12-17T15:01:45+00:00",
-            "published-time": "2026-12-17T15:02:40+00:00"
+            "time": "2026-12-22T12:25:22+00:00",
+            "published-time": "2026-12-22T12:28:51+00:00"
         },
         {
             "name": "phpunit/php-file-iterator",
