@@ -2425,7 +2425,10 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  * }
  * @psalm-type HgabkaMenuConfig = array{
- *     menus?: array<scalar|Param|null>,
+ *     menus?: array<Param|string|array{ // Default: {"main":{"label":"hg_menu.menu.main","icon":"fa fa-sitemap"}}
+ *         label?: scalar|Param|null, // A translation key of the messages domain; the name of the menu without one // Default: null
+ *         icon?: scalar|Param|null, // The CSS classes of the icon in the admin // Default: "fa fa-sitemap"
+ *     }>,
  *     locales?: list<scalar|Param|null>,
  *     template?: scalar|Param|null, // The template of the hgabka_menu() Twig function // Default: "@HgabkaMenu/Menu/menu.html.twig"
  * }
