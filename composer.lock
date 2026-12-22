@@ -3583,16 +3583,16 @@
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.12.4",
+            "version": "8.12.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "ce8e3009d92d6a806eee65ea2a71ca0717c644b6"
+                "reference": "77e42b3ab6dbeb41cd304d8543e45717509abd27"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/ce8e3009d92d6a806eee65ea2a71ca0717c644b6",
-                "reference": "ce8e3009d92d6a806eee65ea2a71ca0717c644b6",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/77e42b3ab6dbeb41cd304d8543e45717509abd27",
+                "reference": "77e42b3ab6dbeb41cd304d8543e45717509abd27",
                 "shasum": ""
             },
             "require": {
@@ -3661,7 +3661,7 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-22T16:31:28+00:00"
+            "time": "2026-12-22T17:33:28+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
@@ -3901,16 +3901,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.17.5",
+            "version": "8.17.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "feefc334db0505006e5bd0fe7f6e736091f39c51"
+                "reference": "9259e5169fcbd48c4c516d9b7adb5b7ff88dfb7f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/feefc334db0505006e5bd0fe7f6e736091f39c51",
-                "reference": "feefc334db0505006e5bd0fe7f6e736091f39c51",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/9259e5169fcbd48c4c516d9b7adb5b7ff88dfb7f",
+                "reference": "9259e5169fcbd48c4c516d9b7adb5b7ff88dfb7f",
                 "shasum": ""
             },
             "require": {
@@ -3993,7 +3993,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-22T16:31:37+00:00"
+            "time": "2026-12-22T17:33:32+00:00"
         },
         {
             "name": "imagine/imagine",
