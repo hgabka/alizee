@@ -43,4 +43,5 @@ return [
     Hgabka\MenuBundle\HgabkaMenuBundle::class => ['all' => true],
     Hgabka\HttpCacheBundle\HgabkaHttpCacheBundle::class => ['all' => true],
     Hgabka\CronBundle\HgabkaCronBundle::class => ['all' => true],
+    Hgabka\NotificationBundle\HgabkaNotificationBundle::class => ['all' => true],
 ];

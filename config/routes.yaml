@@ -35,3 +35,7 @@ hgabka_http_cache:
 
 hgabka_seo_sitemap:
     resource: '@HgabkaSeoBundle/Resources/config/routing_sitemap.yaml'
+
+Hgabka_notification:
+    resource: '@HgabkaNotificationBundle/config/routes.php'
+    prefix: /admin

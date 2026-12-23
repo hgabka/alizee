@@ -2473,6 +2473,38 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         ...<string, mixed>
  *     }>,
  * }
+ * @psalm-type HgabkaNotificationConfig = array{
+ *     default_role?: scalar|Param|null, // Who sees a notification that names neither a role nor users // Default: "ROLE_SUPER_ADMIN"
+ *     retention_days?: int|Param, // Notifications without news for this long are deleted // Default: 90
+ *     header?: bool|Param, // The bell in the header of the Sonata layout; false: put it where you like with {{ hgabka_notification_bell() }} // Default: true
+ *     sources?: array{
+ *         exceptions?: bool|array{ // Errors of the requests (not found, denied and bad request are not errors)
+ *             enabled?: bool|Param, // Resolved at compile time // Default: false
+ *             role?: scalar|Param|null, // Who sees them; empty: the default_role // Default: null
+ *             users?: list<scalar|Param|null>,
+ *         },
+ *         messenger?: bool|array{ // Messages that failed for good (no more retries)
+ *             enabled?: bool|Param, // Resolved at compile time // Default: true
+ *             role?: scalar|Param|null, // Who sees them; empty: the default_role // Default: null
+ *             users?: list<scalar|Param|null>,
+ *         },
+ *         cron?: bool|array{ // Scheduled jobs in trouble (hgabka/cron-bundle)
+ *             enabled?: bool|Param, // Resolved at compile time // Default: true
+ *             role?: scalar|Param|null, // Who sees them; empty: the default_role // Default: null
+ *             users?: list<scalar|Param|null>,
+ *         },
+ *         mail?: bool|array{ // Mails the transport could not send
+ *             enabled?: bool|Param, // Resolved at compile time // Default: true
+ *             role?: scalar|Param|null, // Who sees them; empty: the default_role // Default: null
+ *             users?: list<scalar|Param|null>,
+ *         },
+ *         links?: bool|array{ // Broken links of the content (hgabka/node-bundle)
+ *             enabled?: bool|Param, // Resolved at compile time // Default: true
+ *             role?: scalar|Param|null, // Who sees them; empty: the default_role // Default: null
+ *             users?: list<scalar|Param|null>,
+ *         },
+ *     },
+ * }
  * @psalm-type ConfigType = array{
  *     imports?: ImportsConfig,
  *     parameters?: ParametersConfig,
@@ -2526,6 +2558,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     hgabka_menu?: HgabkaMenuConfig,
  *     hgabka_http_cache?: HgabkaHttpCacheConfig,
  *     hgabka_cron?: HgabkaCronConfig,
+ *     hgabka_notification?: HgabkaNotificationConfig,
  *     "when@dev"?: array{
  *         imports?: ImportsConfig,
  *         parameters?: ParametersConfig,
@@ -2582,6 +2615,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *         hgabka_cron?: HgabkaCronConfig,
+ *         hgabka_notification?: HgabkaNotificationConfig,
  *     },
  *     "when@prod"?: array{
  *         imports?: ImportsConfig,
@@ -2636,6 +2670,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *         hgabka_cron?: HgabkaCronConfig,
+ *         hgabka_notification?: HgabkaNotificationConfig,
  *     },
  *     "when@test"?: array{
  *         imports?: ImportsConfig,
@@ -2691,6 +2726,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_menu?: HgabkaMenuConfig,
  *         hgabka_http_cache?: HgabkaHttpCacheConfig,
  *         hgabka_cron?: HgabkaCronConfig,
+ *         hgabka_notification?: HgabkaNotificationConfig,
  *     },
  *     ...<string, ExtensionType|array{ // extra keys must follow the when@%env% pattern or match an extension alias
  *         imports?: ImportsConfig,
