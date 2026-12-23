@@ -3495,23 +3495,23 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.20.0",
+            "version": "8.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "791f3b0f06f881cc1717ee16473636c552d18103"
+                "reference": "94bbfb01df5a4006e66b0381f3314e59c0ba8b49"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/791f3b0f06f881cc1717ee16473636c552d18103",
-                "reference": "791f3b0f06f881cc1717ee16473636c552d18103",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/94bbfb01df5a4006e66b0381f3314e59c0ba8b49",
+                "reference": "94bbfb01df5a4006e66b0381f3314e59c0ba8b49",
                 "shasum": ""
             },
             "require": {
                 "doctrine/orm": "^3.7",
                 "ext-dom": "*",
                 "hgabka/media-bundle": "^8.14.0",
-                "hgabka/pagepart-bundle": "^8.12.0",
+                "hgabka/pagepart-bundle": "^8.12.4",
                 "hgabka/seo-bundle": "^8.10.0",
                 "hgabka/utils-bundle": "^8.15.0",
                 "php": "^8.4",
@@ -3580,7 +3580,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-23T05:38:11+00:00"
+            "time": "2026-12-23T06:03:08+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
