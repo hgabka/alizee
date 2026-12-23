@@ -119,6 +119,9 @@
     "hgabka/node-bundle": {
         "version": "7.0.9"
     },
+    "hgabka/notification-bundle": {
+        "version": "8.1.0"
+    },
     "hgabka/pagepart-bundle": {
         "version": "7.0.1"
     },

@@ -1,0 +1,5 @@
+hgabka_notification:
+    sources:
+        exceptions:
+            enabled: true
+            role: ROLE_SUPER_ADMIN

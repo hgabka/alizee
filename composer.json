@@ -17,14 +17,15 @@
         "doctrine/orm": "^3.0",
         "gedmo/doctrine-extensions": "^3.6",
         "hgabka/acl-bundle": "^8.0",
-        "hgabka/cron-bundle": "^8.11",
+        "hgabka/cron-bundle": "^8.14",
         "hgabka/email-bundle": "^8.0",
         "hgabka/http-cache-bundle": "^8.11.0",
         "hgabka/i18n-routing-bundle": "^8.0",
         "hgabka/logger-bundle": "^8.0",
         "hgabka/media-bundle": "^8.0",
         "hgabka/menu-bundle": "^8.0",
-        "hgabka/node-bundle": "^8.0",
+        "hgabka/notification-bundle": "^8.1",
+        "hgabka/node-bundle": "^8.22",
         "hgabka/seo-bundle": "^8.11.0",
         "hgabka/settings-bundle": "^8.0",
         "hgabka/simple-content-bundle": "^8.0",
@@ -74,6 +75,11 @@
         "twig/twig": "^2.12|^3.0"
     },
     "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/hgabka/notification-bundle.git",
+            "no-api": true
+        },
         {
             "type": "vcs",
             "url": "https://github.com/hgabka/cron-bundle.git",

@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "af898d7e7554d29c688cc07fc2334c35",
+    "content-hash": "17d158a347c63a19f6feaac86298d2ee",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -2734,16 +2734,16 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.13.3",
+            "version": "8.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "089c9e76f30072f2dd00267615aa7edb6dc3ac0d"
+                "reference": "deeb0a7223f9b7337b2945e628e556df68068863"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/089c9e76f30072f2dd00267615aa7edb6dc3ac0d",
-                "reference": "089c9e76f30072f2dd00267615aa7edb6dc3ac0d",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/deeb0a7223f9b7337b2945e628e556df68068863",
+                "reference": "deeb0a7223f9b7337b2945e628e556df68068863",
                 "shasum": ""
             },
             "require": {
@@ -2826,7 +2826,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-22T12:50:51+00:00"
+            "time": "2026-12-23T11:01:34+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -3495,16 +3495,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.21.1",
+            "version": "8.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "6a4144b5a5787ea1adc5eace51730ba9e18afa17"
+                "reference": "0dcc14cb4c0ce72a8eb61fc00738bdc71e6ee95b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/6a4144b5a5787ea1adc5eace51730ba9e18afa17",
-                "reference": "6a4144b5a5787ea1adc5eace51730ba9e18afa17",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/0dcc14cb4c0ce72a8eb61fc00738bdc71e6ee95b",
+                "reference": "0dcc14cb4c0ce72a8eb61fc00738bdc71e6ee95b",
                 "shasum": ""
             },
             "require": {
@@ -3580,7 +3580,95 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-23T06:29:05+00:00"
+            "time": "2026-12-23T11:01:39+00:00"
+        },
+        {
+            "name": "hgabka/notification-bundle",
+            "version": "8.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/hgabka/notification-bundle.git",
+                "reference": "0b62a79dd96b2c43aaf3660d7830023bdf6d94bd"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/hgabka/notification-bundle/zipball/0b62a79dd96b2c43aaf3660d7830023bdf6d94bd",
+                "reference": "0b62a79dd96b2c43aaf3660d7830023bdf6d94bd",
+                "shasum": ""
+            },
+            "require": {
+                "doctrine/dbal": "^4.0",
+                "doctrine/doctrine-bundle": "^2.11|^3.0",
+                "doctrine/orm": "^3.0",
+                "ext-intl": "*",
+                "php": "^8.4",
+                "sonata-project/admin-bundle": "^4.0",
+                "symfony/clock": "^7.3|^8.0",
+                "symfony/console": "^7.3|^8.0",
+                "symfony/framework-bundle": "^7.3|^8.0",
+                "symfony/security-core": "^7.3|^8.0",
+                "symfony/security-csrf": "^7.3|^8.0",
+                "symfony/twig-bundle": "^7.3|^8.0"
+            },
+            "require-dev": {
+                "hgabka/cron-bundle": "^8.14",
+                "hgabka/node-bundle": "^8.22",
+                "hgabka/utils-bundle": "^8.16.0",
+                "phpstan/phpstan": "^2.4",
+                "phpstan/phpstan-doctrine": "^2.1",
+                "phpunit/phpunit": "^11.0|^12.0|^13.0",
+                "symfony/mailer": "^7.3|^8.0",
+                "symfony/messenger": "^7.3|^8.0",
+                "symfony/translation": "^7.3|^8.0",
+                "symfony/yaml": "^7.3|^8.0"
+            },
+            "suggest": {
+                "hgabka/cron-bundle": "Tells about scheduled jobs in trouble, and runs the pruning of old notifications",
+                "hgabka/node-bundle": "Tells about broken links of the content",
+                "symfony/mailer": "Tells about mails that could not be sent",
+                "symfony/messenger": "Tells about the messages that failed for good"
+            },
+            "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-master": "8.x-dev",
+                    "dev-v8": "8.x-dev"
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Hgabka\\NotificationBundle\\": "src"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "Hgabka\\NotificationBundle\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Gabe",
+                    "email": "hgabka@gmail.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "Notifications of the admin: a bell in the header with what needs attention, for roles or named users",
+            "homepage": "https://github.com/hgabka/notification-bundle",
+            "keywords": [
+                "admin",
+                "notification",
+                "sonata",
+                "symfony"
+            ],
+            "time": "2026-12-23T11:01:41+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
