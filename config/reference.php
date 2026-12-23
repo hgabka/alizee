@@ -2455,7 +2455,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     arguments?: list<scalar|Param|null>,
  *     timezone?: scalar|Param|null, // The time zone the schedules are written in, e.g. "Europe/Budapest"; empty: the default time zone of PHP (date.timezone). The times of the runs and of the admin are in the time zone of PHP in any case. // Default: null
  *     output_limit?: int|Param, // How many bytes of the end of the output of a job are kept (the output may hold personal data: only the admin sees it) // Default: 8192
- *     retention_days?: int|Param, // The runs older than this are deleted // Default: 30
+ *     retention_days?: int|Param, // The runs older than this are deleted (the last run and the last successful one of a job stay) // Default: 30
+ *     success_retention_days?: int|Param, // The successful runs are deleted sooner: after this many days (not later than retention_days) // Default: 2
  *     notify?: array{ // Telling the operators when a job fails, times out, crashes or is overdue (once, when the trouble begins). It goes by the mail of the logger bundle.
  *         enabled?: "always"|"prod"|"debug"|"never"|Param, // When the notices are sent: always, prod (the debug mode is off), debug or never. Like the mails of the logger bundle, but its switch is not looked at. Without the logger bundle nothing is sent. // Default: "prod"
  *         recipients?: list<scalar|Param|null>,
