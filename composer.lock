@@ -3324,16 +3324,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.15.4",
+            "version": "8.16.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "aaf4a09b97f4bbe4a9971219fc0937eb46497dd7"
+                "reference": "ff3d2b80577bcebbce33d46f98fab308d72e6fb7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/aaf4a09b97f4bbe4a9971219fc0937eb46497dd7",
-                "reference": "aaf4a09b97f4bbe4a9971219fc0937eb46497dd7",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/ff3d2b80577bcebbce33d46f98fab308d72e6fb7",
+                "reference": "ff3d2b80577bcebbce33d46f98fab308d72e6fb7",
                 "shasum": ""
             },
             "require": {
@@ -3400,7 +3400,7 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-22T12:51:06+00:00"
+            "time": "2026-12-23T06:29:08+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
@@ -3495,16 +3495,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.21.0",
+            "version": "8.21.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "94bbfb01df5a4006e66b0381f3314e59c0ba8b49"
+                "reference": "6a4144b5a5787ea1adc5eace51730ba9e18afa17"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/94bbfb01df5a4006e66b0381f3314e59c0ba8b49",
-                "reference": "94bbfb01df5a4006e66b0381f3314e59c0ba8b49",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/6a4144b5a5787ea1adc5eace51730ba9e18afa17",
+                "reference": "6a4144b5a5787ea1adc5eace51730ba9e18afa17",
                 "shasum": ""
             },
             "require": {
@@ -3580,7 +3580,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-23T06:03:08+00:00"
+            "time": "2026-12-23T06:29:05+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
