@@ -3584,16 +3584,16 @@
         },
         {
             "name": "hgabka/notification-bundle",
-            "version": "8.1.0",
+            "version": "8.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/notification-bundle.git",
-                "reference": "0b62a79dd96b2c43aaf3660d7830023bdf6d94bd"
+                "reference": "dec726c0590b677d32da74f39ff2a04f4113a71f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/notification-bundle/zipball/0b62a79dd96b2c43aaf3660d7830023bdf6d94bd",
-                "reference": "0b62a79dd96b2c43aaf3660d7830023bdf6d94bd",
+                "url": "https://api.github.com/repos/hgabka/notification-bundle/zipball/dec726c0590b677d32da74f39ff2a04f4113a71f",
+                "reference": "dec726c0590b677d32da74f39ff2a04f4113a71f",
                 "shasum": ""
             },
             "require": {
@@ -3668,7 +3668,7 @@
                 "sonata",
                 "symfony"
             ],
-            "time": "2026-12-23T11:01:41+00:00"
+            "time": "2026-12-23T11:30:31+00:00"
         },
         {
             "name": "hgabka/pagepart-bundle",
