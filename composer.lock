@@ -3324,16 +3324,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.16.0",
+            "version": "8.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "ff3d2b80577bcebbce33d46f98fab308d72e6fb7"
+                "reference": "7ce37e56e380c8033f7475df0b5c6cadf166faad"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/ff3d2b80577bcebbce33d46f98fab308d72e6fb7",
-                "reference": "ff3d2b80577bcebbce33d46f98fab308d72e6fb7",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/7ce37e56e380c8033f7475df0b5c6cadf166faad",
+                "reference": "7ce37e56e380c8033f7475df0b5c6cadf166faad",
                 "shasum": ""
             },
             "require": {
@@ -3400,7 +3400,7 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-23T06:29:08+00:00"
+            "time": "2026-12-23T07:38:48+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
@@ -3584,16 +3584,16 @@
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.12.5",
+            "version": "8.12.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "77e42b3ab6dbeb41cd304d8543e45717509abd27"
+                "reference": "71fab69304c5d6ae51d0bc654c89ca1d165c869a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/77e42b3ab6dbeb41cd304d8543e45717509abd27",
-                "reference": "77e42b3ab6dbeb41cd304d8543e45717509abd27",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/71fab69304c5d6ae51d0bc654c89ca1d165c869a",
+                "reference": "71fab69304c5d6ae51d0bc654c89ca1d165c869a",
                 "shasum": ""
             },
             "require": {
@@ -3662,7 +3662,7 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-22T17:33:28+00:00"
+            "time": "2026-12-23T07:38:55+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
