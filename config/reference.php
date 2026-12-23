@@ -2302,6 +2302,9 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         cache_max_age?: int|Param, // Default: 300
  *         preview_url?: scalar|Param|null, // Address of the frontend that shows the preview of a page from the API: {token}, {locale} and {slug} are replaced. Empty: the preview opens on the Symfony site // Default: null
  *     },
+ *     version_compare?: array{
+ *         content_selector?: scalar|Param|null, // CSS selector of the content of a page: only this part is compared (the body if nothing matches) // Default: "main"
+ *     },
  *     publish_later_stepping?: scalar|Param|null, // Default: "15"
  *     unpublish_later_stepping?: scalar|Param|null, // Default: "15"
  *     user_entity_class?: scalar|Param|null, // Default: "App\\Entity\\User"
