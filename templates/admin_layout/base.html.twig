@@ -17,6 +17,12 @@
 {% endblock %}
 
 
+{# the empty dialog of myAlert()/myConfirm() (hgabka/utils-bundle): its script only looks it up by id #}
+{% block sonata_header %}
+    {% include '@HgabkaUtils/alert/alertify.html.twig' %}
+    {{ parent() }}
+{% endblock %}
+
 {% block sonata_javascript_pool %}
     {{ encore_entry_script_tags('js/admin') }}
 
