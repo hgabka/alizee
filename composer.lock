@@ -2734,16 +2734,16 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.15.0",
+            "version": "8.16.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "dc16be3255c4fe2b8c148cf58e4b65a18899250c"
+                "reference": "c25541e486cd25b4d77b92ed5bee97c596473610"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/dc16be3255c4fe2b8c148cf58e4b65a18899250c",
-                "reference": "dc16be3255c4fe2b8c148cf58e4b65a18899250c",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/c25541e486cd25b4d77b92ed5bee97c596473610",
+                "reference": "c25541e486cd25b4d77b92ed5bee97c596473610",
                 "shasum": ""
             },
             "require": {
@@ -2826,7 +2826,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-23T11:51:27+00:00"
+            "time": "2026-12-25T06:39:34+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -3754,16 +3754,16 @@
         },
         {
             "name": "hgabka/seo-bundle",
-            "version": "8.12.4",
+            "version": "8.14.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/seo-bundle.git",
-                "reference": "697d7382a6b421ec5f995c72ccd4a97c89ecfb27"
+                "reference": "743efdf33cbfcd2fd9c35cc53af957f5a4f145be"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/697d7382a6b421ec5f995c72ccd4a97c89ecfb27",
-                "reference": "697d7382a6b421ec5f995c72ccd4a97c89ecfb27",
+                "url": "https://api.github.com/repos/hgabka/seo-bundle/zipball/743efdf33cbfcd2fd9c35cc53af957f5a4f145be",
+                "reference": "743efdf33cbfcd2fd9c35cc53af957f5a4f145be",
                 "shasum": ""
             },
             "require": {
@@ -3832,7 +3832,7 @@
                 "opengraph",
                 "seo"
             ],
-            "time": "2026-12-22T12:51:18+00:00"
+            "time": "2026-12-25T06:34:01+00:00"
         },
         {
             "name": "hgabka/settings-bundle",
@@ -3990,16 +3990,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.17.7",
+            "version": "8.18.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "eaa793d461b339772694865bf2a617c0a6df217c"
+                "reference": "49aa645c64bf2e207b4638b05c10d305ebbda160"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/eaa793d461b339772694865bf2a617c0a6df217c",
-                "reference": "eaa793d461b339772694865bf2a617c0a6df217c",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/49aa645c64bf2e207b4638b05c10d305ebbda160",
+                "reference": "49aa645c64bf2e207b4638b05c10d305ebbda160",
                 "shasum": ""
             },
             "require": {
@@ -4028,6 +4028,7 @@
             },
             "require-dev": {
                 "doctrine/doctrine-bundle": "^3.4",
+                "doctrine/migrations": "^3.8",
                 "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/node-bundle": "^8.15",
@@ -4082,7 +4083,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-24T06:52:55+00:00"
+            "time": "2026-12-25T06:33:55+00:00"
         },
         {
             "name": "imagine/imagine",

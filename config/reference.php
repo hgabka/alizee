@@ -2209,6 +2209,10 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         client_id?: scalar|Param|null,
  *         client_secret?: scalar|Param|null,
  *     },
+ *     system_info?: bool|array{ // The system information page of the admin and the health endpoint; its routes: routing_system_info.yaml
+ *         enabled?: bool|Param, // Resolved at compile time // Default: false
+ *         disk_warning_percent?: int|Param, // Default: 10
+ *     },
  *     backend_user_class?: scalar|Param|null, // Default: "Hgabka\\UtilsBundle\\Model\\AbstractUser"
  *     public_access_role?: scalar|Param|null, // Default: "PUBLIC_ACCESS"
  *     admin_firewall_name?: scalar|Param|null, // Default: "admin"
@@ -2251,6 +2255,15 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     enabled_locales?: list<scalar|Param|null>,
  *     required_locales?: list<scalar|Param|null>,
  *     templating?: scalar|Param|null, // Set your own template path if required // Default: "@A2lixTranslationForm/native_layout.html.twig"
+ * }
+ * @psalm-type HgabkaSeoConfig = array{
+ *     json_ld?: array{
+ *         organization?: array{ // The organization of render_json_ld()
+ *             name?: scalar|Param|null, // null: the websitetitle parameter // Default: null
+ *             logo?: scalar|Param|null, // URL or path of the logo // Default: null
+ *             same_as?: list<scalar|Param|null>,
+ *         },
+ *     },
  * }
  * @psalm-type HgabkaPagePartConfig = array{
  *     extended_pagepart_chooser?: bool|Param, // Default: false
@@ -2548,6 +2561,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     hgabka_media?: HgabkaMediaConfig,
  *     a2lix_auto_form?: A2lixAutoFormConfig,
  *     a2lix_translation_form?: A2lixTranslationFormConfig,
+ *     hgabka_seo?: HgabkaSeoConfig,
  *     hgabka_page_part?: HgabkaPagePartConfig,
  *     hgabka_node?: HgabkaNodeConfig,
  *     jms_i18n_routing?: JmsI18nRoutingConfig,
@@ -2605,6 +2619,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,
  *         a2lix_translation_form?: A2lixTranslationFormConfig,
+ *         hgabka_seo?: HgabkaSeoConfig,
  *         hgabka_page_part?: HgabkaPagePartConfig,
  *         hgabka_node?: HgabkaNodeConfig,
  *         jms_i18n_routing?: JmsI18nRoutingConfig,
@@ -2660,6 +2675,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,
  *         a2lix_translation_form?: A2lixTranslationFormConfig,
+ *         hgabka_seo?: HgabkaSeoConfig,
  *         hgabka_page_part?: HgabkaPagePartConfig,
  *         hgabka_node?: HgabkaNodeConfig,
  *         jms_i18n_routing?: JmsI18nRoutingConfig,
@@ -2716,6 +2732,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,
  *         a2lix_translation_form?: A2lixTranslationFormConfig,
+ *         hgabka_seo?: HgabkaSeoConfig,
  *         hgabka_page_part?: HgabkaPagePartConfig,
  *         hgabka_node?: HgabkaNodeConfig,
  *         jms_i18n_routing?: JmsI18nRoutingConfig,
