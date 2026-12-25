@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "17d158a347c63a19f6feaac86298d2ee",
+    "content-hash": "47080ed8510c703aa87c1ff026560f95",
     "packages": [
         {
             "name": "a2lix/auto-form-bundle",
@@ -3074,16 +3074,16 @@
         },
         {
             "name": "hgabka/http-cache-bundle",
-            "version": "8.12.5",
+            "version": "8.13.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/http-cache-bundle.git",
-                "reference": "864bddbbb2952ace573cd0758f4cd156710adccf"
+                "reference": "dec89f8e9a300b9d1f88e15e3fb04120257b9788"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/864bddbbb2952ace573cd0758f4cd156710adccf",
-                "reference": "864bddbbb2952ace573cd0758f4cd156710adccf",
+                "url": "https://api.github.com/repos/hgabka/http-cache-bundle/zipball/dec89f8e9a300b9d1f88e15e3fb04120257b9788",
+                "reference": "dec89f8e9a300b9d1f88e15e3fb04120257b9788",
                 "shasum": ""
             },
             "require": {
@@ -3162,7 +3162,7 @@
                 "reverse proxy",
                 "symfony"
             ],
-            "time": "2026-12-22T16:31:33+00:00"
+            "time": "2026-12-25T07:40:24+00:00"
         },
         {
             "name": "hgabka/i18n-routing-bundle",
@@ -3495,16 +3495,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.22.1",
+            "version": "8.23.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "864151659771ba596d5144f31f7aa0990e968806"
+                "reference": "c64f7a9d4bbcff16bafeb47ed19037fee41787c6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/864151659771ba596d5144f31f7aa0990e968806",
-                "reference": "864151659771ba596d5144f31f7aa0990e968806",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/c64f7a9d4bbcff16bafeb47ed19037fee41787c6",
+                "reference": "c64f7a9d4bbcff16bafeb47ed19037fee41787c6",
                 "shasum": ""
             },
             "require": {
@@ -3580,7 +3580,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-24T06:52:45+00:00"
+            "time": "2026-12-25T07:45:09+00:00"
         },
         {
             "name": "hgabka/notification-bundle",
