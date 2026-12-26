@@ -2212,6 +2212,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     system_info?: bool|array{ // The system information page of the admin and the health endpoint; its routes: routing_system_info.yaml
  *         enabled?: bool|Param, // Resolved at compile time // Default: false
  *         disk_warning_percent?: int|Param, // Default: 10
+ *         role?: scalar|Param|null, // Who sees the page and its menu item (not the health endpoint) // Default: "ROLE_SUPER_ADMIN"
  *     },
  *     backend_user_class?: scalar|Param|null, // Default: "Hgabka\\UtilsBundle\\Model\\AbstractUser"
  *     public_access_role?: scalar|Param|null, // Default: "PUBLIC_ACCESS"
