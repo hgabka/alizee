@@ -2229,6 +2229,9 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  * }
  * @psalm-type HgabkaMediaConfig = array{
+ *     api?: array{ // The headless JSON API (the routes are opt-in: Resources/config/routing_api.yaml)
+ *         folders?: list<scalar|Param|null>,
+ *     },
  *     liip_imagine_cache_prefix?: scalar|Param|null, // Default: "uploads/cache"
  *     liip_imagine_web_root_dir?: scalar|Param|null, // Default: "%kernel.project_dir%/public"
  *     soundcloud_api_key?: scalar|Param|null, // Default: "YOUR_CLIENT_ID"
@@ -2314,6 +2317,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  *     api?: array{
  *         cache_max_age?: int|Param, // Default: 300
+ *         frontend_url?: scalar|Param|null, // Address of the frontend, for the canonical and JSON-LD addresses of the API (e.g. https://example.com). Empty: this site // Default: null
  *         preview_url?: scalar|Param|null, // Address of the frontend that shows the preview of a page from the API: {token}, {locale} and {slug} are replaced. Empty: the preview opens on the Symfony site // Default: null
  *     },
  *     version_compare?: array{
@@ -2420,6 +2424,9 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         ignore?: list<scalar|Param|null>,
  *     },
  *     overrides?: array<scalar|Param|null>,
+ *     api?: array{ // The headless JSON API (the routes are opt-in: Resources/config/routing_api.yaml)
+ *         public?: list<scalar|Param|null>,
+ *     },
  *     cache?: array{
  *         pool?: scalar|Param|null, // Service id of the cache pool of the settings (any Symfony cache pool: filesystem, Redis, ...); null: a filesystem cache in the cache directory of the kernel // Default: null
  *         ttl?: int|Param|null, // Lifetime of the cached settings in seconds; null: until they are cleared // Default: null
