@@ -4006,16 +4006,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.21.0",
+            "version": "8.21.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295"
+                "reference": "d7217246ece7a045e0f50629abd208515ff209e7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295",
-                "reference": "a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/d7217246ece7a045e0f50629abd208515ff209e7",
+                "reference": "d7217246ece7a045e0f50629abd208515ff209e7",
                 "shasum": ""
             },
             "require": {
@@ -4099,7 +4099,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-28T09:32:54+00:00"
+            "time": "2026-12-28T10:25:58+00:00"
         },
         {
             "name": "imagine/imagine",
