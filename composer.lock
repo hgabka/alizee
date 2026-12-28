@@ -2734,16 +2734,16 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.16.1",
+            "version": "8.16.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "c25541e486cd25b4d77b92ed5bee97c596473610"
+                "reference": "a5c51f6464b1e66ff8870de65e05247abfdb719b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/c25541e486cd25b4d77b92ed5bee97c596473610",
-                "reference": "c25541e486cd25b4d77b92ed5bee97c596473610",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/a5c51f6464b1e66ff8870de65e05247abfdb719b",
+                "reference": "a5c51f6464b1e66ff8870de65e05247abfdb719b",
                 "shasum": ""
             },
             "require": {
@@ -2757,7 +2757,9 @@
                 "symfony/lock": "^7.3|^8.0",
                 "symfony/process": "^7.3|^8.0",
                 "symfony/security-core": "^7.3|^8.0",
-                "symfony/security-csrf": "^7.3|^8.0"
+                "symfony/security-csrf": "^7.3|^8.0",
+                "twig/extra-bundle": "^3.0",
+                "twig/intl-extra": "^3.0"
             },
             "conflict": {
                 "hgabka/logger-bundle": "<8.11.0"
@@ -2826,7 +2828,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-25T06:39:34+00:00"
+            "time": "2026-12-28T08:03:01+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -3247,21 +3249,23 @@
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.12.2",
+            "version": "8.12.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "87226e436ea22a4d8791940285ee9b249df3c55e"
+                "reference": "3adf710bda1b6bbabe39e85c4fabd56ff16de9c0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/87226e436ea22a4d8791940285ee9b249df3c55e",
-                "reference": "87226e436ea22a4d8791940285ee9b249df3c55e",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/3adf710bda1b6bbabe39e85c4fabd56ff16de9c0",
+                "reference": "3adf710bda1b6bbabe39e85c4fabd56ff16de9c0",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.4",
-                "symfony/framework-bundle": "^7.0|^8.0"
+                "symfony/framework-bundle": "^7.0|^8.0",
+                "twig/extra-bundle": "^3.0",
+                "twig/intl-extra": "^3.0"
             },
             "require-dev": {
                 "a2lix/translation-form-bundle": "^4.0",
@@ -3325,7 +3329,7 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-28T07:28:23+00:00"
+            "time": "2026-12-28T08:04:05+00:00"
         },
         {
             "name": "hgabka/media-bundle",
