@@ -1,4 +1,10 @@
 hgabka_logger:
+    # days the log rows are kept; the older ones are deleted by hgabka:logger:purge
+    retention:
+        action: 365
+        column: 180
+        exception: 90
+
     notifier:
         mails:
             enabled: always
