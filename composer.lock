@@ -3249,16 +3249,16 @@
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.12.4",
+            "version": "8.12.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "3adf710bda1b6bbabe39e85c4fabd56ff16de9c0"
+                "reference": "f7064178ed956766cb3cfb50653d44bf021c390f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/3adf710bda1b6bbabe39e85c4fabd56ff16de9c0",
-                "reference": "3adf710bda1b6bbabe39e85c4fabd56ff16de9c0",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/f7064178ed956766cb3cfb50653d44bf021c390f",
+                "reference": "f7064178ed956766cb3cfb50653d44bf021c390f",
                 "shasum": ""
             },
             "require": {
@@ -3329,7 +3329,7 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-28T08:04:05+00:00"
+            "time": "2026-12-28T08:36:42+00:00"
         },
         {
             "name": "hgabka/media-bundle",
@@ -4006,16 +4006,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.19.0",
+            "version": "8.19.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "55d9c0c8d9ec7ba7da2d147def8d4fe262798f52"
+                "reference": "1eedd3a46ce57d172d594a3ab4a49bc3ad19845c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/55d9c0c8d9ec7ba7da2d147def8d4fe262798f52",
-                "reference": "55d9c0c8d9ec7ba7da2d147def8d4fe262798f52",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/1eedd3a46ce57d172d594a3ab4a49bc3ad19845c",
+                "reference": "1eedd3a46ce57d172d594a3ab4a49bc3ad19845c",
                 "shasum": ""
             },
             "require": {
@@ -4099,7 +4099,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-26T06:54:38+00:00"
+            "time": "2026-12-28T08:35:06+00:00"
         },
         {
             "name": "imagine/imagine",
