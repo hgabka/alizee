@@ -2734,23 +2734,23 @@
         },
         {
             "name": "hgabka/cron-bundle",
-            "version": "8.16.2",
+            "version": "8.17.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/cron-bundle.git",
-                "reference": "a5c51f6464b1e66ff8870de65e05247abfdb719b"
+                "reference": "c36373bb5d5cdedc55607f69ed39e4cbe069620f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/a5c51f6464b1e66ff8870de65e05247abfdb719b",
-                "reference": "a5c51f6464b1e66ff8870de65e05247abfdb719b",
+                "url": "https://api.github.com/repos/hgabka/cron-bundle/zipball/c36373bb5d5cdedc55607f69ed39e4cbe069620f",
+                "reference": "c36373bb5d5cdedc55607f69ed39e4cbe069620f",
                 "shasum": ""
             },
             "require": {
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "doctrine/orm": "^3.0",
                 "dragonmantank/cron-expression": "^3.4",
-                "hgabka/utils-bundle": "^8.16.0",
+                "hgabka/utils-bundle": "^8.21.0",
                 "php": "^8.4",
                 "symfony/console": "^7.3|^8.0",
                 "symfony/framework-bundle": "^7.3|^8.0",
@@ -2828,7 +2828,7 @@
                 "scheduler",
                 "symfony"
             ],
-            "time": "2026-12-28T08:03:01+00:00"
+            "time": "2026-12-28T09:40:26+00:00"
         },
         {
             "name": "hgabka/doctrine-translatable",
@@ -3504,16 +3504,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.25.0",
+            "version": "8.26.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "267bdd195caf3b27f823a2f6d3a46e5e0dea98dc"
+                "reference": "04c74cd31facf3acb5b91b35022362f36ac8edf6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/267bdd195caf3b27f823a2f6d3a46e5e0dea98dc",
-                "reference": "267bdd195caf3b27f823a2f6d3a46e5e0dea98dc",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/04c74cd31facf3acb5b91b35022362f36ac8edf6",
+                "reference": "04c74cd31facf3acb5b91b35022362f36ac8edf6",
                 "shasum": ""
             },
             "require": {
@@ -3522,7 +3522,7 @@
                 "hgabka/media-bundle": "^8.14.0",
                 "hgabka/pagepart-bundle": "^8.12.4",
                 "hgabka/seo-bundle": "^8.15.0",
-                "hgabka/utils-bundle": "^8.15.0",
+                "hgabka/utils-bundle": "^8.21.0",
                 "php": "^8.4",
                 "symfony/expression-language": "^7.0|^8.0",
                 "symfony/form": "^7.0|^8.0",
@@ -3539,7 +3539,7 @@
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/logger-bundle": "^8.12",
                 "hgabka/settings-bundle": "^8.15",
-                "hgabka/utils-bundle": "^8.15.0",
+                "hgabka/utils-bundle": "^8.21.0",
                 "phpstan/phpstan": "^2.4",
                 "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
@@ -3592,7 +3592,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-28T06:54:40+00:00"
+            "time": "2026-12-28T09:35:27+00:00"
         },
         {
             "name": "hgabka/notification-bundle",
@@ -3684,20 +3684,20 @@
         },
         {
             "name": "hgabka/pagepart-bundle",
-            "version": "8.12.7",
+            "version": "8.13.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/pagepart-bundle.git",
-                "reference": "6b77c7ff01b4e152cda1f2338115ce32d34331b4"
+                "reference": "7b7042280eca91cb9a805f3ae5005cf95fd98880"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/6b77c7ff01b4e152cda1f2338115ce32d34331b4",
-                "reference": "6b77c7ff01b4e152cda1f2338115ce32d34331b4",
+                "url": "https://api.github.com/repos/hgabka/pagepart-bundle/zipball/7b7042280eca91cb9a805f3ae5005cf95fd98880",
+                "reference": "7b7042280eca91cb9a805f3ae5005cf95fd98880",
                 "shasum": ""
             },
             "require": {
-                "hgabka/utils-bundle": "^8.10.0",
+                "hgabka/utils-bundle": "^8.21.0",
                 "php": "^8.4",
                 "symfony/framework-bundle": "^7.0|^8.0"
             },
@@ -3762,7 +3762,7 @@
             ],
             "description": "Pagepart bundle",
             "homepage": "https://github.com/hgabka/pagepart-bundle",
-            "time": "2026-12-23T08:19:46+00:00"
+            "time": "2026-12-28T09:36:28+00:00"
         },
         {
             "name": "hgabka/seo-bundle",
@@ -3848,22 +3848,22 @@
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.20.1",
+            "version": "8.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/settings-bundle.git",
-                "reference": "fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0"
+                "reference": "85980bbee728b9c7a042e5044a646070044beddb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0",
-                "reference": "fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/85980bbee728b9c7a042e5044a646070044beddb",
+                "reference": "85980bbee728b9c7a042e5044a646070044beddb",
                 "shasum": ""
             },
             "require": {
                 "a2lix/translation-form-bundle": "^3.0|^4.0",
                 "doctrine/inflector": "^2.0",
-                "hgabka/utils-bundle": "^8.12.0",
+                "hgabka/utils-bundle": "^8.21.0",
                 "php": "^8.4",
                 "stof/doctrine-extensions-bundle": "^1.7",
                 "symfony/cache": "^7.0|^8.0",
@@ -3927,7 +3927,7 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-28T07:30:02+00:00"
+            "time": "2026-12-28T09:39:25+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
@@ -4006,16 +4006,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.19.1",
+            "version": "8.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "1eedd3a46ce57d172d594a3ab4a49bc3ad19845c"
+                "reference": "a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/1eedd3a46ce57d172d594a3ab4a49bc3ad19845c",
-                "reference": "1eedd3a46ce57d172d594a3ab4a49bc3ad19845c",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295",
+                "reference": "a757ad4b7fffb6b7cbdbe9f34e1edfb5a2de3295",
                 "shasum": ""
             },
             "require": {
@@ -4099,7 +4099,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-28T08:35:06+00:00"
+            "time": "2026-12-28T09:32:54+00:00"
         },
         {
             "name": "imagine/imagine",
