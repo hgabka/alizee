@@ -2202,16 +2202,16 @@
         },
         {
             "name": "google/apiclient-services",
-            "version": "v0.471.0",
+            "version": "v0.472.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/googleapis/google-api-php-client-services.git",
-                "reference": "430401d7a3f54ca60b2e3708c5369d1688578ce2"
+                "reference": "2534b9789b755d54085e30e004526b2d36d32cc7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/430401d7a3f54ca60b2e3708c5369d1688578ce2",
-                "reference": "430401d7a3f54ca60b2e3708c5369d1688578ce2",
+                "url": "https://api.github.com/repos/googleapis/google-api-php-client-services/zipball/2534b9789b755d54085e30e004526b2d36d32cc7",
+                "reference": "2534b9789b755d54085e30e004526b2d36d32cc7",
                 "shasum": ""
             },
             "require": {
@@ -2240,10 +2240,10 @@
             ],
             "support": {
                 "issues": "https://github.com/googleapis/google-api-php-client-services/issues",
-                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.471.0"
+                "source": "https://github.com/googleapis/google-api-php-client-services/tree/v0.472.0"
             },
-            "time": "2026-12-19T01:20:23+00:00",
-            "published-time": "2026-12-21T01:28:06+00:00"
+            "time": "2026-12-24T01:08:16+00:00",
+            "published-time": "2026-12-28T01:24:56+00:00"
         },
         {
             "name": "google/auth",
@@ -3247,16 +3247,16 @@
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.11.3",
+            "version": "8.12.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "36c8ee82bc57d6f52d369cdec434a9691691d89b"
+                "reference": "87226e436ea22a4d8791940285ee9b249df3c55e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/36c8ee82bc57d6f52d369cdec434a9691691d89b",
-                "reference": "36c8ee82bc57d6f52d369cdec434a9691691d89b",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/87226e436ea22a4d8791940285ee9b249df3c55e",
+                "reference": "87226e436ea22a4d8791940285ee9b249df3c55e",
                 "shasum": ""
             },
             "require": {
@@ -3271,13 +3271,14 @@
                 "gedmo/doctrine-extensions": "^3.22",
                 "hgabka/acl-bundle": "^7.1|^8.0",
                 "hgabka/node-bundle": "^8.15",
-                "hgabka/utils-bundle": "^8.10.0",
+                "hgabka/utils-bundle": "^8.15",
                 "monolog/monolog": "^3.0",
                 "phpstan/phpstan": "^2.4",
                 "phpstan/phpstan-doctrine": "^2.1",
                 "phpunit/phpunit": "^10.5|^11.0|^12.0|^13.0",
                 "sonata-project/admin-bundle": "^4.46",
                 "sonata-project/doctrine-orm-admin-bundle": "^4.22",
+                "symfony/console": "^7.0|^8.0",
                 "symfony/form": "^7.0|^8.0",
                 "symfony/intl": "^8.0",
                 "symfony/mailer": "^7.0|^8.0",
@@ -3286,6 +3287,9 @@
                 "symfony/translation": "^8.0",
                 "symfony/validator": "^7.0|^8.0",
                 "symfony/yaml": "^7.0|^8.0"
+            },
+            "suggest": {
+                "sonata-project/doctrine-orm-admin-bundle": "hgabka_logger.admin lists the logs in the admin"
             },
             "type": "symfony-bundle",
             "extra": {
@@ -3321,7 +3325,7 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-26T06:33:13+00:00"
+            "time": "2026-12-28T07:28:23+00:00"
         },
         {
             "name": "hgabka/media-bundle",
@@ -3496,16 +3500,16 @@
         },
         {
             "name": "hgabka/node-bundle",
-            "version": "8.24.0",
+            "version": "8.25.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/node-bundle.git",
-                "reference": "49bf2a494b5c2ea92f747420af38ab7d090728bc"
+                "reference": "267bdd195caf3b27f823a2f6d3a46e5e0dea98dc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/49bf2a494b5c2ea92f747420af38ab7d090728bc",
-                "reference": "49bf2a494b5c2ea92f747420af38ab7d090728bc",
+                "url": "https://api.github.com/repos/hgabka/node-bundle/zipball/267bdd195caf3b27f823a2f6d3a46e5e0dea98dc",
+                "reference": "267bdd195caf3b27f823a2f6d3a46e5e0dea98dc",
                 "shasum": ""
             },
             "require": {
@@ -3521,6 +3525,7 @@
                 "symfony/framework-bundle": "^7.1|^8.0"
             },
             "conflict": {
+                "hgabka/logger-bundle": "<8.12",
                 "hgabka/settings-bundle": "<8.13.0"
             },
             "require-dev": {
@@ -3528,6 +3533,7 @@
                 "doctrine/doctrine-bundle": "^2.11|^3.0",
                 "gedmo/doctrine-extensions": "^3.0",
                 "hgabka/acl-bundle": "^7.1|^8.0",
+                "hgabka/logger-bundle": "^8.12",
                 "hgabka/settings-bundle": "^8.15",
                 "hgabka/utils-bundle": "^8.15.0",
                 "phpstan/phpstan": "^2.4",
@@ -3545,6 +3551,7 @@
                 "symfony/yaml": "^7.0|^8.0"
             },
             "suggest": {
+                "hgabka/logger-bundle": "hgabka_node.audit_log writes what is done with the pages into its action log",
                 "symfony/maker-bundle": "make:hgabka:page makes a new page type (dev dependency of the project; needs hgabka/pagepart-bundle ^8.12)"
             },
             "type": "symfony-bundle",
@@ -3581,7 +3588,7 @@
             ],
             "description": "Node bundle",
             "homepage": "https://github.com/hgabka/node-bundle",
-            "time": "2026-12-27T05:30:34+00:00"
+            "time": "2026-12-28T06:54:40+00:00"
         },
         {
             "name": "hgabka/notification-bundle",
@@ -3837,16 +3844,16 @@
         },
         {
             "name": "hgabka/settings-bundle",
-            "version": "8.20.0",
+            "version": "8.20.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/settings-bundle.git",
-                "reference": "3059acdf587b0effa76aa59fd18e30532faba508"
+                "reference": "fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/3059acdf587b0effa76aa59fd18e30532faba508",
-                "reference": "3059acdf587b0effa76aa59fd18e30532faba508",
+                "url": "https://api.github.com/repos/hgabka/settings-bundle/zipball/fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0",
+                "reference": "fdb39bd3bbc8023d18bdb4d1cb2b0cdde13697b0",
                 "shasum": ""
             },
             "require": {
@@ -3916,7 +3923,7 @@
             ],
             "description": "Settings bundle",
             "homepage": "https://github.com/hgabka/settings-bundle",
-            "time": "2026-12-27T05:31:56+00:00"
+            "time": "2026-12-28T07:30:02+00:00"
         },
         {
             "name": "hgabka/simple-content-bundle",
