@@ -42,7 +42,7 @@ class SiteSmokeTest extends WebTestCase
             $this->maxIds[$table] = (int) $this->connection()->fetchOne(sprintf('SELECT COALESCE(MAX(%s), 0) FROM %s', $this->idColumn($table), $table));
         }
 
-        $user = (new User())->setUsername('smoke-test')->setEmail('smoke-test@example.com')->setEnabled(true);
+        $user = new User()->setUsername('smoke-test')->setEmail('smoke-test@example.com')->setEnabled(true);
         $user->setRoles(['ROLE_SUPER_ADMIN']);
         $user->setPassword('not-used');
         $this->entityManager()->persist($user);
@@ -134,7 +134,7 @@ class SiteSmokeTest extends WebTestCase
     public function testThePageEditorAndTheMediaPagesOpen(): void
     {
         $page = $this->page(new ContentPage(), 'smoke-edit', true);
-        $media = (new Media())->setCurrentLocale('hu')->setUuid(uniqid('smoke'))->setName('smoke.pdf')
+        $media = new Media()->setCurrentLocale('hu')->setUuid(uniqid('smoke'))->setName('smoke.pdf')
             ->setContentType('application/pdf')->setLocation('local')->setOriginalFilename('smoke.pdf')->setUrl('/uploads/media/smoke.pdf');
         $media->setFolder($this->mediaFolder());
         $this->entityManager()->persist($media);
@@ -159,7 +159,7 @@ class SiteSmokeTest extends WebTestCase
 
     private function mediaFolder(): Folder
     {
-        $folder = (new Folder())->setCurrentLocale('hu')->setRel('media');
+        $folder = new Folder()->setCurrentLocale('hu')->setRel('media');
         $folder->setName('smoke');
         $this->entityManager()->persist($folder);
         $this->entityManager()->flush();
