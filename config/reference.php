@@ -2232,6 +2232,17 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     api?: array{ // The headless JSON API (the routes are opt-in: Resources/config/routing_api.yaml)
  *         folders?: list<scalar|Param|null>,
  *     },
+ *     storage?: array{ // Where the files are saved. The files saved earlier stay where they are and are read from there.
+ *         default?: scalar|Param|null, // "local" or "gcs": the location of the new files // Default: "local"
+ *         image_cache?: scalar|Param|null, // "local" or "gcs": the location of the thumbnails // Default: "local"
+ *         gcs?: array{
+ *             bucket?: scalar|Param|null, // Anybody can read it // Default: null
+ *             protected_bucket?: scalar|Param|null, // Only the application can read it // Default: null
+ *             key_file?: scalar|Param|null, // JSON key of a service account; without it the default credentials are used // Default: null
+ *             public_url?: scalar|Param|null, // Address of the public bucket (CDN, own domain); https://storage.googleapis.com/<bucket> without it // Default: null
+ *             api_endpoint?: scalar|Param|null, // Only for an emulator // Default: null
+ *         },
+ *     },
  *     liip_imagine_cache_prefix?: scalar|Param|null, // Default: "uploads/cache"
  *     liip_imagine_web_root_dir?: scalar|Param|null, // Default: "%kernel.project_dir%/public"
  *     soundcloud_api_key?: scalar|Param|null, // Default: "YOUR_CLIENT_ID"
