@@ -3249,16 +3249,16 @@
         },
         {
             "name": "hgabka/logger-bundle",
-            "version": "8.12.7",
+            "version": "8.15.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/logger-bundle.git",
-                "reference": "21d2d68710738b61c152ec1f5d62c37e7b5da4ea"
+                "reference": "aaabf8e812bc9d9ebdbf6b46536e83fbefa4c905"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/21d2d68710738b61c152ec1f5d62c37e7b5da4ea",
-                "reference": "21d2d68710738b61c152ec1f5d62c37e7b5da4ea",
+                "url": "https://api.github.com/repos/hgabka/logger-bundle/zipball/aaabf8e812bc9d9ebdbf6b46536e83fbefa4c905",
+                "reference": "aaabf8e812bc9d9ebdbf6b46536e83fbefa4c905",
                 "shasum": ""
             },
             "require": {
@@ -3329,7 +3329,7 @@
             ],
             "description": "Logger bundle",
             "homepage": "https://github.com/hgabka/logger-bundle",
-            "time": "2026-12-29T10:20:40+00:00"
+            "time": "2026-12-30T07:52:55+00:00"
         },
         {
             "name": "hgabka/media-bundle",
