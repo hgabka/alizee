@@ -204,3 +204,40 @@ button.close {
     top: calc(50% - 250px);
     left: calc(50% - 200px);
 }
+
+// the primary colour of the admin: the password pages use a plain primary button
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus {
+    color: $brand-dark;
+    background: $brand-accent;
+}
+.btn-primary:hover,
+.btn-primary:focus {
+    filter: brightness(0.92);
+}
+
+// the messages of the login and password pages
+.alert {
+    margin-bottom: 1.5rem;
+    padding: 1rem 1.5rem;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+.alert-danger {
+    color: #a12622;
+    background: #fdecec;
+    border-color: #f5c2c0;
+}
+.alert-success {
+    color: #1e6b3a;
+    background: #e8f6ee;
+    border-color: #bfe3cc;
+}
+.alert-info {
+    color: #00586b;
+    background: #e6f9fd;
+    border-color: #b8ecf7;
+}

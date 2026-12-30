@@ -10,7 +10,7 @@
                 <form id="app__login__form" action="{{ path("admin_login") }}" method="post">
                     {% if error %}
                         <div class="alert alert-danger">
-                            Hibás bejelentkezési adatok
+                            {{ error.messageKey == 'Invalid credentials.' ? 'Hibás bejelentkezési adatok' : error.messageKey|trans(error.messageData, 'security') }}
                             <button type="button" class="close" aria-label="Close" data-dismiss="alert">
                                 <i class="fa fa-times"></i>
                             </button>
@@ -44,7 +44,11 @@
                     <button type="submit" id="_submit" name="_submit" class="btn btn-brand btn-block btn--raise-on-hover">
                         Bejelentkezés
                     </button>
-                </form>            </div>
+                    {% if resetting_url|default(null) %}
+                        <p class="text-center"><a href="{{ resetting_url }}">{{ 'hg_user.resetting.link'|trans }}</a></p>
+                    {% endif %}
+                </form>
+</div>
         </div>
     </div>
 {% endblock %}

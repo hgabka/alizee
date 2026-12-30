@@ -1,6 +1,7 @@
 <li>
     <a>Bejelentkezve: {{ app.user.username }}</a>
 </li>
+{{ include('@HgabkaUser/Admin/_user_menu_profile.html.twig') }}
 <li>
     <a href="{{ path('admin_logout') }}">
         <i class="fa fa-sign-out"></i>&nbsp;

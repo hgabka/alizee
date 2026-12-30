@@ -1,0 +1,19 @@
+{% extends "base_login.html.twig" %}
+
+{% block body %}
+    <div class="login-wrapper">
+        <div class="login-box">
+            <div class="login-logo">
+                <img src="{{ asset('build/images/logo/alizee-logo-light.png') }}" alt="Alizee">
+            </div>
+            <div class="login__form">
+                {% for label, flashes in app.session.flashbag.all %}
+                    {% for flash in flashes %}
+                        <div class="alert alert-{{ label }}">{{ flash }}</div>
+                    {% endfor %}
+                {% endfor %}
+                {% block hg_user_content %}{% endblock %}
+            </div>
+        </div>
+    </div>
+{% endblock %}

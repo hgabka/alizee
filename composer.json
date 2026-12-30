@@ -24,12 +24,13 @@
         "hgabka/logger-bundle": "^8.0",
         "hgabka/media-bundle": "^8.0",
         "hgabka/menu-bundle": "^8.0",
+        "hgabka/node-bundle": "^8.27",
         "hgabka/notification-bundle": "^8.1",
-        "hgabka/node-bundle": "^8.23.1",
         "hgabka/seo-bundle": "^8.11.0",
         "hgabka/settings-bundle": "^8.0",
         "hgabka/simple-content-bundle": "^8.0",
-        "hgabka/utils-bundle": "^8.0",
+        "hgabka/user-bundle": "^8.3",
+        "hgabka/utils-bundle": "^8.23",
         "liip/imagine-bundle": "^2.7",
         "pagerfanta/doctrine-dbal-adapter": "^4.0",
         "pagerfanta/twig": "^4.0",
@@ -164,6 +165,11 @@
         {
             "type": "vcs",
             "url": "https://github.com/hgabka/security-acl.git",
+            "no-api": true
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/hgabka/user-bundle.git",
             "no-api": true
         }
     ],
