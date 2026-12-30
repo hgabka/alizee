@@ -2255,6 +2255,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         enabled?: bool|Param, // false: the project has a user admin of its own // Default: true
  *         class?: scalar|Param|null, // A child of the admin of the bundle // Default: "Hgabka\\UserBundle\\Admin\\UserAdmin"
  *         group?: scalar|Param|null, // The group of the sidebar menu // Default: "hg_user.admin.group"
+ *         hide_super_admins?: bool|Param, // Only super admins see the super admins in the list // Default: true
  *         role_assignment?: array<list<scalar|Param|null>>,
  *         assignable_roles?: list<scalar|Param|null>,
  *     },
