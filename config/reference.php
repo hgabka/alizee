@@ -91,7 +91,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     constructor?: string,
  *     from_callable?: CallbackType,
  * }
- * @psalm-type AliasType = string|array{
+ * @psalm-type AliasType = string|ReferenceConfigurator|array{
  *     alias: string,
  *     public?: bool,
  *     deprecated?: DeprecationType,
@@ -243,7 +243,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     },
  *     providers?: array<array{ // Default: []
  *         dsn?: scalar|Param|null,
- *         domains?: array<scalar|Param|null>,
+ *         domains?: list<scalar|Param|null>,
  *         locales?: list<scalar|Param|null>,
  *     }>,
  *     globals?: array<Param|int|string|array{ // Default: []
@@ -327,6 +327,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         middleware?: Param|string|list<Param|string|array{ // Default: []
  *             id?: scalar|Param|null, // Resolved at compile time
  *             arguments?: list<mixed>,
+ *             ...<string, mixed>
  *         }>,
  *         messages?: Param|string|list<scalar|Param|null>,
  *         unwrap_exceptions?: bool|Param, // Whether the application gets the exception of the failing handler instead of a HandlerFailedException when it dispatches a message. // Resolved at compile time // Default: false
@@ -348,6 +349,30 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  * @psalm-type PropertyInfoConfig = bool|array{ // Property info configuration
  *     enabled?: bool|Param, // Resolved at compile time // Default: true
  *     with_constructor_extractor?: bool|Param, // Registers the constructor extractor. // Resolved at compile time // Default: true
+ * }
+ * @psalm-type RateLimiterConfig = bool|array{
+ *     enabled?: bool|Param, // Resolved at compile time // Default: true
+ *     builder?: array{ // Configuration for the RateLimiterBuilder service.
+ *         lock_factory?: scalar|Param|null, // The service ID of the lock factory to use with the RateLimiterBuilder. // Resolved at compile time // Default: "auto"
+ *         cache_pool?: scalar|Param|null, // The cache pool to use with RateLimiterBuilder. // Resolved at compile time // Default: "cache.rate_limiter"
+ *         storage_service?: scalar|Param|null, // The service ID of a custom storage implementation, this precedes any configured "cache_pool". // Resolved at compile time // Default: null
+ *     },
+ *     limiters?: array<array{ // Default: []
+ *         lock_factory?: scalar|Param|null, // The service ID of the lock factory used by this limiter (or null to disable locking). // Resolved at compile time // Default: "auto"
+ *         cache_pool?: scalar|Param|null, // The cache pool to use for storing the current limiter state. // Resolved at compile time // Default: "cache.rate_limiter"
+ *         storage_service?: scalar|Param|null, // The service ID of a custom storage implementation, this precedes any configured "cache_pool". // Resolved at compile time // Default: null
+ *         policy?: "fixed_window"|"token_bucket"|"sliding_window"|"compound"|"no_limit"|Param, // The algorithm to be used by this limiter. // Resolved at compile time
+ *         limiters?: Param|string|array<array{ // Default: []
+ *             key?: scalar|Param|null, // The key to pass to this limiter, instead of the one passed to the compound limiter's create() method. // Default: null
+ *         }>,
+ *         limit?: int|Param, // The maximum allowed hits in a fixed interval or burst.
+ *         interval?: scalar|Param|null, // Configures the fixed interval if "policy" is set to "fixed_window" or "sliding_window". The value must be a number followed by "second", "minute", "hour", "day", "week" or "month" (or their plural equivalent).
+ *         rate?: array{ // Configures the fill rate if "policy" is set to "token_bucket".
+ *             interval?: scalar|Param|null, // Configures the rate interval. The value must be a number followed by "second", "minute", "hour", "day", "week" or "month" (or their plural equivalent).
+ *             amount?: int|Param, // Amount of tokens to add each interval. // Default: 1
+ *         },
+ *         anchor_at?: scalar|Param|null, // Aligns the "fixed_window" policy to a calendar (e.g. "2024-01-05 00:00:00 UTC" combined with `interval: 1 month` resets the counter on the 5th of each month). UTC if not specified. // Default: null
+ *     }>,
  * }
  * @psalm-type HttpClientConfig = bool|array{
  *     enabled?: bool|Param, // Resolved at compile time // Default: true
@@ -631,7 +656,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     http_client?: HttpClientConfig,
  *     mailer?: MailerConfig,
  *     notifier?: NotifierConfig,
- *     rate_limiter?: mixed,
+ *     rate_limiter?: RateLimiterConfig,
  *     uid?: mixed,
  *     html_sanitizer?: mixed,
  *     webhook?: mixed,
@@ -725,8 +750,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  * @psalm-type MonologConfig = array{
  *     use_microseconds?: scalar|Param|null, // Default: true
  *     timezone?: string|Param|null, // The timezone used for the timestamp of every log record (e.g. "UTC" or "Europe/Paris"). Defaults to the PHP default timezone. // Default: null
- *     channels?: list<scalar|Param|null>,
- *     handlers?: array<array{ // Default: []
+ *     channels?: false|list<scalar|Param|null>,
+ *     handlers?: false|array<false|array{ // Default: []
  *         type?: scalar|Param|null,
  *         id?: scalar|Param|null,
  *         enabled?: bool|Param, // Default: true
@@ -756,11 +781,11 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         activation_strategy?: scalar|Param|null, // Default: null
  *         stop_buffering?: bool|Param, // Default: true
  *         passthru_level?: scalar|Param|null, // Default: null
- *         excluded_http_codes?: list<array{ // Default: []
+ *         excluded_http_codes?: false|list<array{ // Default: []
  *             code?: scalar|Param|null,
  *             urls?: list<scalar|Param|null>,
  *         }>,
- *         accepted_levels?: list<scalar|Param|null>,
+ *         accepted_levels?: false|list<scalar|Param|null>,
  *         min_level?: scalar|Param|null, // Default: "DEBUG"
  *         max_level?: scalar|Param|null, // Default: "EMERGENCY"
  *         buffer_size?: scalar|Param|null, // Default: 0
@@ -776,7 +801,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         include_extra?: scalar|Param|null, // Default: false
  *         icon_emoji?: scalar|Param|null, // Default: null
  *         webhook_url?: scalar|Param|null,
- *         exclude_fields?: list<scalar|Param|null>,
+ *         exclude_fields?: false|list<scalar|Param|null>,
  *         token?: scalar|Param|null,
  *         region?: scalar|Param|null,
  *         source?: scalar|Param|null,
@@ -786,8 +811,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         host?: scalar|Param|null, // Default: null
  *         port?: scalar|Param|null, // Default: 514
  *         rfc?: scalar|Param|null, // Default: 1
- *         config?: list<scalar|Param|null>,
- *         members?: list<scalar|Param|null>,
+ *         config?: false|list<scalar|Param|null>,
+ *         members?: false|list<scalar|Param|null>,
  *         connection_string?: scalar|Param|null,
  *         timeout?: scalar|Param|null,
  *         time?: scalar|Param|null, // Default: 60
@@ -808,14 +833,14 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         console_formatter_options?: mixed, // Default: []
  *         formatter?: scalar|Param|null,
  *         nested?: bool|Param, // Default: false
- *         publisher?: Param|string|array{
+ *         publisher?: false|Param|string|array{
  *             id?: scalar|Param|null,
  *             hostname?: scalar|Param|null,
  *             port?: scalar|Param|null, // Default: 12201
  *             chunk_size?: scalar|Param|null, // Default: 1420
  *             encoder?: "json"|"compressed_json"|Param,
  *         },
- *         mongodb?: Param|string|array{
+ *         mongodb?: false|Param|string|array{
  *             id?: scalar|Param|null, // ID of a MongoDB\Client service
  *             uri?: scalar|Param|null,
  *             username?: scalar|Param|null,
@@ -823,7 +848,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             database?: scalar|Param|null, // Default: "monolog"
  *             collection?: scalar|Param|null, // Default: "logs"
  *         },
- *         elasticsearch?: Param|string|array{
+ *         elasticsearch?: false|Param|string|array{
  *             id?: scalar|Param|null,
  *             hosts?: list<scalar|Param|null>,
  *             host?: scalar|Param|null,
@@ -835,7 +860,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         index?: scalar|Param|null, // Default: "monolog"
  *         document_type?: scalar|Param|null, // Default: "logs"
  *         ignore_error?: scalar|Param|null, // Default: false
- *         redis?: Param|string|array{
+ *         redis?: false|Param|string|array{
  *             id?: scalar|Param|null,
  *             host?: scalar|Param|null,
  *             password?: scalar|Param|null, // Default: null
@@ -843,7 +868,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             database?: scalar|Param|null, // Default: 0
  *             key_name?: scalar|Param|null, // Default: "monolog_redis"
  *         },
- *         predis?: Param|string|array{ // Deprecated: The "predis" option is deprecated and ignored, use the "redis" option to configure the Predis client.
+ *         predis?: false|Param|string|array{ // Deprecated: The "predis" option is deprecated and ignored, use the "redis" option to configure the Predis client.
  *             id?: scalar|Param|null,
  *             host?: scalar|Param|null,
  *         },
@@ -851,10 +876,10 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         to_email?: Param|string|list<scalar|Param|null>,
  *         subject?: scalar|Param|null,
  *         content_type?: scalar|Param|null, // Default: null
- *         headers?: list<scalar|Param|null>,
- *         parameters?: list<scalar|Param|null>,
+ *         headers?: false|list<scalar|Param|null>,
+ *         parameters?: false|list<scalar|Param|null>,
  *         mailer?: scalar|Param|null, // Default: null
- *         email_prototype?: Param|string|array{
+ *         email_prototype?: false|Param|string|array{
  *             id?: scalar|Param|null,
  *             method?: scalar|Param|null, // Default: null
  *         },
@@ -865,7 +890,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             VERBOSITY_VERY_VERBOSE?: scalar|Param|null, // Default: "INFO"
  *             VERBOSITY_DEBUG?: scalar|Param|null, // Default: "DEBUG"
  *         },
- *         channels?: Param|string|array{
+ *         channels?: false|Param|string|array{
  *             type?: scalar|Param|null,
  *             elements?: list<scalar|Param|null>,
  *             ...<string, mixed>
@@ -1293,7 +1318,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         allow_if_all_abstain?: bool|Param, // Resolved at compile time // Default: false
  *         allow_if_equal_granted_denied?: bool|Param, // Resolved at compile time // Default: true
  *     },
- *     password_hashers?: array<Param|string|array{ // Default: []
+ *     password_hashers?: array<false|Param|string|array{ // Default: []
  *         algorithm?: scalar|Param|null, // Resolved at compile time
  *         migrate_from?: Param|string|list<scalar|Param|null>,
  *         hash_algorithm?: scalar|Param|null, // Name of hashing algorithm for PBKDF2 (i.e. sha256, sha512, etc..) See hash_algos() for a list of supported algorithms. // Default: "sha512"
@@ -1311,18 +1336,18 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         chain?: array{
  *             providers?: Param|string|list<scalar|Param|null>,
  *         },
- *         entity?: array{
+ *         entity?: false|array{
  *             class?: scalar|Param|null, // The full entity class name of your user class.
  *             property?: scalar|Param|null, // Default: null
  *             manager_name?: scalar|Param|null, // Default: null
  *         },
- *         memory?: array{
+ *         memory?: false|array{
  *             users?: array<array{ // Default: []
  *                 password?: scalar|Param|null, // Default: null
  *                 roles?: Param|string|list<scalar|Param|null>,
  *             }>,
  *         },
- *         ldap?: array{
+ *         ldap?: false|array{
  *             service?: scalar|Param|null, // Resolved at compile time
  *             base_dn?: scalar|Param|null,
  *             search_dn?: scalar|Param|null, // Default: null
@@ -1334,13 +1359,13 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             filter?: scalar|Param|null, // Default: "({uid_key}={user_identifier})"
  *             password_attribute?: scalar|Param|null, // Default: null
  *         },
- *         oidc?: array{
+ *         oidc?: false|array{
  *             enabled?: bool|Param, // Internal marker; the OIDC provider has no configuration options. // Default: true
  *             ...<string, mixed>
  *         },
  *     }>,
  *     firewalls?: array<array{ // Default: []
- *         pattern?: scalar|Param|null, // Resolved at compile time
+ *         pattern?: array|scalar|Param|null, // Resolved at compile time
  *         host?: scalar|Param|null,
  *         methods?: Param|string|list<scalar|Param|null>,
  *         security?: bool|Param, // Resolved at compile time // Default: true
@@ -1356,7 +1381,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         stateless?: bool|Param, // Resolved at compile time // Default: false
  *         lazy?: bool|Param, // Resolved at compile time // Default: false
  *         context?: scalar|Param|null, // Resolved at compile time
- *         logout?: array{
+ *         logout?: false|array{
  *             enable_csrf?: bool|Param|null, // Resolved at compile time // Default: null
  *             csrf_token_id?: scalar|Param|null, // Default: "logout"
  *             csrf_parameter?: scalar|Param|null, // Default: "_csrf_token"
@@ -1373,7 +1398,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *                 partitioned?: scalar|Param|null, // Default: false
  *             }>,
  *         },
- *         switch_user?: array{
+ *         switch_user?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             parameter?: scalar|Param|null, // Default: "_switch_user"
  *             role?: scalar|Param|null, // Default: "ROLE_ALLOWED_TO_SWITCH"
@@ -1385,8 +1410,8 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             csrf_token_manager?: scalar|Param|null, // Resolved at compile time
  *         },
  *         required_badges?: list<scalar|Param|null>,
- *         custom_authenticators?: list<scalar|Param|null>,
- *         login_throttling?: array{
+ *         custom_authenticators?: false|list<scalar|Param|null>,
+ *         login_throttling?: false|array{
  *             limiter?: scalar|Param|null, // A service id implementing "Symfony\Component\HttpFoundation\RateLimiter\RequestRateLimiterInterface". // Resolved at compile time
  *             max_attempts?: int|Param, // Resolved at compile time // Default: 5
  *             interval?: scalar|Param|null, // Default: "1 minute"
@@ -1394,17 +1419,17 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             cache_pool?: string|Param, // The cache pool to use for storing the limiter state // Resolved at compile time // Default: "cache.rate_limiter"
  *             storage_service?: string|Param|null, // The service ID of a custom storage implementation, this precedes any configured "cache_pool" // Resolved at compile time // Default: null
  *         },
- *         x509?: array{
+ *         x509?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             user?: scalar|Param|null, // Default: "SSL_CLIENT_S_DN_Email"
  *             credentials?: scalar|Param|null, // Default: "SSL_CLIENT_S_DN"
  *             user_identifier?: scalar|Param|null, // Default: "emailAddress"
  *         },
- *         remote_user?: array{
+ *         remote_user?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             user?: scalar|Param|null, // Default: "REMOTE_USER"
  *         },
- *         login_link?: array{
+ *         login_link?: false|array{
  *             check_route?: scalar|Param|null, // Route that will validate the login link - e.g. "app_login_link_verify".
  *             check_post_only?: scalar|Param|null, // If true, only HTTP POST requests to "check_route" will be handled by the authenticator. // Default: false
  *             signature_properties?: list<scalar|Param|null>,
@@ -1424,7 +1449,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             failure_forward?: bool|Param, // Default: false
  *             failure_path_parameter?: scalar|Param|null, // Default: "_failure_path"
  *         },
- *         oidc_login?: array{
+ *         oidc_login?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..oidc_login.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1502,7 +1527,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *                 lifetime?: int|Param, // How long an ended provider session is remembered, in seconds; at least how long a session can stay idle. // Default: 86400
  *             },
  *         },
- *         form_login?: array{
+ *         form_login?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..form_login.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1525,7 +1550,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             failure_forward?: bool|Param, // Default: false
  *             failure_path_parameter?: scalar|Param|null, // Default: "_failure_path"
  *         },
- *         form_login_ldap?: array{
+ *         form_login_ldap?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..form_login_ldap.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1554,7 +1579,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             search_password?: scalar|Param|null, // Default: ""
  *             ldap_users_only?: bool|Param, // Only bind users of class "Symfony\Component\Ldap\Security\LdapUser" against the LDAP server, and leave any other user to the regular password checker. // Resolved at compile time // Default: false
  *         },
- *         json_login?: array{
+ *         json_login?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..json_login.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1565,7 +1590,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             username_path?: scalar|Param|null, // Default: "username"
  *             password_path?: scalar|Param|null, // Default: "password"
  *         },
- *         json_login_ldap?: array{
+ *         json_login_ldap?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..json_login_ldap.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1582,7 +1607,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             search_password?: scalar|Param|null, // Default: ""
  *             ldap_users_only?: bool|Param, // Only bind users of class "Symfony\Component\Ldap\Security\LdapUser" against the LDAP server, and leave any other user to the regular password checker. // Resolved at compile time // Default: false
  *         },
- *         access_token?: array{
+ *         access_token?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             remember_me?: bool|Param, // Deprecated: Setting the "security.firewalls..access_token.remember_me.remember_me" configuration option has no effect and is deprecated. It will be removed in Symfony 9.0. // Default: true
  *             success_handler?: scalar|Param|null, // Resolved at compile time
@@ -1672,11 +1697,11 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *                 allowed_time_drift?: int|Param, // Allowed time drift in seconds for the "iat" of a proof, both ways. // Default: 5
  *             },
  *         },
- *         http_basic?: array{
+ *         http_basic?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             realm?: scalar|Param|null, // Default: "Secured Area"
  *         },
- *         http_basic_ldap?: array{
+ *         http_basic_ldap?: false|array{
  *             provider?: scalar|Param|null, // Resolved at compile time
  *             realm?: scalar|Param|null, // Default: "Secured Area"
  *             service?: scalar|Param|null, // Resolved at compile time // Default: "ldap"
@@ -1686,7 +1711,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             search_password?: scalar|Param|null, // Default: ""
  *             ldap_users_only?: bool|Param, // Only bind users of class "Symfony\Component\Ldap\Security\LdapUser" against the LDAP server, and leave any other user to the regular password checker. // Resolved at compile time // Default: false
  *         },
- *         remember_me?: array{
+ *         remember_me?: false|array{
  *             secret?: Param|string|list<scalar|Param|null>,
  *             service?: scalar|Param|null, // Resolved at compile time
  *             user_providers?: Param|string|list<scalar|Param|null>,
@@ -1873,7 +1898,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     providers?: array{
  *         builder_alias?: bool|Param, // Default: true
  *     },
- *     twig?: array{
+ *     twig?: false|array{
  *         template?: scalar|Param|null, // Default: "@KnpMenu/menu.html.twig"
  *     },
  *     route_voter?: bool|Param, // Default: true
@@ -2214,9 +2239,51 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         disk_warning_percent?: int|Param, // Default: 10
  *         role?: scalar|Param|null, // Who sees the page and its menu item (not the health endpoint) // Default: "ROLE_SUPER_ADMIN"
  *     },
- *     backend_user_class?: scalar|Param|null, // Default: "Hgabka\\UtilsBundle\\Model\\AbstractUser"
+ *     backend_user_class?: scalar|Param|null, // Default: "App\\Entity\\User"
  *     public_access_role?: scalar|Param|null, // Default: "PUBLIC_ACCESS"
  *     admin_firewall_name?: scalar|Param|null, // Default: "admin"
+ * }
+ * @psalm-type HgabkaUserConfig = array{
+ *     user_class?: scalar|Param|null, // The user entity of the application, a child of Hgabka\UserBundle\Entity\AbstractUser // Default: "App\\Entity\\User"
+ *     admin?: array{ // Where the users of this bundle log in
+ *         firewall?: scalar|Param|null, // Default: "admin"
+ *         login_route?: scalar|Param|null, // Default: "admin_login"
+ *         logout_route?: scalar|Param|null, // Default: "admin_logout"
+ *         home_route?: scalar|Param|null, // Default: "sonata_admin_dashboard"
+ *     },
+ *     user_admin?: array{ // The user admin in Sonata
+ *         enabled?: bool|Param, // false: the project has a user admin of its own // Default: true
+ *         class?: scalar|Param|null, // A child of the admin of the bundle // Default: "Hgabka\\UserBundle\\Admin\\UserAdmin"
+ *         group?: scalar|Param|null, // The group of the sidebar menu // Default: "hg_user.admin.group"
+ *         role_assignment?: array<list<scalar|Param|null>>,
+ *         assignable_roles?: list<scalar|Param|null>,
+ *     },
+ *     password?: array{
+ *         min_length?: int|Param, // Default: 12
+ *         require_lowercase?: bool|Param, // Default: false
+ *         require_uppercase?: bool|Param, // Default: false
+ *         require_digit?: bool|Param, // Default: false
+ *         require_special?: bool|Param, // Default: false
+ *         special_characters?: scalar|Param|null, // The accepted special characters; empty: anything but letters, digits and spaces. Write "%" as "%%" // Default: null
+ *     },
+ *     login_lock?: array{ // Locks an account after wrong passwords; for users with LoginLockUserInterface
+ *         max_attempts?: int|Param, // 0: no lock // Default: 5
+ *         lock_minutes?: int|Param, // Default: 15
+ *         classes?: array<array{ // Default: []
+ *             max_attempts?: int|Param|null, // Default: null
+ *             lock_minutes?: int|Param|null, // Default: null
+ *         }>,
+ *     },
+ *     temporary_password?: array{
+ *         lifetime_days?: int|Param, // 0: does not expire // Default: 7
+ *     },
+ *     reset?: array{
+ *         enabled?: bool|Param, // Default: true
+ *         lifetime_minutes?: int|Param, // Default: 60
+ *         base_url?: scalar|Param|null, // Scheme and host of the links in the e-mails // Default: "%env(default::DEFAULT_URI)%"
+ *         sender?: scalar|Param|null, // Only without hgabka/email-bundle // Default: null
+ *         requests_per_hour?: int|Param, // From one IP address // Default: 10
+ *     },
  * }
  * @psalm-type BabdevPagerfantaConfig = array{
  *     default_view?: scalar|Param|null, // Default: "default"
@@ -2504,6 +2571,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         timeout?: int|Param|null, // Default: null
  *         enabled?: bool|Param|null, // Default: null
  *         description?: scalar|Param|null, // Default: null
+ *         title?: scalar|Param|null, // a short name for people, shown instead of the command (a translation key of "messages", or a text) // Default: null
  *         manual?: bool|Param|null, // false: the job may not be run by hand ("run now", hgabka:cron:run --job without --force) // Default: null
  *         ...<string, mixed>
  *     }>,
@@ -2556,6 +2624,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     type_info?: TypeInfoConfig,
  *     property_access?: PropertyAccessConfig,
  *     property_info?: PropertyInfoConfig,
+ *     rate_limiter?: RateLimiterConfig,
  *     http_client?: HttpClientConfig,
  *     mailer?: MailerConfig,
  *     notifier?: NotifierConfig,
@@ -2578,6 +2647,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     liip_imagine?: LiipImagineConfig,
  *     hgabka_doctrine_translatable?: HgabkaDoctrineTranslatableConfig,
  *     hgabka_utils?: HgabkaUtilsConfig,
+ *     hgabka_user?: HgabkaUserConfig,
  *     babdev_pagerfanta?: BabdevPagerfantaConfig,
  *     hgabka_media?: HgabkaMediaConfig,
  *     a2lix_auto_form?: A2lixAutoFormConfig,
@@ -2611,6 +2681,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         type_info?: TypeInfoConfig,
  *         property_access?: PropertyAccessConfig,
  *         property_info?: PropertyInfoConfig,
+ *         rate_limiter?: RateLimiterConfig,
  *         http_client?: HttpClientConfig,
  *         mailer?: MailerConfig,
  *         notifier?: NotifierConfig,
@@ -2636,6 +2707,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         liip_imagine?: LiipImagineConfig,
  *         hgabka_doctrine_translatable?: HgabkaDoctrineTranslatableConfig,
  *         hgabka_utils?: HgabkaUtilsConfig,
+ *         hgabka_user?: HgabkaUserConfig,
  *         babdev_pagerfanta?: BabdevPagerfantaConfig,
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,
@@ -2670,6 +2742,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         type_info?: TypeInfoConfig,
  *         property_access?: PropertyAccessConfig,
  *         property_info?: PropertyInfoConfig,
+ *         rate_limiter?: RateLimiterConfig,
  *         http_client?: HttpClientConfig,
  *         mailer?: MailerConfig,
  *         notifier?: NotifierConfig,
@@ -2692,6 +2765,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         liip_imagine?: LiipImagineConfig,
  *         hgabka_doctrine_translatable?: HgabkaDoctrineTranslatableConfig,
  *         hgabka_utils?: HgabkaUtilsConfig,
+ *         hgabka_user?: HgabkaUserConfig,
  *         babdev_pagerfanta?: BabdevPagerfantaConfig,
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,
@@ -2726,6 +2800,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         type_info?: TypeInfoConfig,
  *         property_access?: PropertyAccessConfig,
  *         property_info?: PropertyInfoConfig,
+ *         rate_limiter?: RateLimiterConfig,
  *         http_client?: HttpClientConfig,
  *         mailer?: MailerConfig,
  *         notifier?: NotifierConfig,
@@ -2749,6 +2824,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         liip_imagine?: LiipImagineConfig,
  *         hgabka_doctrine_translatable?: HgabkaDoctrineTranslatableConfig,
  *         hgabka_utils?: HgabkaUtilsConfig,
+ *         hgabka_user?: HgabkaUserConfig,
  *         babdev_pagerfanta?: BabdevPagerfantaConfig,
  *         hgabka_media?: HgabkaMediaConfig,
  *         a2lix_auto_form?: A2lixAutoFormConfig,

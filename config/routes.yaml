@@ -39,3 +39,12 @@ hgabka_seo_sitemap:
 Hgabka_notification:
     resource: '@HgabkaNotificationBundle/config/routes.php'
     prefix: /admin
+
+hgabka_user_password_change:
+    resource: '@HgabkaUserBundle/config/routes/password_change.php'
+
+hgabka_user_resetting:
+    resource: '@HgabkaUserBundle/config/routes/resetting.php'
+
+hgabka_user_profile:
+    resource: '@HgabkaUserBundle/config/routes/profile.php'

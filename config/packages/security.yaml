@@ -82,7 +82,7 @@ security:
                 target:         sonata_admin_dashboard
                 invalidate_session: false
             provider: app_user_provider
-            user_checker: Hgabka\UtilsBundle\Security\UserChecker
+            user_checker: Hgabka\UserBundle\Security\UserChecker
             lazy:    true
         main:
             lazy: true

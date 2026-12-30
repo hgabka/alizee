@@ -11,8 +11,8 @@ use Hgabka\NodeBundle\Entity\Node;
 use Hgabka\NodeBundle\Helper\Services\PageCreatorService;
 use Hgabka\PagePartBundle\Entity\TextPagePart;
 use Hgabka\PagePartBundle\Helper\Services\PagePartCreatorService;
+use Hgabka\UserBundle\Model\UserManager;
 use Hgabka\UtilsBundle\Entity\Role;
-use Hgabka\UtilsBundle\Model\UserManager;
 
 /**
  * DefaultSiteFixtures.

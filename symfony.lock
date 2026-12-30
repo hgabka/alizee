@@ -134,6 +134,9 @@
     "hgabka/simple-content-bundle": {
         "version": "7.0.1"
     },
+    "hgabka/user-bundle": {
+        "version": "8.3.0"
+    },
     "hgabka/utils-bundle": {
         "version": "7.0.15"
     },

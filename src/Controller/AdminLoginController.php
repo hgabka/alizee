@@ -3,8 +3,8 @@
 namespace App\Controller;
 
 use App\Entity\User;
-use Hgabka\UtilsBundle\Controller\AbstractLoginController;
-use Hgabka\UtilsBundle\Form\AdminLoginForm;
+use Hgabka\UserBundle\Controller\AbstractLoginController;
+use Hgabka\UserBundle\Form\AdminLoginForm;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Security\Core\User\UserInterface;
@@ -26,6 +26,7 @@ final class AdminLoginController extends AbstractLoginController
             'last_username' => $this->authenticationUtils->getLastUsername(),
             'form' => $form->createView(),
             'error' => $this->authenticationUtils->getLastAuthenticationError(),
+            'resetting_url' => $this->resettingUrl(),
         ]);
     }
 

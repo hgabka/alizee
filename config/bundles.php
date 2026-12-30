@@ -24,6 +24,7 @@ return [
     Liip\ImagineBundle\LiipImagineBundle::class => ['all' => true],
     Hgabka\Doctrine\TranslatableBundle\HgabkaDoctrineTranslatableBundle::class => ['all' => true],
     Hgabka\UtilsBundle\HgabkaUtilsBundle::class => ['all' => true],
+    Hgabka\UserBundle\HgabkaUserBundle::class => ['all' => true],
     BabDev\PagerfantaBundle\BabDevPagerfantaBundle::class => ['all' => true],
     Hgabka\MediaBundle\HgabkaMediaBundle::class => ['all' => true],
     A2lix\AutoFormBundle\A2lixAutoFormBundle::class => ['all' => true],

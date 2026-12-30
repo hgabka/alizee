@@ -1,0 +1,11 @@
+hgabka_user:
+    user_class: App\Entity\User
+    password:
+        min_length: 8
+    reset:
+        base_url: '%router.request_context.scheme%://%router.request_context.host%'
+
+when@dev:
+    hgabka_user:
+        reset:
+            base_url: 'https://alizee.ddev.site'
