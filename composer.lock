@@ -4010,16 +4010,16 @@
         },
         {
             "name": "hgabka/user-bundle",
-            "version": "8.3.2",
+            "version": "8.3.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/user-bundle.git",
-                "reference": "cede3a044b468b5361c696941f53f3b4d306560d"
+                "reference": "646e0d7ce0bac0c4039587d9b2ed2bc8c6f8233d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/user-bundle/zipball/cede3a044b468b5361c696941f53f3b4d306560d",
-                "reference": "cede3a044b468b5361c696941f53f3b4d306560d",
+                "url": "https://api.github.com/repos/hgabka/user-bundle/zipball/646e0d7ce0bac0c4039587d9b2ed2bc8c6f8233d",
+                "reference": "646e0d7ce0bac0c4039587d9b2ed2bc8c6f8233d",
                 "shasum": ""
             },
             "require": {
@@ -4107,7 +4107,7 @@
                 "symfony",
                 "user"
             ],
-            "time": "2026-12-30T12:41:18+00:00"
+            "time": "2026-12-30T13:10:25+00:00"
         },
         {
             "name": "hgabka/utils-bundle",
