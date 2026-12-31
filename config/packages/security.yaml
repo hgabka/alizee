@@ -103,6 +103,8 @@ security:
     # Easy way to control access for large sections of your site
     # Note: Only the *first* access control that matches will be used
     access_control:
+        # by route: with and without the language in front of the address
+        - { route: admin_login, role: PUBLIC_ACCESS }
         - { path: ^/admin/bejelentkezes$, role: PUBLIC_ACCESS }
         - { path: ^/([^/]*)/admin/login$, role: PUBLIC_ACCESS }
         - { path: ^/bejelentkezes$, role: PUBLIC_ACCESS }
