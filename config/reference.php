@@ -2251,6 +2251,20 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *         logout_route?: scalar|Param|null, // Default: "admin_logout"
  *         home_route?: scalar|Param|null, // Default: "sonata_admin_dashboard"
  *     },
+ *     two_factor?: array{ // Second factor with an authenticator app; needs scheb/2fa-bundle. The keys here are those of the admin
+ *         enabled?: bool|Param, // Default: false
+ *         required?: bool|Param, // true: without it nothing is reachable after the login // Default: false
+ *         issuer?: scalar|Param|null, // The name shown in the app; empty: the host name // Default: null
+ *         backup_codes?: int|Param, // Default: 10
+ *         frontend?: array{ // The same for the users of the site, set apart from the admin
+ *             enabled?: bool|Param, // Default: false
+ *             required?: bool|Param, // Default: false
+ *             firewall?: scalar|Param|null, // Default: "main"
+ *             issuer?: scalar|Param|null, // Empty: that of the admin // Default: null
+ *             setup_route?: scalar|Param|null, // Default: "hg_user_frontend_two_factor"
+ *             home_route?: scalar|Param|null, // Empty: the root of the site // Default: null
+ *         },
+ *     },
  *     user_admin?: array{ // The user admin in Sonata
  *         enabled?: bool|Param, // false: the project has a user admin of its own // Default: true
  *         class?: scalar|Param|null, // A child of the admin of the bundle // Default: "Hgabka\\UserBundle\\Admin\\UserAdmin"
