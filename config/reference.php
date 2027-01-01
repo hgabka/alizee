@@ -2325,6 +2325,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *             api_endpoint?: scalar|Param|null, // Only for an emulator // Default: null
  *         },
  *     },
+ *     deleted_media_retention_days?: int|Param, // The files of the deleted media are removed after this many days; 0 never removes them // Default: 30
  *     strip_metadata?: bool|Param, // Removes the XMP, Photoshop, EXIF and comment data of the uploaded JPEG and PNG files without re-encoding them // Default: false
  *     liip_imagine_cache_prefix?: scalar|Param|null, // Default: "uploads/cache"
  *     liip_imagine_web_root_dir?: scalar|Param|null, // Default: "%kernel.project_dir%/public"

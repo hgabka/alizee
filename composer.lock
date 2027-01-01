@@ -3333,21 +3333,21 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.20.0",
+            "version": "8.21.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "99a89f02b82286694f7325f15837c761100cc541"
+                "reference": "3da2701be4b523e8ac04051709c90cb76f0f5725"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/99a89f02b82286694f7325f15837c761100cc541",
-                "reference": "99a89f02b82286694f7325f15837c761100cc541",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/3da2701be4b523e8ac04051709c90cb76f0f5725",
+                "reference": "3da2701be4b523e8ac04051709c90cb76f0f5725",
                 "shasum": ""
             },
             "require": {
                 "doctrine/orm": "^3.7",
-                "hgabka/utils-bundle": "^8.12.0",
+                "hgabka/utils-bundle": "^8.23",
                 "knplabs/gaufrette": "^0.10",
                 "liip/imagine-bundle": "^2.1",
                 "php": "^8.4",
@@ -3413,7 +3413,7 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2026-12-29T09:54:49+00:00"
+            "time": "2027-01-01T08:32:04+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
@@ -4213,16 +4213,16 @@
         },
         {
             "name": "imagine/imagine",
-            "version": "1.6.1",
+            "version": "1.6.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-imagine/Imagine.git",
-                "reference": "0c5bf178de5800a3881f8c32c8bccfe199fd984f"
+                "reference": "01fdd2aff2829ee0f0f26c69a70b7c780e8b2d57"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-imagine/Imagine/zipball/0c5bf178de5800a3881f8c32c8bccfe199fd984f",
-                "reference": "0c5bf178de5800a3881f8c32c8bccfe199fd984f",
+                "url": "https://api.github.com/repos/php-imagine/Imagine/zipball/01fdd2aff2829ee0f0f26c69a70b7c780e8b2d57",
+                "reference": "01fdd2aff2829ee0f0f26c69a70b7c780e8b2d57",
                 "shasum": ""
             },
             "require": {
@@ -4269,10 +4269,10 @@
             ],
             "support": {
                 "issues": "https://github.com/php-imagine/Imagine/issues",
-                "source": "https://github.com/php-imagine/Imagine/tree/1.6.1"
+                "source": "https://github.com/php-imagine/Imagine/tree/1.6.2"
             },
-            "time": "2026-12-15T23:24:01+00:00",
-            "published-time": "2026-12-15T23:28:07+00:00"
+            "time": "2026-12-28T13:00:01+00:00",
+            "published-time": "2026-12-31T18:40:20+00:00"
         },
         {
             "name": "jms/metadata",
