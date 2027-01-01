@@ -2425,6 +2425,7 @@ use Symfony\Component\Config\Loader\ParamConfigurator as Param;
  *     auto_redirect?: bool|Param, // A changed URL of a public page leaves a permanent redirect behind (needs hgabka/settings-bundle ^8.13) // Default: true
  *     link_check_ignored_entities?: list<scalar|Param|null>,
  *     audit_log?: bool|Param, // What is done with the pages is written into the action log (needs hgabka/logger-bundle ^8.12) // Default: false
+ *     trash_purge_role?: scalar|Param|null, // Who may delete the pages of the trash for good // Default: "ROLE_SUPER_ADMIN"
  *     show_add_homepage?: bool|Param, // Default: true
  *     show_duplicate_with_children?: bool|Param, // Default: false
  *     improved_url_chooser?: bool|Param, // Default: false
