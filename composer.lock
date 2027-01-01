@@ -3333,16 +3333,16 @@
         },
         {
             "name": "hgabka/media-bundle",
-            "version": "8.21.0",
+            "version": "8.22.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/media-bundle.git",
-                "reference": "3da2701be4b523e8ac04051709c90cb76f0f5725"
+                "reference": "e8f00a7a7ba6650045ccf3919216f3b2d03f3af5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/3da2701be4b523e8ac04051709c90cb76f0f5725",
-                "reference": "3da2701be4b523e8ac04051709c90cb76f0f5725",
+                "url": "https://api.github.com/repos/hgabka/media-bundle/zipball/e8f00a7a7ba6650045ccf3919216f3b2d03f3af5",
+                "reference": "e8f00a7a7ba6650045ccf3919216f3b2d03f3af5",
                 "shasum": ""
             },
             "require": {
@@ -3413,7 +3413,7 @@
             ],
             "description": "Media bundle",
             "homepage": "https://github.com/hgabka/media-bundle",
-            "time": "2027-01-01T08:32:04+00:00"
+            "time": "2027-01-01T09:20:22+00:00"
         },
         {
             "name": "hgabka/menu-bundle",
