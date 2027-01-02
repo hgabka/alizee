@@ -5,6 +5,7 @@ namespace App\Tests\Smoke;
 use App\Entity\User;
 use App\Tests\TypedServices;
 use Doctrine\ORM\EntityManagerInterface;
+use Sonata\AdminBundle\Admin\AbstractAdmin;
 use Symfony\Bundle\FrameworkBundle\KernelBrowser;
 use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
 
@@ -59,6 +60,15 @@ class UserAdminTest extends WebTestCase
         self::assertNotContains('ROLE_SUPER_ADMIN', $created->getRoles());
     }
 
+    public function testAnAdminFindsTheUsersInTheMenu(): void
+    {
+        $this->loginWithRole('ROLE_ADMIN');
+
+        $crawler = $this->client->request('GET', '/admin/dashboard');
+        $this->assertResponseIsSuccessful();
+        $this->assertGreaterThan(0, $crawler->filter('.sidebar-menu a[href^="/admin/users/"]')->count());
+    }
+
     public function testASuperAdminChoosesTheRoles(): void
     {
         $this->loginWithRole('ROLE_SUPER_ADMIN');
@@ -69,6 +79,15 @@ class UserAdminTest extends WebTestCase
         self::assertContains('ROLE_ADMIN', $roles);
         self::assertContains('ROLE_MEDIA_ADMIN', $roles);
         self::assertContains('ROLE_SUPER_ADMIN', $roles);
+    }
+
+    public function testTheSimpleContentsAreForSuperAdminsOnly(): void
+    {
+        $this->loginWithRole('ROLE_ADMIN');
+        $admin = self::service(AbstractAdmin::class, 'hg_simple_content.admin.simple_content');
+
+        $this->client->request('GET', $admin->generateUrl('list'));
+        $this->assertResponseStatusCodeSame(403);
     }
 
     private function loginWithRole(string $role): void

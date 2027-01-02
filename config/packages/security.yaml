@@ -23,8 +23,6 @@ security:
         ROLE_SETTING_ADMIN:
             - ROLE_HG_SETTINGS_ADMIN_SETTINGS_LIST
             - ROLE_HG_SETTINGS_ADMIN_SETTINGS_EDIT
-        ROLE_SIMPLE_CONTENT_ADMIN:
-            - ROLE_HG_SIMPLE_CONTENT_ADMIN_SIMPLE_CONTENT_LIST
         ROLE_MEDIA_ADMIN:
             - ROLE_HG_MEDIA_ADMIN_MEDIA_ALL
         ROLE_CMS_ADMIN:
@@ -40,7 +38,6 @@ security:
             - ROLE_HTTP_CACHE_PURGE
             - ROLE_EMAIL_ADMIN
             - ROLE_SETTING_ADMIN
-            - ROLE_SIMPLE_CONTENT_ADMIN
             - ROLE_MEDIA_ADMIN
             - ROLE_CMS_ADMIN
             - ROLE_SEO_ADMIN

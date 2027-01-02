@@ -17,7 +17,6 @@ hgabka_user:
                 - ROLE_MENU_ADMIN
                 - ROLE_EMAIL_ADMIN
                 - ROLE_SETTING_ADMIN
-                - ROLE_SIMPLE_CONTENT_ADMIN
                 - ROLE_SEO_ADMIN
                 - ROLE_CRON_ADMIN
 
