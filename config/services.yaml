@@ -68,13 +68,6 @@ services:
         arguments:
             $showToolbar: '%env(bool:SHOW_WEB_PROFILER)%'
 
-    # Redirect/Mail/Subscriber/Content admins are ROLE_KING-only, even
-    # for super admins (see the class's docblock). Decorates Sonata's own
-    # handler, every other admin keeps its normal role-based behaviour.
-    App\Security\KingOnlyAdminSecurityHandler:
-        decorates: 'sonata.admin.security.handler.role'
-        decoration_priority: 10
-
     Liip\ImagineBundle\Service\FilterService:
         alias: liip_imagine.service.filter
 

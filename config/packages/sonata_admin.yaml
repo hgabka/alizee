@@ -7,7 +7,7 @@ sonata_admin:
     persist_filters: true
 
     # Entity-level access by roles (ROLE_<ADMIN CODE>_<ACTION>). Without this the "noop" handler is used: every
-    # user who passes the firewall can do everything, and the KingOnlyAdminSecurityHandler decorator is not in use.
+    # user who passes the firewall can do everything.
     security:
         handler: sonata.admin.security.handler.role
         role_admin: ROLE_ADMIN

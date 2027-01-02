@@ -4,6 +4,22 @@ hgabka_user:
         min_length: 8
     reset:
         base_url: '%router.request_context.scheme%://%router.request_context.host%'
+    # Who may give which role (the row of the highest role of the current user counts). With one role only there is
+    # no choice: a new user of an admin gets ROLE_ADMIN. A new section role of security.yaml has to be listed here.
+    user_admin:
+        role_assignment:
+            ROLE_ADMIN: [ROLE_ADMIN]
+            ROLE_SUPER_ADMIN:
+                - ROLE_SUPER_ADMIN
+                - ROLE_ADMIN
+                - ROLE_CMS_ADMIN
+                - ROLE_MEDIA_ADMIN
+                - ROLE_MENU_ADMIN
+                - ROLE_EMAIL_ADMIN
+                - ROLE_SETTING_ADMIN
+                - ROLE_SIMPLE_CONTENT_ADMIN
+                - ROLE_SEO_ADMIN
+                - ROLE_CRON_ADMIN
 
 when@dev:
     hgabka_user:

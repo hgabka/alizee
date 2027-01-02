@@ -82,7 +82,7 @@ class TestSiteFixtures extends Fixture implements OrderedFixtureInterface
         $user = $this->userManager->createUser();
         $user->setUsername('admin');
         $user->setPlainPassword('Stigmata76');
-        $user->setRoles(['ROLE_KING']);
+        $user->setRoles(['ROLE_SUPER_ADMIN']);
         $user->setEmail('test@test.hu');
         $user->setEnabled(true);
 
@@ -169,12 +169,6 @@ class TestSiteFixtures extends Fixture implements OrderedFixtureInterface
             ->setName('Szuperadmin')
         ;
         $this->manager->persist($role3);
-
-        $roleKing = new Role('ROLE_KING');
-        $roleKing
-            ->setName('King')
-        ;
-        $this->manager->persist($roleKing);
 
         $role4 = new Role('PUBLIC_ACCESS');
         $role4
