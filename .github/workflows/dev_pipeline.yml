@@ -1,0 +1,45 @@
+name: Dev deployment
+on:
+    push:
+        branches:
+            - 'develop'
+permissions:
+    contents: read
+concurrency:
+    group: deploy-qa
+    cancel-in-progress: false
+jobs:
+    deploy_hetzner:
+        name: Deploying to QA (alizee.harmatgabor.eu)
+        runs-on: ubuntu-latest
+        strategy:
+            matrix:
+                php-version:
+                    - '8.5'
+        steps:
+            - name: Checkout source code
+              uses: actions/checkout@v5
+
+            - name: "Install PHP"
+              uses: "shivammathur/setup-php@v2"
+              with:
+                  coverage: "none"
+                  php-version: "${{ matrix.php-version }}"
+                  extensions: opcache, pdo_mysql, intl, gd, xsl, zip, pcntl, apcu, soap, curl, mbstring
+
+            - name: Add hosts
+              uses: kielabokkie/ssh-key-and-known-hosts-action@v1
+              with:
+                  ssh-private-key: ${{ secrets.SSH_PRIVATE_KEY }}
+                  ssh-host: 65.21.49.162
+                  ssh-port: 1922
+
+            - name: Deploy to hetzner
+              env:
+                  SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+              run: |
+                  mkdir -p .deployer
+                  echo "$SSH_PRIVATE_KEY" > .deployer/alvo_id_rsa
+                  chmod 600 .deployer/alvo_id_rsa
+                  composer install --no-scripts
+                  vendor/bin/dep deploy hetzner

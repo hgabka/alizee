@@ -4116,16 +4116,16 @@
         },
         {
             "name": "hgabka/utils-bundle",
-            "version": "8.23.0",
+            "version": "8.24.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/hgabka/utils-bundle.git",
-                "reference": "90a7dc14cc0a41a8dc0a58add5c719a0fc70a1bd"
+                "reference": "944c8d4c8accf3b0d5fc703a2c27f87f31b54cf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/90a7dc14cc0a41a8dc0a58add5c719a0fc70a1bd",
-                "reference": "90a7dc14cc0a41a8dc0a58add5c719a0fc70a1bd",
+                "url": "https://api.github.com/repos/hgabka/utils-bundle/zipball/944c8d4c8accf3b0d5fc703a2c27f87f31b54cf8",
+                "reference": "944c8d4c8accf3b0d5fc703a2c27f87f31b54cf8",
                 "shasum": ""
             },
             "require": {
@@ -4173,6 +4173,7 @@
                 "symfony/yaml": "^7.0|^8.0"
             },
             "suggest": {
+                "ext-intl": "The Slugifier transliterates with ICU: independent of the locales of the server, and it also handles non-Latin scripts; without it, it falls back to iconv",
                 "phpoffice/phpspreadsheet": "Required for the XLSX export (XlsxWriter, ExcelTrait): ^2.4 or ^5.0"
             },
             "type": "symfony-bundle",
@@ -4209,7 +4210,7 @@
             ],
             "description": "Utils bundle",
             "homepage": "https://github.com/hgabka/utils-bundle",
-            "time": "2026-12-30T11:08:33+00:00"
+            "time": "2027-01-02T07:23:31+00:00"
         },
         {
             "name": "imagine/imagine",

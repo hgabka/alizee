@@ -42,3 +42,8 @@ yarn-error.log
 ###< friendsofphp/php-cs-fixer ###
 /config/schema.json
 /.phpunit.cache/
+
+###> deployer/deployer ###
+.deployer/*
+!.deployer/.gitkeep
+###< deployer/deployer ###

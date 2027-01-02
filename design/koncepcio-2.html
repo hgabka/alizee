@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>alizée Kozmetika – 2. koncepció (oldalterv)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cyan:#0ad1e5; --cyan-deep:#08a9b9; --cyan-ink:#067482; --cyan-soft:#e7fafc;
+  --bg:#0d1619; --panel:#142225; --panel-2:#1a2b2f; --line:rgba(255,255,255,.1);
+  --ink:#1d292d; --slate:#374045; --grey:#58595a; --muted:#a9bbbf; --paper:#f4f9fa;
+  --radius:26px;
+  --display:"Outfit","Manrope",system-ui,sans-serif; --sans:"Manrope","Open Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--muted);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1240px,92%);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:300;letter-spacing:-.025em;line-height:1.05;color:#fff}
+h2{font-size:clamp(2.2rem,4.6vw,3.8rem)}
+em{font-style:normal;color:var(--cyan);font-weight:500}
+.eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-size:.76rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--cyan)}
+.eyebrow::before{content:"";width:28px;height:1.5px;background:currentColor}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.9rem 1.7rem;border-radius:999px;font-weight:700;font-size:.93rem;transition:.25s;border:1.5px solid transparent;white-space:nowrap;cursor:pointer}
+.btn-primary{background:var(--cyan);color:var(--bg)}
+.btn-primary:hover{background:#fff;transform:translateY(-2px)}
+.btn-line{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-line:hover{border-color:var(--cyan);color:var(--cyan)}
+.btn-dark{background:var(--bg);color:#fff}.btn-dark:hover{background:#fff;color:var(--bg)}
+
+/* header */
+header.site{position:absolute;inset:0 0 auto 0;z-index:50}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:2rem;height:96px}
+.logo{flex:none;display:block}.logo img{height:58px;width:auto;max-width:none}
+nav.main{display:flex;gap:clamp(1rem,1.7vw,1.9rem);align-items:center;font-weight:600;font-size:.93rem}
+nav.main a{white-space:nowrap;color:#dbe6e8;transition:.2s}
+nav.main a:hover{color:var(--cyan)}
+nav.main a.btn{padding:.8rem 1.6rem}
+nav.main a.btn-primary{color:var(--bg)}nav.main a.btn-primary:hover{color:var(--bg);background:#fff}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;height:2px;background:#fff;margin:7px 10px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(9rem,14vw,12rem) 0 clamp(3rem,6vw,5rem);background:
+ radial-gradient(60% 60% at 85% 20%,rgba(10,209,229,.28),transparent 70%),
+ radial-gradient(40% 40% at 5% 90%,rgba(10,209,229,.12),transparent 70%),var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:3.5rem;align-items:end}
+.hero h1{font-size:clamp(2.8rem,6.6vw,6rem);margin:1.4rem 0 1.6rem}
+.hero .lead{font-size:1.15rem;max-width:50ch;color:var(--muted)}
+.hero .cta{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.2rem}
+.stack{display:grid;gap:1rem}
+.glass{border:1px solid var(--line);border-radius:22px;padding:1.3rem 1.5rem;background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.02));backdrop-filter:blur(8px);display:flex;gap:1rem;align-items:center}
+.glass .n{flex:none;width:46px;height:46px;border-radius:14px;background:var(--cyan);color:var(--bg);display:grid;place-content:center;font-family:var(--display);font-weight:500}
+.glass b{display:block;color:#fff;font-weight:600;font-size:1rem}
+.glass span{font-size:.88rem;color:var(--muted)}
+.heroimg{margin-top:clamp(2.5rem,5vw,4rem)}
+.heroimg .frame{height:clamp(220px,34vw,420px);border-radius:var(--radius);border:1px dashed rgba(255,255,255,.25);display:grid;place-content:center;text-align:center;color:rgba(255,255,255,.55);font-size:.88rem;background:linear-gradient(120deg,rgba(10,209,229,.18),rgba(255,255,255,.03) 60%)}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:1.1rem 0;background:var(--panel)}
+.marquee .track{display:flex;gap:3rem;width:max-content;animation:slide 38s linear infinite;font-family:var(--display);font-size:1.5rem;font-weight:300;color:#fff;white-space:nowrap}
+.marquee .track span::after{content:"✦";color:var(--cyan);margin-left:3rem;font-size:1rem}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+
+/* light sections */
+.light{background:var(--paper);color:var(--grey)}
+.light h2,.light h3{color:var(--ink)}
+.light em{color:var(--cyan-deep)}
+.light .eyebrow{color:var(--cyan-ink)}
+section{padding:clamp(3.5rem,7vw,6.5rem) 0}
+.sec-head{margin-bottom:3rem;max-width:22ch}
+.sec-head h2{margin-top:1rem}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:1.1rem}
+.tile{border-radius:var(--radius);padding:1.8rem;background:#fff;border:1px solid #e0ecee;display:flex;flex-direction:column;justify-content:space-between;gap:1rem;transition:.3s}
+.tile:hover{transform:translateY(-5px);box-shadow:0 22px 50px -26px rgba(8,80,90,.45)}
+.tile .ico{width:48px;height:48px;border-radius:15px;background:var(--cyan-soft);color:var(--cyan-ink);display:grid;place-content:center;font-size:1.3rem}
+.tile h3{font-size:1.5rem;font-weight:400}
+.tile p{font-size:.95rem}
+.tile.big{grid-column:span 2;grid-row:span 2;background:linear-gradient(150deg,var(--cyan) 0%,#7fe6ef 100%);border:0;color:#0f3b41;justify-content:flex-end}
+.tile.big h3{font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:300;color:var(--bg);line-height:1.12}
+.tile.big p{color:#0f3b41;font-size:1.05rem}
+.tile.dark{background:var(--bg);border:0;color:var(--muted)}.tile.dark h3{color:#fff}.tile.dark .ico{background:rgba(10,209,229,.15);color:var(--cyan)}
+
+/* index list */
+.treat{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:start}
+.treat .sticky{position:sticky;top:2rem}
+.list{border-top:1px solid #d5e4e6}
+.row{display:grid;grid-template-columns:56px 1fr 40px;gap:1rem;align-items:center;padding:1.5rem .4rem;border-bottom:1px solid #d5e4e6;transition:.25s}
+.row:hover{background:#fff;padding-inline:1.2rem}
+.row .no{font-family:var(--display);color:var(--cyan-deep);font-weight:500}
+.row h3{font-size:1.6rem;font-weight:400}
+.row p{font-size:.93rem;margin-top:.2rem}
+.row .go{width:40px;height:40px;border-radius:50%;border:1.5px solid #c5d8db;display:grid;place-content:center;color:var(--ink);transition:.25s}
+.row:hover .go{background:var(--cyan);border-color:var(--cyan)}
+
+/* feature */
+.feature{background:var(--bg)}
+.feature .panel{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;border:1px solid var(--line);border-radius:34px;padding:clamp(1.6rem,4vw,3.5rem);background:radial-gradient(70% 90% at 100% 0%,rgba(10,209,229,.22),transparent 60%),var(--panel)}
+.feature h2{margin:1rem 0 1.2rem}
+.feature ul{list-style:none;display:grid;gap:.8rem;margin:1.5rem 0 2rem}
+.feature li{display:flex;gap:.8rem}.feature li::before{content:"";flex:none;margin-top:.6rem;width:8px;height:8px;border-radius:50%;background:var(--cyan)}
+.feature .pic{aspect-ratio:1/1;border-radius:26px;border:1px dashed rgba(255,255,255,.25);display:grid;place-content:center;text-align:center;color:rgba(255,255,255,.55);font-size:.88rem;background:linear-gradient(140deg,rgba(10,209,229,.25),rgba(255,255,255,.02) 65%);padding:1rem}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:1.3fr 1fr;gap:1.2rem}
+.q{background:#fff;border:1px solid #e0ecee;border-radius:var(--radius);padding:2rem}
+.q.lg{grid-row:span 2;background:var(--cyan-soft);border:0;display:flex;flex-direction:column;justify-content:space-between;gap:2rem}
+.q p{color:var(--slate)}
+.q.lg p{font-family:var(--display);font-weight:300;font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.3;color:var(--ink);letter-spacing:-.01em}
+.q .by{margin-top:1.2rem;font-weight:700;color:var(--ink);font-size:.92rem}
+
+/* partners */
+.partners{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:2.4rem 0}
+.partners .wrap{display:flex;align-items:center;justify-content:space-between;gap:2rem;flex-wrap:wrap}
+.partners .label{font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--muted)}
+.partners a{font-family:var(--display);font-size:1.4rem;color:#6d8286;transition:.25s}.partners a:hover{color:var(--cyan)}
+
+/* cta */
+.cta-band{border-radius:36px;background:var(--cyan);color:#0f3b41;padding:clamp(2.2rem,6vw,4.5rem);display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-band h2{color:var(--bg);max-width:14ch}
+.cta-band p{margin-top:.8rem;max-width:40ch}
+
+footer.site{padding:4rem 0 2rem;font-size:.95rem;border-top:1px solid var(--line)}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2.5rem}
+footer.site h4{color:#fff;font-family:var(--sans);font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1rem}
+footer.site li{list-style:none;margin:.45rem 0}footer.site a:hover{color:var(--cyan)}
+footer.site .logo img{height:50px;margin-bottom:1rem}
+footer.site .bottom{border-top:1px solid var(--line);margin-top:3rem;padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+.note{position:fixed;left:16px;bottom:16px;z-index:99;background:#fff;color:var(--bg);font-size:.78rem;padding:.55rem .9rem;border-radius:999px;font-weight:600}
+
+@media(max-width:1140px){
+  nav.main{display:none;position:absolute;top:96px;left:0;right:0;background:var(--panel);flex-direction:column;align-items:flex-start;padding:1.4rem 4%;gap:1rem;border-bottom:1px solid var(--line)}
+  nav.main.open{display:flex}.burger{display:block}
+}
+@media(max-width:980px){
+  .hero .wrap,.treat,.feature .panel,.quotes{grid-template-columns:1fr}
+  .treat .sticky{position:static}
+  .bento{grid-template-columns:1fr 1fr}.tile.big{grid-column:span 2;grid-row:auto}
+  .q.lg{grid-row:auto}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .bento{grid-template-columns:1fr}.tile.big{grid-column:auto}
+  footer.site .cols{grid-template-columns:1fr}
+  .row{grid-template-columns:40px 1fr 36px}
+}
+</style>
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+  <a class="logo" href="#"><img src="assets/logo-light.png" alt="alizée Kozmetika"></a>
+  <button class="burger" aria-label="Menü" onclick="document.querySelector('nav.main').classList.toggle('open')"><span></span><span></span><span></span></button>
+  <nav class="main">
+    <a href="#kezelesek">Szolgáltatások</a>
+    <a href="#">Árak</a>
+    <a href="#">Ajánlatok</a>
+    <a href="#">Ajándék ötletek</a>
+    <a href="#">Blog</a>
+    <a href="#bemutatkozas">Bemutatkozás</a>
+    <a href="#kapcsolat">Kapcsolat</a>
+    <a class="btn btn-primary" href="#kapcsolat">Időpontfoglalás</a>
+  </nav>
+</div></header>
+
+<section class="hero" style="padding-bottom:0"><div class="wrap">
+  <div>
+    <span class="eyebrow">Kozmetika a Dunakanyarban</span>
+    <h1>Bőrápolás, amely <em>Rólad</em> szól.</h1>
+    <p class="lead">Thalion professzionális kezelések és korszerű lézeres mezoterápia – az általad lefoglalt időpontban csak Veled foglalkozom.</p>
+    <div class="cta"><a class="btn btn-primary" href="#kapcsolat">Időpontot kérek</a><a class="btn btn-line" href="#kezelesek">Kezelések</a></div>
+  </div>
+  <div class="stack">
+    <div class="glass"><div class="n">1</div><div><b>Nincs várakozás</b><span>Csak Rád szánt idő</span></div></div>
+    <div class="glass"><div class="n">2</div><div><b>Személyre szabott tanácsadás</b><span>A Te bőrödhöz és életmódodhoz</span></div></div>
+    <div class="glass"><div class="n">3</div><div><b>Minőségi kozmetikumok</b><span>Thalion, Age Attraction</span></div></div>
+  </div>
+</div>
+<div class="wrap heroimg"><div class="frame">Fotó helye<br>(a szalon vagy egy kezelés széles, hangulatos képe)</div></div>
+<div style="height:clamp(3rem,6vw,5rem)"></div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>THALION</span><span>MILSYS® lézeres mezoterápia</span><span>Age Attraction</span><span>Shining Star</span><span>Hidroabrázió</span><span>Mikrodermabrázió</span><span>Manuális nyirokdrenázs</span>
+  <span>THALION</span><span>MILSYS® lézeres mezoterápia</span><span>Age Attraction</span><span>Shining Star</span><span>Hidroabrázió</span><span>Mikrodermabrázió</span><span>Manuális nyirokdrenázs</span>
+</div></div>
+
+<section class="light" id="bemutatkozas"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Amiért érdemes ide jönni</span><h2>Egy hely, ahol <em>tényleg</em> Rád figyelünk</h2></div>
+  <div class="bento">
+    <div class="tile big"><div><h3>Megőrizni, amit a természet adott, pótolni, amit megtagadott…</h3><p style="margin-top:1rem">…és még szebbé tenni, ami már megadatott.</p></div></div>
+    <div class="tile"><div class="ico">♡</div><div><h3>Barátságos környezet</h3><p>Nyugodt, tiszta, igényes hely.</p></div></div>
+    <div class="tile dark"><div class="ico">◷</div><div><h3>Nincs várakozás</h3><p>Az időpontod csak a tiéd.</p></div></div>
+    <div class="tile dark"><div class="ico">✦</div><div><h3>Tanácsadás</h3><p>Személyre szabott bőrápolási javaslat.</p></div></div>
+    <div class="tile"><div class="ico">☾</div><div><h3>Abszolút relax</h3><p>Kikapcsolódás a kezelés alatt.</p></div></div>
+  </div>
+</div></section>
+
+<section class="light" id="kezelesek" style="padding-top:0"><div class="wrap treat">
+  <div class="sticky"><span class="eyebrow">Szolgáltatások</span><h2 style="margin:1rem 0 1.4rem">Kezelések, amelyekben <em>megbízhatsz</em></h2><p>Professzionális márkák és korszerű technológiák – a bőröd igényei szerint összeállítva.</p><a class="btn btn-dark" style="margin-top:1.6rem" href="#">Árak és ajánlatok</a></div>
+  <div class="list">
+    <a class="row" href="#"><span class="no">01</span><div><h3>THALION</h3><p>Tengeri hatóanyagú kezelések: Algopur, Thalisource, Algo Energie, Sesalift.</p></div><span class="go">→</span></a>
+    <a class="row" href="#"><span class="no">02</span><div><h3>MILSYS® Laser Special</h3><p>Kollagén rekonstrukció, lézeres mezoterápia.</p></div><span class="go">→</span></a>
+    <a class="row" href="#"><span class="no">03</span><div><h3>Age Attraction / Meso I Laser</h3><p>Anti-ageing és problémamegoldó kezelések.</p></div><span class="go">→</span></a>
+    <a class="row" href="#"><span class="no">04</span><div><h3>Shining Star</h3><p>Transzdermális niacinamid kúra.</p></div><span class="go">→</span></a>
+    <a class="row" href="#"><span class="no">05</span><div><h3>Problémamegoldó kezelések</h3><p>Hidroabrázió, mikrodermabrázió, ultrahang, kék és vörös fény.</p></div><span class="go">→</span></a>
+    <a class="row" href="#"><span class="no">06</span><div><h3>Ajándék ötletek</h3><p>Utalvány és kezelések szeretteidnek.</p></div><span class="go">→</span></a>
+  </div>
+</div></section>
+
+<section class="feature"><div class="wrap"><div class="panel">
+  <div>
+    <span class="eyebrow">Kiemelt kezelés</span>
+    <h2>MILSYS® <em>lézeres</em> mezoterápia</h2>
+    <p>A napjaink egyik legfejlettebb non-invazív eljárása. A német mérnökök által fejlesztett Meso Laser a nagy teljesítményű lézert és a fókuszált elektroporációs technológiát ötvözi.</p>
+    <ul><li>A lézer biostimuláló hatása serkenti a bőr kollagénszintézisét</li><li>Nemcsak a látható tüneteket kezeli, az öregedést is lassítja</li><li>Tűszúrás és műtét nélkül, látványos eredménnyel</li></ul>
+    <a class="btn btn-primary" href="#">Tudj meg többet</a>
+  </div>
+  <div class="pic">Fotó / videó<br>a készülék működés közben</div>
+</div></div></section>
+
+<section class="light"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Rólunk mondták</span><h2>Vendégeink <em>tapasztalatai</em></h2></div>
+  <div class="quotes">
+    <div class="q lg"><p>„Igényes, kellemes környezet, és ami a legfontosabb: nemcsak a bőröm szépül folyamatosan, hanem megismerhettem egy nagyon kedves és segítőkész embert is. Teljes szívből ajánlom mindenkinek!”</p><div class="by">Fanni</div></div>
+    <div class="q"><p>„Olyan csodálatos változáson ment keresztül a bőröm, amit eddig más kozmetikai szalonokban nem tapasztalhattam.”</p><div class="by">Fanni</div></div>
+    <div class="q"><p>„The best, cleanest &amp; most professional cosmetic store I have ever been to, not to mention the amazing environment of the Danube Bend.”</p><div class="by">Franciska</div></div>
+  </div>
+</div></section>
+
+<div class="partners"><div class="wrap">
+  <span class="label">Partnereink, márkáink</span>
+  <a href="https://www.thalion.hu">Thalion</a><a href="https://www.age-attraction.hu">Age Attraction</a><a href="https://www.drderm.net">DrDerm</a><a href="http://www.spalazzomed.hu">Spalazzomed</a><a href="https://af.panarom.hu">Adrienne Feller</a>
+</div></div>
+
+<section id="kapcsolat"><div class="wrap"><div class="cta-band">
+  <div><h2>Foglalj időpontot még ma</h2><p>Hívj vagy írj, és találjuk meg együtt a bőrödnek legmegfelelőbb kezelést.</p></div>
+  <div style="display:flex;gap:1rem;flex-wrap:wrap"><a class="btn btn-dark" href="tel:+36307995704">☎ +36 30 799 57 04</a><a class="btn btn-line" style="border-color:var(--bg);color:var(--bg)" href="mailto:info@alizee.hu">info@alizee.hu</a></div>
+</div></div></section>
+
+<footer class="site"><div class="wrap">
+  <div class="cols">
+    <div><a class="logo" href="#"><img src="assets/logo-light.png" alt="alizée Kozmetika"></a><p>Személyre szabott bőrápolás a Dunakanyarban.</p></div>
+    <div><h4>Oldalak</h4><ul><li><a href="#">Szolgáltatások</a></li><li><a href="#">Árak</a></li><li><a href="#">Ajánlatok</a></li><li><a href="#">Blog</a></li></ul></div>
+    <div><h4>Információ</h4><ul><li><a href="#">Bemutatkozás</a></li><li><a href="#">Kapcsolat</a></li><li><a href="#">Adatkezelés</a></li></ul></div>
+    <div><h4>Kapcsolat</h4><ul><li><a href="tel:+36307995704">+36 30 799 57 04</a></li><li><a href="mailto:info@alizee.hu">info@alizee.hu</a></li><li><a href="#">Facebook</a></li></ul></div>
+  </div>
+  <div class="bottom"><span>© alizée Kozmetika</span><span>Oldalterv – 2. koncepció</span></div>
+</div></footer>
+
+<div class="note">Oldalterv (statikus), nem a végleges oldal</div>
+</body>
+</html>
