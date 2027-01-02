@@ -74,8 +74,8 @@ nav.main a.btn-primary{color:var(--bg)}nav.main a.btn-primary:hover{color:var(--
 .light em{color:var(--cyan-deep)}
 .light .eyebrow{color:var(--cyan-ink)}
 section{padding:clamp(3.5rem,7vw,6.5rem) 0}
-.sec-head{margin-bottom:3rem;max-width:22ch}
-.sec-head h2{margin-top:1rem}
+.sec-head{margin-bottom:3rem}
+.sec-head h2{margin-top:1rem;max-width:18ch}
 
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(190px,auto);gap:1.1rem}
@@ -153,6 +153,7 @@ footer.site .bottom{border-top:1px solid var(--line);margin-top:3rem;padding-top
   .row{grid-template-columns:40px 1fr 36px}
 }
 </style>
+<link rel="stylesheet" href="assets/slots.css">
 </head>
 <body>
 
@@ -184,7 +185,7 @@ footer.site .bottom{border-top:1px solid var(--line);margin-top:3rem;padding-top
     <div class="glass"><div class="n">3</div><div><b>Minőségi kozmetikumok</b><span>Thalion, Age Attraction</span></div></div>
   </div>
 </div>
-<div class="wrap heroimg"><div class="frame">Fotó helye<br>(a szalon vagy egy kezelés széles, hangulatos képe)</div></div>
+<div class="wrap heroimg"><div class="frame slot" data-slot="hero-wide" style="background-image:url(assets/art/hero-wide.svg)"><span class="cap">Illusztráció</span></div></div>
 <div style="height:clamp(3rem,6vw,5rem)"></div>
 </section>
 
@@ -224,7 +225,7 @@ footer.site .bottom{border-top:1px solid var(--line);margin-top:3rem;padding-top
     <ul><li>A lézer biostimuláló hatása serkenti a bőr kollagénszintézisét</li><li>Nemcsak a látható tüneteket kezeli, az öregedést is lassítja</li><li>Tűszúrás és műtét nélkül, látványos eredménnyel</li></ul>
     <a class="btn btn-primary" href="#">Tudj meg többet</a>
   </div>
-  <div class="pic">Fotó / videó<br>a készülék működés közben</div>
+  <div class="pic slot" data-slot="machine" style="background-image:url(assets/art/laser.svg)"><span class="cap">Illusztráció</span></div>
 </div></div></section>
 
 <section class="light"><div class="wrap">
@@ -256,6 +257,7 @@ footer.site .bottom{border-top:1px solid var(--line);margin-top:3rem;padding-top
   <div class="bottom"><span>© alizée Kozmetika</span><span>Oldalterv – 2. koncepció</span></div>
 </div></footer>
 
-<div class="note">Oldalterv (statikus), nem a végleges oldal</div>
+<div class="note">Oldalterv (statikus), nem a végleges oldal · képek: alizee.hu, Unsplash</div>
+<script src="assets/slots.js" defer></script>
 </body>
 </html>
