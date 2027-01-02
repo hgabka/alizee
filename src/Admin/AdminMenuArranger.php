@@ -25,8 +25,8 @@ final readonly class AdminMenuArranger
         ['group' => 'hg_menu.group'],       // Menük
         ['group' => 'hg_seo.group'],        // SEO beállítások
         ['group' => 'hg_media.group'],      // Médiatár
-        ['group' => 'hg_settings.group', 'admin' => 'hg_settings.admin.settings'], // Beállítások
         ['group' => 'hg_user.admin.group'], // Felhasználók
+        ['group' => 'hg_settings.group', 'admin' => 'hg_settings.admin.settings'], // Beállítások
     ];
 
     public function __construct(private AuthorizationCheckerInterface $authorizationChecker)
