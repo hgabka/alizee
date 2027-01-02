@@ -42,7 +42,21 @@ host('hetzner')
         'env' => 'dev',
     ]);
 
-// TODO: add the production host (alizee.hu) when the server is known.
+// TODO: fill in the real server details before the first live deploy (run by the release workflow).
+host('alizee.hu')
+    ->setHostname('TODO')
+    ->set('stage', 'prod')
+    ->set('branch', 'main')
+    ->set('remote_user', 'hgabka')
+    ->set('deploy_path', '/var/www/alizee')
+    ->set('port', 'TODO')
+    ->set('identity_file', '.deployer/alvo_id_rsa')
+    ->set('composer_options', '--verbose --no-progress --no-interaction --optimize-autoloader --no-scripts')
+    ->set('keep_releases', 2)
+    ->setLabels([
+        'type' => 'web',
+        'env' => 'prod',
+    ]);
 
 // Tasks
 
