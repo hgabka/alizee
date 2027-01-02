@@ -173,6 +173,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
+<link rel="stylesheet" href="assets/slots.css">
 </head>
 <body>
 
@@ -262,7 +263,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
 </section>
 
 <section><div class="wrap spot">
-  <div class="pic">Fotó / videó<br>a készülék működés közben</div>
+  <div class="pic slot" data-slot="machine" style="background-image:url(assets/art/laser.svg)"><span class="cap">Illusztráció</span></div>
   <div>
     <span class="eyebrow">Kiemelt kezelés</span>
     <h2 style="margin:.6rem 0 1.2rem">MILSYS® lézeres <em>mezoterápia</em></h2>
@@ -312,7 +313,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
 </footer>
 
 <div class="book" role="region" aria-label="Időpontfoglalás"><span>Foglalj időpontot: <b>+36 30 799 57 04</b></span><a class="btn btn-primary" href="#kapcsolat">Időpontfoglalás</a></div>
-<div class="note">Oldalterv (statikus), nem a végleges oldal</div>
+<div class="note">Oldalterv (statikus), nem a végleges oldal · képek: alizee.hu, Unsplash</div>
 
 <script>
 (function(){
@@ -346,5 +347,6 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
   apply();
 })();
 </script>
+<script src="assets/slots.js" defer></script>
 </body>
 </html>

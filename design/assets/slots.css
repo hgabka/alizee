@@ -1,0 +1,22 @@
+/* Image slots: an SVG illustration by default; a photo dropped into assets/photos/<slot>.jpg replaces it (see slots.js). */
+.slot.slot{
+  background-size:cover !important;
+  background-position:center !important;
+  background-repeat:no-repeat !important;
+  border:0 !important;
+  color:transparent !important;
+  font-size:0 !important;
+  overflow:hidden;
+}
+.slot{position:relative}
+/* the hero art fills the organic blob of concepts 1 and 3 */
+.visual .slot.ph{inset:0 !important;border-radius:46% 54% 48% 52% / 38% 42% 58% 62% !important}
+.visual .slot.ph .cap{left:50%;transform:translateX(-50%);bottom:18%}
+.slot.slot::before,.slot.slot::after{display:none !important}
+.slot .cap{
+  position:absolute;left:12px;bottom:12px;
+  font:600 11px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;
+  color:#fff;background:rgba(11,58,66,.55);backdrop-filter:blur(6px);
+  padding:6px 10px;border-radius:999px;pointer-events:none;
+}
+.slot.has-photo .cap{display:none}

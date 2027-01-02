@@ -159,6 +159,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
   .topbar .links:last-child{display:none}
 }
 </style>
+<link rel="stylesheet" href="assets/slots.css">
 </head>
 <body>
 
@@ -199,7 +200,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
   </div>
   <div class="visual">
     <div class="blob"></div>
-    <div class="ph">Fotó helye<br>(a szalon vagy egy kezelés hangulatos képe)</div>
+    <div class="ph slot" data-slot="hero" style="background-image:url(assets/art/hero-portrait.svg)"><span class="cap">Illusztráció</span></div>
     <div class="chip c2"><i></i> Nincs várakozás</div>
     <div class="chip c1"><i></i> Barátságos környezet</div>
   </div>
@@ -232,17 +233,17 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
     <a class="btn btn-ghost" href="#">Összes kezelés</a>
   </div>
   <div class="grid">
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Márka</span><h3>THALION</h3><p>Tengeri hatóanyagú professzionális kezelések és termékek – Algopur, Thalisource, Algo Energie, Sesalift.</p><span class="more">Részletek</span></div></a>
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Lézeres</span><h3>MILSYS® Laser Special</h3><p>Kollagén rekonstrukció: látványos eredmény műtét és tűszúrás nélkül.</p><span class="more">Részletek</span></div></a>
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Anti-ageing</span><h3>Age Attraction / Meso I Laser</h3><p>Anti-ageing és problémamegoldó kezelések a bőr hosszú távú megújulásáért.</p><span class="more">Részletek</span></div></a>
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Kúra</span><h3>Shining Star</h3><p>Transzdermális niacinamid kúra a ragyogó, egyenletes bőrért.</p><span class="more">Részletek</span></div></a>
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Problémakezelés</span><h3>Problémamegoldó kezelések</h3><p>Hidroabrazió, mikrodermabrázió, ultrahang, kék és vörös fény terápia.</p><span class="more">Részletek</span></div></a>
-    <a class="card" href="#"><div class="img">Fotó</div><div class="body"><span class="tag">Ajándék</span><h3>Ajándék ötletek</h3><p>Ajándékutalvány és kezelések – szeretteidnek egy kis feltöltődés.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-thalion" style="background-image:url(assets/art/card-thalion.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Márka</span><h3>THALION</h3><p>Tengeri hatóanyagú professzionális kezelések és termékek – Algopur, Thalisource, Algo Energie, Sesalift.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-laser" style="background-image:url(assets/art/card-laser.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Lézeres</span><h3>MILSYS® Laser Special</h3><p>Kollagén rekonstrukció: látványos eredmény műtét és tűszúrás nélkül.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-age" style="background-image:url(assets/art/card-age.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Anti-ageing</span><h3>Age Attraction / Meso I Laser</h3><p>Anti-ageing és problémamegoldó kezelések a bőr hosszú távú megújulásáért.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-shining" style="background-image:url(assets/art/card-shining.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Kúra</span><h3>Shining Star</h3><p>Transzdermális niacinamid kúra a ragyogó, egyenletes bőrért.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-problem" style="background-image:url(assets/art/card-problem.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Problémakezelés</span><h3>Problémamegoldó kezelések</h3><p>Hidroabrazió, mikrodermabrázió, ultrahang, kék és vörös fény terápia.</p><span class="more">Részletek</span></div></a>
+    <a class="card" href="#"><div class="img slot" data-slot="card-gift" style="background-image:url(assets/art/card-gift.svg)"><span class="cap">Illusztráció</span></div><div class="body"><span class="tag">Ajándék</span><h3>Ajándék ötletek</h3><p>Ajándékutalvány és kezelések – szeretteidnek egy kis feltöltődés.</p><span class="more">Részletek</span></div></a>
   </div>
 </div></section>
 
 <section class="feature"><div class="wrap">
-  <div class="pic"><span>Fotó / videó: a készülék működés közben</span></div>
+  <div class="pic slot" data-slot="machine" style="background-image:url(assets/art/laser.svg)"><span class="cap">Illusztráció</span></div>
   <div>
     <span class="eyebrow">Kiemelt kezelés</span>
     <h2 style="margin:.6rem 0 1.2rem">MILSYS® lézeres mezoterápia</h2>
@@ -291,6 +292,7 @@ footer.site .bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:3rem;p
   <div class="bottom"><span>© alizée Kozmetika</span><span>Oldalterv – 1. koncepció</span></div>
 </div></footer>
 
-<div class="note">Oldalterv (statikus), nem a végleges oldal</div>
+<div class="note">Oldalterv (statikus), nem a végleges oldal · képek: alizee.hu, Unsplash</div>
+<script src="assets/slots.js" defer></script>
 </body>
 </html>
